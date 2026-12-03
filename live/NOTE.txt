@@ -1,0 +1,3 @@
+Copies of the files served by huggingface.co/spaces/vicentenoriega/CAIN-42 (root README.md and index.html),
+as uploaded 2026-11-19 (Space commits c8049b5a, 620cd3a7) with the CAIN-42 Proto-VAGI name and banner.
+The Space serves these, not ../static/index.html.

@@ -1,0 +1,7 @@
+{
+ "algorithm": "Ed25519",
+ "key_id": "cain42-hf-evidence-anchor-2026-11-22",
+ "public_key_b64": "27+909P9hbuipe+RsLNnAQdApbPTrJEdiJAq2xwZ4ug=",
+ "proves": "the anchor bytes were signed by the holder of this key",
+ "does_not_prove": "scientific truth, AGI, external reproduction, or a third-party identity"
+}

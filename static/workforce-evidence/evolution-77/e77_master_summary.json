@@ -1,0 +1,1519 @@
+{
+  "baseline_e76_commit": "badc320c41a38b5c76266d044aacff4c79ad96e5",
+  "branch": "evolution-77",
+  "deployed": false,
+  "entity": "FIRME AI CORPORATION",
+  "generated_at_utc": "2026-11-14T23:47:55.035774+00:00",
+  "off_host_anchor": {
+    "anchor_kind": "SSH_COPY_OF_DIGEST_TO_DEVELOPMENT_REPLICA",
+    "anchor_status": "PARTIAL_MUTABLE_REMOTE_FILE_SAME_ADMIN_DOMAIN",
+    "append_only_storage": false,
+    "bundle_sha256": "05e111f11ca9380238d40bcf7b01773ec446fc947898bd48233b1546b879f18d",
+    "external_timestamp": null,
+    "independent_witness_cosignatures": 0,
+    "merkle_root": "1362c345757660c8b2635ad4d31791c9f047bdcff9519cdd94c0eb4966a4be75",
+    "off_host_anchored": true,
+    "remote_file_sha256": "5372e09e1f06b93db6a6fbc6a40272e7dc95bb9a10105019c89b8b778ef5e931",
+    "remote_host": "45.76.169.191",
+    "remote_path": "/root/cain-e77-anchors/e77_anchor.json"
+  },
+  "phase0_forensic_baseline": {
+    "e76_module_hashes": {
+      "cain/cain2027/e76/__init__.py": "bdf7d6f495ffc38d705033b24cdb2372094ab18fa891bac47786599cf88fa65b",
+      "cain/cain2027/e76/context_and_capabilities.py": "6df2f71468a136715aab653270576f899f9f33a2fb8a7b40aaf9d6898b6d5742",
+      "cain/cain2027/e76/distributed_lab_security.py": "dd40519fde67e26675eb85d6a3835480b99f1ae2a6d5f6878ed6074be3766fb7",
+      "cain/cain2027/e76/forensic_reconciliation.py": "b77b68fef6dadc135583658f8bbbdaf98d732208c9a74317f9810fddea063b9a",
+      "cain/cain2027/e76/learning_models_collective.py": "a9be4725fc5d8a21643aca7417ce5c4507283c32832f590c2c4807c24eaea7bc",
+      "cain/cain2027/e76/meta_controller.py": "11dee02e2ac06db819bf50059c8d29938b601d40167994f4387a771fdff99ff0",
+      "cain/cain2027/e76/missions_and_scorecard76.py": "18d79a823f9f063ab73e124d95153827f6518dc17c250eb9da286cef07bc3602"
+    },
+    "e76_offline_verifier": {
+      "bundle_dir": "artifacts/e76/bundle",
+      "failed_checks": [],
+      "manifest_signature_valid": true,
+      "passed_count": 10,
+      "returncode": 0,
+      "total_checks": 10,
+      "verified": true
+    },
+    "frontier_research_evaluation": [
+      {
+        "decision": "ADOPT deterministic DAG state transitions and adaptive topology routing; REJECT implicit trust between delegated agents.",
+        "merit": "Graph-based state machines (LangGraph) and role-based crews (CrewAI) provide ergonomic DAG definitions but lack cryptographic authority attenuation, fencing tokens, and independent verification gates.",
+        "source": "LangGraph / CrewAI / Microsoft Agent Framework (2025-2026)"
+      },
+      {
+        "decision": "IMPLEMENT directly in MillionTaskMissionEngine77 using SQLite WAL event logs, monotonic fencing epochs, and side-effect idempotency registries.",
+        "merit": "Event-sourced workflow history, heartbeating activity leases, idempotency keys, and deterministic replay prevent duplicate external side effects on worker crashes.",
+        "source": "Temporal Durable Execution Architecture"
+      },
+      {
+        "decision": "IMPLEMENT SandboxExecutionFabric77 with explicit CPU/RAM/FD/process/timeout limits and filesystem/secret isolation; honestly classify local Linux namespace/rlimit sandboxes as LOCAL_PROCESS_NAMESPACE_SANDBOX and mark Kata/Firecracker hardware microVMs as BLOCKED where nested KVM/container runtime privileges are absent.",
+        "merit": "Defense-in-depth workload isolation separates untrusted tool execution from host kernel and sibling tenants.",
+        "source": "Kubernetes Agent Sandbox / gVisor / Kata Containers / Firecracker"
+      },
+      {
+        "decision": "IMPLEMENT compatible evaluation suites inside CollectiveMemorySubstrate77 and run adversarial memory poisoning, stale-fact supersession, and cross-tenant isolation tests.",
+        "merit": "Evaluate long-horizon multi-session recall, temporal ordering, contradiction resolution, abstention on unverified premises, and causal trajectory memory.",
+        "source": "LoCoMo, LongMemEval, MemoryAgentBench, AMA-Bench"
+      },
+      {
+        "decision": "ENFORCE across all 8 kill-switch levels, attenuated Ed25519 child grants, and quarantined unverified memory proposals.",
+        "merit": "Mandates least-privilege delegation, human-in-the-loop/kill-switch controls, provenance tracking, and memory sanitization.",
+        "source": "NIST AI RMF 1.0 & OWASP Top 10 for Agentic Applications (ASI01-ASI10)"
+      }
+    ],
+    "git_lineage": {
+      "all_preserved": true,
+      "current_branch": "evolution-77",
+      "e76_is_ancestor_of_head": true,
+      "grants_authority": false,
+      "is_evolution_77_branch": true,
+      "preserved_branches": {
+        "evolution-73": {
+          "actual_commit": "9b09f1796e100793eaeb99dae1c6a11f1579f415",
+          "expected_commit": "9b09f1796e100793eaeb99dae1c6a11f1579f415",
+          "preserved": true
+        },
+        "evolution-74": {
+          "actual_commit": "bb332d001b3eb6cbe1a4dc9a59ebb8c4233a35c7",
+          "expected_commit": "bb332d001b3eb6cbe1a4dc9a59ebb8c4233a35c7",
+          "preserved": true
+        },
+        "evolution-75": {
+          "actual_commit": "bb5cc00eabfa403fb0a0898c397a690053279c6e",
+          "expected_commit": "bb5cc00eabfa403fb0a0898c397a690053279c6e",
+          "preserved": true
+        },
+        "evolution-76": {
+          "actual_commit": "badc320c41a38b5c76266d044aacff4c79ad96e5",
+          "expected_commit": "badc320c41a38b5c76266d044aacff4c79ad96e5",
+          "preserved": true
+        }
+      }
+    },
+    "grants_authority": false,
+    "identified_limitations_in_e76": [
+      {
+        "area": "Swarm OS & Attenuated Delegation",
+        "e76_state": "CollectiveTopologyOrchestrator76 supported 6 topologies for bounded agent groups without a full 11-attribute agent lifecycle registry, dead-letter queue, or per-child Ed25519 attenuated capability grants.",
+        "e77_remediation": "Implement SwarmOperatingSystem77 with 11 mandatory agent attributes, separately signed attenuated child grants, adaptive team sizing, DLQ, and credential revocation.",
+        "id": "GAP-E76-01"
+      },
+      {
+        "area": "High-Volume Durable Task Persistence & Subprocess Crash Recovery",
+        "e76_state": "E76 tested cross-host SSH recovery and SQLite persistence for 5 missions, not tens/hundreds of thousands of durable task records or actual OS subprocess SIGKILL replay deduplication.",
+        "e77_remediation": "Implement MillionTaskMissionEngine77 with high-speed SQLite WAL batch persistence, 5-state task accounting, and real subprocess SIGKILL worker crash/replay verification.",
+        "id": "GAP-E76-02"
+      },
+      {
+        "area": "Agentic75 Coverage",
+        "e76_state": "42/75 capabilities mission-integrated; 33/75 remained catalogued/implemented but not integrated into mission planning across all 15 specialist families.",
+        "e77_remediation": "Integrate all 75/75 capabilities across the 15 required specialist families with isolated and composed verification.",
+        "id": "GAP-E76-03"
+      },
+      {
+        "area": "Multi-Level Kill Switch & E62 Mandatory Identity",
+        "e76_state": "E62 identity had a permissive fallback if unset in older gateways, and kill-switch granularity did not independently cover all 8 levels (Global, Region, Cluster, Mission, Sub-mission, Agent, Tool, Credential) with signed clearance required for restart.",
+        "e77_remediation": "Implement MultiLevelKillSwitch77 with mandatory E62 identity enforcement, 8 independent kill-switch levels, and signed recovery clearance.",
+        "id": "GAP-E76-04"
+      },
+      {
+        "area": "ClawX Authenticated Mission Command Center",
+        "e76_state": "ClawX served static evidence bundles and basic status probes without a 20-capability / 11-view RBAC mission command & independent evidence verification backend.",
+        "e77_remediation": "Implement ClawXCommandCenter77 with strict RBAC authentication, 20 live backend capabilities, 11 views, secret/tenant redaction, and independent signature/Merkle verification.",
+        "id": "GAP-E76-05"
+      }
+    ],
+    "reusable_components": [
+      {
+        "component": "CognitiveMetaController76 & StrategicCausalReasoner76",
+        "e77_action": "EXTEND into SelfImprovingMissionIntelligence77 with 7-tier epistemic separation, deadline/resource forecasting, and expected utility optimization.",
+        "source": "cain/cain2027/e76/meta_controller.py"
+      },
+      {
+        "component": "OpenWorldCapabilityEcosystem76 & Agentic75Ecosystem",
+        "e77_action": "EXTEND mission integration from 42/75 to 75/75 across all 15 specialist families with explicit contracts and independent verification.",
+        "source": "cain/cain2027/e76/context_and_capabilities.py & cain/cain2027/agentic75_ecosystem.py"
+      },
+      {
+        "component": "ContinualLearningEngine76 & ProvenanceMemorySystem",
+        "e77_action": "EXTEND into CollectiveMemorySubstrate77 with 10 memory classes, 11 mandatory record fields, AEAD/HMAC-XOR authenticated encryption, and LoCoMo/LongMemEval/MemoryAgentBench/AMA-Bench compatible evaluations.",
+        "source": "cain/cain2027/e76/learning_models_collective.py & cain/cain2027/memory_system.py"
+      },
+      {
+        "component": "DistributedPersistentAutonomy76",
+        "e77_action": "EXTEND into MillionTaskMissionEngine77 with SQLite WAL batch task persistence, subprocess worker SIGKILL crash recovery, and strict 5-state task accounting.",
+        "source": "cain/cain2027/e76/distributed_lab_security.py"
+      }
+    ],
+    "schema": "cain2027.e77.phase0_forensic_baseline.v1"
+  },
+  "phase10_clawx": {
+    "all_11_views_authenticated_and_rendered": true,
+    "authentication_model": "IN_MEMORY_DEV_TOKENS_AND_TENANT_CHECK",
+    "cross_tenant_access_blocked": true,
+    "deployment_status": "LOCAL_BACKEND_ONLY_NOT_DEPLOYED",
+    "grants_authority": false,
+    "independent_evidence_verification_passed": true,
+    "required_capabilities_20_count": 20,
+    "required_views_11_count": 11,
+    "schema": "cain2027.e77.clawx_command_center_validation.v1",
+    "secrets_and_private_memory_redacted": true,
+    "static_html_is_not_integration": true,
+    "tampered_evidence_rejected_by_viewer": true,
+    "unauthenticated_access_blocked": true
+  },
+  "phase12_release_gate": {
+    "composite_score": 6.58,
+    "forensic_24_answers": {
+      "Q01_inherited_from_e76": "Inherited commit badc320c41a38b5c76266d044aacff4c79ad96e5 and its 10/10 offline verifier, E76 modules, 42/75 integrated Agentic75 baseline and prior evidence. The prior claim of a 1-hour E76 endurance artifact was checked and artifacts/e76/endurance_1h_campaign.json does not exist, so it is not inherited as evidence.",
+      "Q02_new_components_implemented": "SwarmOperatingSystem77, AdaptiveCoordinationController77, MillionTaskMissionEngine77, CollectiveMemorySubstrate77, AES-256-GCM memory encryption, Agentic75FullIntegration77, HeterogeneousModelFabric77, bwrap SandboxExecutionFabric77, MultiLevelKillSwitch77 with signed E62 tokens, SelfImprovingMissionIntelligence77, ScaleAndEnduranceProgram77, ClawXCommandCenter77, CryptographicEvidenceEngine77 and verify_e77_offline.py.",
+      "Q03_existing_components_extended": "Agentic75Ecosystem is now bound to governed mission tasks; the durable engine has durable fencing counters, atomic claims, real executor callbacks and independent re-execution; memory uses AES-256-GCM; sandboxing uses bubblewrap network isolation.",
+      "Q04_genuinely_operational": "Signed grants and identity tokens, real Agentic75 execution, SQLite WAL task persistence, SIGKILL recovery, 8-thread execution, bwrap isolation, kill-switch boundary enforcement, AES-GCM memory, local model inference and offline evidence verification all ran locally.",
+      "Q05_remains_mocked_or_simulated": "No model response is canned. Not demonstrated: 1,000 concurrent OS agents, cross-host task execution, 6h-168h endurance, public memory benchmarks, deployed ClawX, external timestamp/witness anchoring and third-party audit.",
+      "Q06_real_model_providers_connected": "One local model executed: HuggingFaceTB/SmolLM2-135M-Instruct from local weights (32 output tokens, 60 input tokens, 25.4s first call). Cloud adapters exist but were BLOCKED by missing credentials and were not exercised.",
+      "Q07_agentic75_mission_integrated": "75/75 engines executed in governed mission tasks and independently re-executed by a distinct verifier identity. Transferred-to-unfamiliar-tasks was not re-measured in E77 and is reported as 0 for this build, not inherited as new evidence.",
+      "Q08_specialist_agents_provisioned_and_tested": "1,000 control-plane agent records with all 11 attributes were provisioned, plus 8 actual concurrent execution threads. No 1,000 OS agent processes were spawned.",
+      "Q09_tasks_persisted_scheduled_executed_completed_verified": "Persisted rows: 1000411; scheduled: 411; executed: 410; completed: 410; independently verified: 410. Persistence is not execution.",
+      "Q10_demonstrated_concurrent_execution_capacity": "8 concurrent worker threads executed and independently verified 100/100 independent tasks; measured throughput 70.44 tasks/s.",
+      "Q11_actual_elapsed_endurance_achieved": "One actual 60.0s wall-clock campaign completed 59 verified tasks. 1h/6h/24h/72h/168h campaigns are BLOCKED/NOT RUN.",
+      "Q12_infrastructure_failures_and_recovery_tested": "Real subprocess SIGKILL mid-lease, lease expiry, stale fencing rejection, replay deduplication, kill-switch halt of a queued task, and SSH reachability of the development replica. No network partition and no cross-host task execution.",
+      "Q13_duplicate_external_side_effects": "0 duplicate external side effects in the SIGKILL replay drill.",
+      "Q14_kill_switch_prevents_unauthorized_execution": "Yes at the implemented local boundary: all 8 levels were exercised and a real queued task was denied after a global halt. A signed clearance is required to clear a halt.",
+      "Q15_can_stale_workers_resume_after_revocation": "No in the tested path: the durable fencing counter advanced and the stale epoch was denied after the halt was cleared.",
+      "Q16_collective_memory_persistent_encrypted_isolated_provenance": "Yes locally: SQLite persistence, AES-256-GCM, 11 mandatory fields, quarantine, supersession and tenant/mission filtering were exercised. Public benchmark performance is not claimed.",
+      "Q17_clawx_authenticates_and_displays_backend_state": "The local Python backend enforces 401/403 and renders 11 views from measured backend state. It is not deployed; no static HTML is counted as integration.",
+      "Q18_clawx_independently_verifies_signed_evidence": "The local viewer recomputes the bundle hash, Merkle root, event chain and Ed25519 signature and rejects a tampered bundle. It does not pin the key out of band.",
+      "Q19_evidence_anchored_off_host": "PARTIAL: digest copied to 45.76.169.191 and read back. It is a mutable file in the same administrative domain, with zero independent witness cosignatures.",
+      "Q20_performance_latency_reliability_cost": "1,000,000 rows persisted in 16.3932s (61000.9 rows/s); 8-thread p50 32.747ms / p95 293.993ms / p99 578.679ms; estimated host cost $0.00118976 at an assumed rate.",
+      "Q21_remaining_security_vulnerabilities": "No external security audit. Known limits: cloud adapter paths unexercised; dev ClawX tokens in memory; off-host anchor mutable; bwrap shares the host kernel; same-project test authors; no cross-host partition test; no independent verifier implementation.",
+      "Q22_missing_infrastructure_and_credentials": "OPENAI_API_KEY, ANTHROPIC_API_KEY, GEMINI_API_KEY, HF_TOKEN, a vLLM/llama.cpp/Ollama endpoint, /dev/kvm for Kata/Firecracker, a Kubernetes cluster for Agent Sandbox, a second trusted administrative domain with append-only storage, and multi-day wall-clock windows.",
+      "Q23_honest_release_readiness_grade": "C+ development-grade. NOT production-ready. The core local mechanisms are real, but external provider integration, distributed execution, long endurance, public benchmarks, deployment and third-party audit are missing.",
+      "Q24_what_must_happen_next": "Run E77 on a dedicated 2-host cluster with real cross-host tasks and partition tests; connect at least one cloud provider; pin evidence keys out of band and anchor to append-only storage; execute 1h/6h/24h campaigns; obtain an independent review; only then evaluate a production release."
+    },
+    "grants_authority": false,
+    "overall_honest_grade": "C+",
+    "release_gate_17": {
+      "10_real_model_integrations": "PARTIAL_LOCAL_ONLY",
+      "11_independent_verification": "PARTIAL_SAME_PROJECT_REEXECUTION",
+      "12_clawx_authentication_and_backend_state": "PASS_LOCAL_BACKEND",
+      "13_cryptographic_evidence_verification": "PASS",
+      "14_off_host_evidence_anchoring": "PARTIAL_MUTABLE_REMOTE_FILE_NO_WITNESS",
+      "15_actual_elapsed_endurance": "PARTIAL_60_SECONDS_ONLY",
+      "16_reproducible_performance": "PASS_LOCAL",
+      "17_rollback_safety_and_baseline_preservation": "PASS",
+      "1_governance_enforcement": "PASS",
+      "2_identity_enforcement_e62_mandatory": "PASS",
+      "3_authority_attenuation": "PASS",
+      "4_kill_switch_effectiveness_8_levels": "PASS",
+      "5_mission_persistence": "PASS",
+      "6_distributed_recovery": "PARTIAL",
+      "7_duplicate_side_effect_prevention": "PASS",
+      "8_memory_isolation_and_encryption": "PASS",
+      "9_sandbox_enforcement": "PASS_LOCAL_BWRAP"
+    },
+    "schema": "cain2027.e77.release_gate_and_scorecard.v1",
+    "scorecard_13_dimensions": {
+      "agentic75_integration": {
+        "evidence": "All 75 engines executed inside governed mission tasks and independently re-executed; no new unfamiliar-task transfer benchmark.",
+        "grade": "B-",
+        "score": 7.5,
+        "status": "PASS_SAME_PROJECT"
+      },
+      "architecture": {
+        "evidence": "Swarm OS, durable task engine, AES-GCM memory, bwrap sandbox, 8-level halt and 17-field evidence are implemented in one coherent layer.",
+        "grade": "B",
+        "score": 8.0,
+        "status": "PASS"
+      },
+      "clawx": {
+        "evidence": "Authenticated local backend with 11 views and signature checks; not deployed and dev tokens are in-memory.",
+        "grade": "C",
+        "score": 5.5,
+        "status": "PARTIAL"
+      },
+      "distributed_operation": {
+        "evidence": "Remote host is reachable, but no task was executed there and no shared cross-host state/partition drill was run.",
+        "grade": "C",
+        "score": 5.0,
+        "status": "PARTIAL"
+      },
+      "evidence": {
+        "evidence": "Ed25519 manifest, RFC 6962 field root, event chain and artifact hashes verify offline; anchor is a mutable file in the same admin domain.",
+        "grade": "B-",
+        "score": 7.5,
+        "status": "PARTIAL"
+      },
+      "implementation": {
+        "evidence": "Six modules, real task execution and a standalone verifier; no code review by an external party.",
+        "grade": "B-",
+        "score": 7.5,
+        "status": "PASS"
+      },
+      "memory": {
+        "evidence": "AES-256-GCM persistence, quarantine, supersession and tenant/mission isolation; public LongMemEval/LoCoMo were not run.",
+        "grade": "B-",
+        "score": 7.0,
+        "status": "PARTIAL"
+      },
+      "model_intelligence": {
+        "evidence": "One real 135M local model executed with measured tokens/latency; all cloud providers BLOCKED by missing credentials.",
+        "grade": "C",
+        "score": 6.0,
+        "status": "PARTIAL"
+      },
+      "release_readiness": {
+        "evidence": "Development evidence only. No third-party audit, no cloud provider exercise, no 1h+ endurance, no deployment.",
+        "grade": "C-",
+        "score": 4.0,
+        "status": "BLOCKED"
+      },
+      "reliability": {
+        "evidence": "Real SIGKILL recovery with zero duplicate side effects and durable fencing counters; no long soak.",
+        "grade": "B-",
+        "score": 7.0,
+        "status": "PARTIAL"
+      },
+      "scalability": {
+        "evidence": "1,000,000 durable rows measured; 410 tasks independently verified; 8 real concurrent threads; 1,000 OS worker processes not tested.",
+        "grade": "C+",
+        "score": 6.5,
+        "status": "PARTIAL"
+      },
+      "security": {
+        "evidence": "Signed identity and grants, boundary halt, bwrap egress isolation; dev tokens are in-memory and no external audit exists.",
+        "grade": "B-",
+        "score": 7.0,
+        "status": "PARTIAL"
+      },
+      "testing": {
+        "evidence": "Unit/integration and adversarial tests are included, but testing is same-project and not a third-party assessment.",
+        "grade": "B-",
+        "score": 7.0,
+        "status": "PARTIAL"
+      }
+    },
+    "self_awarded_a_plus_plus_plus_plus": false
+  },
+  "phase1_swarm_os": {
+    "all_11_mandatory_attributes_present": true,
+    "all_5_topologies_exercised": true,
+    "authority_attenuation": {
+      "budget_escalation_blocked": true,
+      "capability_escalation_blocked": true,
+      "independent_verifier_distinct_from_executor": true,
+      "root_grant_id": "grant-root-acb36e772d4c",
+      "valid_child_grant_id": "grant-att-f5afb1d4cb5b",
+      "verifier_child_grant_id": "grant-att-12ddf27017c4"
+    },
+    "dead_letter_reconciliation": {
+      "dlq_id": "dlq-bb25dbb9a8",
+      "failed_agent_id": "agent-sec-spec-01",
+      "mission_id": "msn-e77-swarm-01",
+      "reconciled_by": "agent-coord-01",
+      "reconciliation_state": "RECONCILED_BY_agent-coord-01"
+    },
+    "exercised_topologies": [
+      "CHAIN",
+      "GRAPH",
+      "HYBRID",
+      "STAR",
+      "TREE"
+    ],
+    "grants_authority": false,
+    "lease_and_fencing": {
+      "initial_lease": {
+        "lease": {
+          "acquired_at_utc": 1794700075.2594423,
+          "active": false,
+          "agent_id": "agent-sec-spec-01",
+          "expires_at_utc": 1794700135.2594423,
+          "fencing_epoch": 104,
+          "lease_id": "lease-agent-sec-spec-01-104",
+          "worker_id": "worker-us-east-01"
+        },
+        "leased": true
+      },
+      "revocation_result": {
+        "agent_id": "agent-sec-spec-01",
+        "grant_revoked": true,
+        "new_fencing_epoch": 105,
+        "new_lifecycle_state": "REVOKED",
+        "ok": true
+      },
+      "stale_block_reason": "FENCING_EPOCH_MISMATCH_OR_STALE_SENDER",
+      "stale_worker_message_blocked": true,
+      "valid_message_delivered": true
+    },
+    "provisioned_agents_count": 3,
+    "schema": "cain2027.e77.swarm_os_validation.v1",
+    "supported_topologies": [
+      "STAR",
+      "CHAIN",
+      "TREE",
+      "GRAPH",
+      "HYBRID"
+    ],
+    "topology_selections": [
+      {
+        "collaboration_justified": false,
+        "coordination_overhead_estimate": 0.0396,
+        "independent_verifiers": 1,
+        "max_delegation_depth_enforced": 3,
+        "mission_id": "msn-topo-0",
+        "selected_topology": "CHAIN",
+        "single_agent_expected_utility": 0.6325,
+        "smallest_sufficient_team_size": 2,
+        "specialist_workers": 1,
+        "swarm_expected_utility": 0.6104,
+        "uncontrolled_spawning_prevented": true
+      },
+      {
+        "collaboration_justified": true,
+        "coordination_overhead_estimate": 0.1045,
+        "independent_verifiers": 1,
+        "max_delegation_depth_enforced": 3,
+        "mission_id": "msn-topo-1",
+        "selected_topology": "STAR",
+        "single_agent_expected_utility": 0.35,
+        "smallest_sufficient_team_size": 4,
+        "specialist_workers": 3,
+        "swarm_expected_utility": 0.7055,
+        "uncontrolled_spawning_prevented": true
+      },
+      {
+        "collaboration_justified": true,
+        "coordination_overhead_estimate": 0.1045,
+        "independent_verifiers": 1,
+        "max_delegation_depth_enforced": 3,
+        "mission_id": "msn-topo-2",
+        "selected_topology": "TREE",
+        "single_agent_expected_utility": 0.325,
+        "smallest_sufficient_team_size": 4,
+        "specialist_workers": 3,
+        "swarm_expected_utility": 0.7055,
+        "uncontrolled_spawning_prevented": true
+      },
+      {
+        "collaboration_justified": true,
+        "coordination_overhead_estimate": 0.1428,
+        "independent_verifiers": 1,
+        "max_delegation_depth_enforced": 3,
+        "mission_id": "msn-topo-3",
+        "selected_topology": "GRAPH",
+        "single_agent_expected_utility": 0.2,
+        "smallest_sufficient_team_size": 5,
+        "specialist_workers": 4,
+        "swarm_expected_utility": 0.7472,
+        "uncontrolled_spawning_prevented": true
+      },
+      {
+        "collaboration_justified": true,
+        "coordination_overhead_estimate": 0.2757,
+        "independent_verifiers": 2,
+        "max_delegation_depth_enforced": 3,
+        "mission_id": "msn-topo-4",
+        "selected_topology": "HYBRID",
+        "single_agent_expected_utility": 0.2,
+        "smallest_sufficient_team_size": 8,
+        "specialist_workers": 6,
+        "swarm_expected_utility": 0.6743,
+        "uncontrolled_spawning_prevented": true
+      }
+    ]
+  },
+  "phase3_collective_memory": {
+    "adversarial_memory_tests": {
+      "poisoned_memory_detected_and_rejected": true,
+      "selective_forgetting_enforced": true,
+      "stale_facts_excluded": true,
+      "temporal_contradictions_resolved": true,
+      "unauthorized_cross_mission_retrieval_blocked": true,
+      "unauthorized_cross_tenant_access_blocked": true,
+      "unverified_quarantine_enforced": true
+    },
+    "benchmark_scope": "INTERNAL_MICRO_TESTS_NOT_PUBLIC_BENCHMARK_RESULTS",
+    "compatible_benchmarks": {
+      "AMA_Bench_causal_and_skill_transfer": {
+        "reason": "No public AMA-Bench dataset or harness was executed in this build.",
+        "status": "NOT_RUN"
+      },
+      "LoCoMo_multi_session_recall": {
+        "reason": "No public LoCoMo dataset or harness was executed in this build.",
+        "status": "NOT_RUN"
+      },
+      "LongMemEval_temporal_supersession": {
+        "active_policy_after_supersession": "v2.5",
+        "status": "INTERNAL_MICRO_TEST_ONLY",
+        "superseded_lineage_recorded": true
+      },
+      "MemoryAgentBench_quarantine_and_abstention": {
+        "status": "INTERNAL_MICRO_TEST_ONLY",
+        "unverified_leaked_into_trusted": 0
+      }
+    },
+    "encrypted_at_rest": true,
+    "encrypted_at_rest_aead_hmac": true,
+    "encryption_algorithm": "AES-256-GCM",
+    "grants_authority": false,
+    "mandatory_11_fields_enforced": true,
+    "memory_classes_supported": [
+      "episodic_mission",
+      "semantic_knowledge",
+      "procedural_skill",
+      "failure_pattern",
+      "causal_dependency",
+      "strategy_routing",
+      "model_reliability",
+      "capability_reliability",
+      "temporal_knowledge_versioning",
+      "cross_domain_knowledge_transfer"
+    ],
+    "memory_classes_verified_count": 10,
+    "schema": "cain2027.e77.collective_memory_validation.v1"
+  },
+  "phase4_agentic75": {
+    "all_15_family_compositions_verified": true,
+    "all_75_mission_tasks_independently_verified": true,
+    "all_isolated_executions_verified": true,
+    "baseline_e76_integrated": 42,
+    "family_compositions": [
+      {
+        "all_stages_verified": true,
+        "composed_skus": [
+          "CAIN-A75-002",
+          "CAIN-A75-009",
+          "CAIN-A75-032",
+          "CAIN-A75-045",
+          "CAIN-A75-061"
+        ],
+        "composition_chain_sha256": "6834c003e2bfc520a460813dd24b8e9e3bc56c01f92e830511936bcf5966d6e0",
+        "mission_plan_id": "msn-plan-research_and_scientific_reasoning",
+        "specialist_family": "research_and_scientific_reasoning",
+        "stage_count": 5
+      },
+      {
+        "all_stages_verified": true,
+        "composed_skus": [
+          "CAIN-A75-010",
+          "CAIN-A75-023",
+          "CAIN-A75-024",
+          "CAIN-A75-054",
+          "CAIN-A75-072"
+        ],
+        "composition_chain_sha256": "fb89db56fa51224b44a393ea6dd3cbb82eaf34517391a14e53fefcbd3c522357",
+        "mission_plan_id": "msn-plan-software_engineering",
+        "specialist_family": "software_engineering",
+        "stage_count": 5
+      },
+      {
+        "all_stages_verified": true,
+        "composed_skus": [
+          "CAIN-A75-006",
+          "CAIN-A75-018",
+          "CAIN-A75-025",
+          "CAIN-A75-027",
+          "CAIN-A75-042"
+        ],
+        "composition_chain_sha256": "8b901322ce286f4e18cea238a73b47fb4a77e41e2525c59b90a5f190e8a3d8d1",
+        "mission_plan_id": "msn-plan-infrastructure_engineering",
+        "specialist_family": "infrastructure_engineering",
+        "stage_count": 5
+      },
+      {
+        "all_stages_verified": true,
+        "composed_skus": [
+          "CAIN-A75-019",
+          "CAIN-A75-020",
+          "CAIN-A75-037",
+          "CAIN-A75-049",
+          "CAIN-A75-064"
+        ],
+        "composition_chain_sha256": "d8cb27049151fa7aef1d1966fe2bab8a4bd3e8a9b995d9fa81438d0f529c33bc",
+        "mission_plan_id": "msn-plan-cybersecurity",
+        "specialist_family": "cybersecurity",
+        "stage_count": 5
+      },
+      {
+        "all_stages_verified": true,
+        "composed_skus": [
+          "CAIN-A75-001",
+          "CAIN-A75-004",
+          "CAIN-A75-029",
+          "CAIN-A75-051",
+          "CAIN-A75-068"
+        ],
+        "composition_chain_sha256": "b57717aefb7042215c75d14e81f4c02421898d567cfb618f0e017c332c9bcfd8",
+        "mission_plan_id": "msn-plan-mathematics_and_formal_reasoning",
+        "specialist_family": "mathematics_and_formal_reasoning",
+        "stage_count": 5
+      },
+      {
+        "all_stages_verified": true,
+        "composed_skus": [
+          "CAIN-A75-014",
+          "CAIN-A75-015",
+          "CAIN-A75-033",
+          "CAIN-A75-038",
+          "CAIN-A75-055"
+        ],
+        "composition_chain_sha256": "af85609fe5d1d587329782373b5894a0332a2907144c2d76e1574ee70bcfa4d4",
+        "mission_plan_id": "msn-plan-data_science",
+        "specialist_family": "data_science",
+        "stage_count": 5
+      },
+      {
+        "all_stages_verified": true,
+        "composed_skus": [
+          "CAIN-A75-003",
+          "CAIN-A75-007",
+          "CAIN-A75-021",
+          "CAIN-A75-043",
+          "CAIN-A75-058"
+        ],
+        "composition_chain_sha256": "8bdd12b43863922101764afabaf75c6303a8540b7992d2f3e84ea8fff387797c",
+        "mission_plan_id": "msn-plan-financial_analysis",
+        "specialist_family": "financial_analysis",
+        "stage_count": 5
+      },
+      {
+        "all_stages_verified": true,
+        "composed_skus": [
+          "CAIN-A75-008",
+          "CAIN-A75-011",
+          "CAIN-A75-031",
+          "CAIN-A75-046",
+          "CAIN-A75-062"
+        ],
+        "composition_chain_sha256": "c393e617c66b8a462b16bef525a1809e521c2d86ce9962a57bb5522f134c3de5",
+        "mission_plan_id": "msn-plan-business_operations",
+        "specialist_family": "business_operations",
+        "stage_count": 5
+      },
+      {
+        "all_stages_verified": true,
+        "composed_skus": [
+          "CAIN-A75-012",
+          "CAIN-A75-034",
+          "CAIN-A75-047",
+          "CAIN-A75-059",
+          "CAIN-A75-070"
+        ],
+        "composition_chain_sha256": "e537b29af8f588b14cd99ed957c5766ef2d7afb0068644912a5cecdf50b5fc43",
+        "mission_plan_id": "msn-plan-education",
+        "specialist_family": "education",
+        "stage_count": 5
+      },
+      {
+        "all_stages_verified": true,
+        "composed_skus": [
+          "CAIN-A75-005",
+          "CAIN-A75-022",
+          "CAIN-A75-035",
+          "CAIN-A75-052",
+          "CAIN-A75-065"
+        ],
+        "composition_chain_sha256": "7615d8d6c8a470c248840da8de987e9e416d3f6c9a4ebc4393adc2a87465e10d",
+        "mission_plan_id": "msn-plan-legal_research",
+        "specialist_family": "legal_research",
+        "stage_count": 5
+      },
+      {
+        "all_stages_verified": true,
+        "composed_skus": [
+          "CAIN-A75-016",
+          "CAIN-A75-028",
+          "CAIN-A75-040",
+          "CAIN-A75-056",
+          "CAIN-A75-069"
+        ],
+        "composition_chain_sha256": "2f09d1f8b310e045b54196af95cb89040197d0091160b3dbf659d736b996a862",
+        "mission_plan_id": "msn-plan-healthcare_research",
+        "specialist_family": "healthcare_research",
+        "stage_count": 5
+      },
+      {
+        "all_stages_verified": true,
+        "composed_skus": [
+          "CAIN-A75-017",
+          "CAIN-A75-030",
+          "CAIN-A75-041",
+          "CAIN-A75-057",
+          "CAIN-A75-071"
+        ],
+        "composition_chain_sha256": "2de5af327671bf904f6857257c4dbb4085f2bc5d654f3a1cae497d7a13e2a98c",
+        "mission_plan_id": "msn-plan-robotics_and_physical_ai",
+        "specialist_family": "robotics_and_physical_ai",
+        "stage_count": 5
+      },
+      {
+        "all_stages_verified": true,
+        "composed_skus": [
+          "CAIN-A75-013",
+          "CAIN-A75-036",
+          "CAIN-A75-048",
+          "CAIN-A75-060",
+          "CAIN-A75-073"
+        ],
+        "composition_chain_sha256": "a516c47160af003b5ae024208a3fcfc2899363f75c8f43c2319a6e59e083264e",
+        "mission_plan_id": "msn-plan-multimodal_perception",
+        "specialist_family": "multimodal_perception",
+        "stage_count": 5
+      },
+      {
+        "all_stages_verified": true,
+        "composed_skus": [
+          "CAIN-A75-026",
+          "CAIN-A75-039",
+          "CAIN-A75-044",
+          "CAIN-A75-063",
+          "CAIN-A75-075"
+        ],
+        "composition_chain_sha256": "b8ff92b7caa01f0d686ae628a6f242746bb2019b922cbea8a5cde098415c5164",
+        "mission_plan_id": "msn-plan-autonomous_systems",
+        "specialist_family": "autonomous_systems",
+        "stage_count": 5
+      },
+      {
+        "all_stages_verified": true,
+        "composed_skus": [
+          "CAIN-A75-050",
+          "CAIN-A75-053",
+          "CAIN-A75-066",
+          "CAIN-A75-067",
+          "CAIN-A75-074"
+        ],
+        "composition_chain_sha256": "f5cc27d46b8560792e22dd9f48d4bf7434a29b7b8450146adef06dae48fccd3a",
+        "mission_plan_id": "msn-plan-verification_and_audit",
+        "specialist_family": "verification_and_audit",
+        "stage_count": 5
+      }
+    ],
+    "grants_authority": false,
+    "maturity_taxonomy": {
+      "catalogued": 75,
+      "composable": 75,
+      "implemented": 75,
+      "importable": 75,
+      "independently_verified": 75,
+      "mission_integrated": 75,
+      "tested": 75,
+      "transfer_note": "No new unfamiliar-task transfer benchmark was run in E77. E75/E76 transfer claims are preserved as history, not re-counted here.",
+      "transferred_to_unfamiliar_tasks": 0
+    },
+    "mission_verification_failures": [],
+    "newly_integrated_in_e77": 33,
+    "sample_contracts_count": 75,
+    "schema": "cain2027.e77.agentic75_full_integration.v1",
+    "specialist_families_count": 15,
+    "total_mission_integrated": 75
+  },
+  "phase5_model_intelligence": {
+    "direct_local_hf_execution": {
+      "cost_usd": 0.0,
+      "executed_provider": "self_hosted_hf",
+      "execution_mode": "LOCAL_CPU_REAL_INFERENCE",
+      "failure_reason": "",
+      "grants_authority": false,
+      "input_tokens": 60,
+      "latency_ms": 17938.981,
+      "model": "HuggingFaceTB/SmolLM2-135M-Instruct",
+      "model_file_sha256": "5af571cbf074e6d21a03528d2330792e532ca608f24ac70a143f6b369968ab8c",
+      "model_load_ms": 10334.9,
+      "model_version": "12fd25f77366fa6b3b4b768ec3050bf629380bac",
+      "output_text": "{\n  \"decision_proposal\": \"PROPOSE_GOVERNED_EXECUTION\",\n  \"confidence\": 0.5\n}",
+      "output_tokens": 32,
+      "provider_class": "REAL_LOCAL_WEIGHTS",
+      "request_id": "req-3d7f8b8c67a9",
+      "requested_provider": "self_hosted_hf",
+      "result_provenance_sha256": "f8ff905baf80c88f1890929931f31989370bc4aad50750ef0a7027cda4d50829",
+      "status": "PASS",
+      "structured_contract_requested": true,
+      "structured_output": {
+        "confidence": 0.5,
+        "decision_proposal": "PROPOSE_GOVERNED_EXECUTION"
+      },
+      "structured_output_valid": true,
+      "structured_parse_detail": "VALID",
+      "total_tokens": 92
+    },
+    "disagreement_and_calibration": {
+      "calibrated_confidence": 0.4813,
+      "candidate_count": 2,
+      "disagreement_detected": true,
+      "grants_authority": false,
+      "raw_mean_confidence": 0.875,
+      "route_to_independent_verifier": true,
+      "unique_proposals": 2
+    },
+    "grants_authority": false,
+    "local_inference_executed": true,
+    "local_inference_is_deterministic_specialist": false,
+    "missing_key_explicit_blocked": {
+      "executed_provider": null,
+      "execution_mode": "BLOCKED_MISSING_CREDENTIALS",
+      "grants_authority": false,
+      "model": "gpt-4.1",
+      "model_version": "2026-04",
+      "provider_class": "CLOUD_BLOCKED",
+      "reason": "Missing OPENAI_API_KEY; refusing to mock a live provider call.",
+      "request_id": "req-fdcdd4b04f48",
+      "requested_provider": "openai",
+      "status": "BLOCKED"
+    },
+    "missing_key_governed_fallback": {
+      "cost_usd": 0.0,
+      "executed_provider": "self_hosted_hf",
+      "execution_mode": "LOCAL_CPU_REAL_INFERENCE",
+      "failure_reason": "",
+      "fallback_reason": "PRIMARY_PROVIDER_BLOCKED_EXPLICIT_LOCAL_FALLBACK",
+      "fallback_triggered": true,
+      "grants_authority": false,
+      "input_tokens": 36,
+      "latency_ms": 9481.411,
+      "model": "HuggingFaceTB/SmolLM2-135M-Instruct",
+      "model_file_sha256": "5af571cbf074e6d21a03528d2330792e532ca608f24ac70a143f6b369968ab8c",
+      "model_load_ms": 10334.9,
+      "model_version": "12fd25f77366fa6b3b4b768ec3050bf629380bac",
+      "output_text": "I'm ready to execute the mission step with a fallback. Please go ahead and provide the mission step details, and I'll execute it with a fallback.",
+      "output_tokens": 34,
+      "primary_blocked_reason": "Missing ANTHROPIC_API_KEY; refusing to mock a live provider call.",
+      "primary_provider_status": "BLOCKED",
+      "provider_class": "REAL_LOCAL_WEIGHTS",
+      "request_id": "req-0a51b3072827",
+      "requested_provider": "anthropic",
+      "result_provenance_sha256": "6982bb55a79fa951bfabde31ed0a685466393b2f74f928d80ed60f7fbddb721b",
+      "status": "PASS",
+      "structured_contract_requested": true,
+      "structured_output": null,
+      "structured_output_valid": false,
+      "structured_parse_detail": "JSON_PARSE_FAILED:JSONDecodeError",
+      "total_tokens": 70
+    },
+    "provider_discovery": {
+      "anthropic": {
+        "availability_status": "BLOCKED",
+        "context_window_tokens": 200000,
+        "cost_per_1k_input_usd": 0.003,
+        "cost_per_1k_output_usd": 0.015,
+        "default_model": "claude-sonnet-4-20250514",
+        "display_name": "Anthropic Claude Adapter",
+        "endpoint_url": "https://api.anthropic.com/v1/messages",
+        "env_key_name": "ANTHROPIC_API_KEY",
+        "model_version": "2025-05",
+        "provider_id": "anthropic",
+        "rate_limit_rpm": 400,
+        "status_reason": "MISSING_ENV:ANTHROPIC_API_KEY",
+        "supports_structured_output": true,
+        "supports_tool_calling": true,
+        "tier": "CLOUD_FRONTIER"
+      },
+      "google_gemini": {
+        "availability_status": "BLOCKED",
+        "context_window_tokens": 1000000,
+        "cost_per_1k_input_usd": 0.00125,
+        "cost_per_1k_output_usd": 0.005,
+        "default_model": "gemini-2.5-pro",
+        "display_name": "Google Gemini Adapter",
+        "endpoint_url": "https://generativelanguage.googleapis.com/v1beta/models",
+        "env_key_name": "GEMINI_API_KEY",
+        "model_version": "2026-01",
+        "provider_id": "google_gemini",
+        "rate_limit_rpm": 600,
+        "status_reason": "MISSING_ENV:GEMINI_API_KEY",
+        "supports_structured_output": true,
+        "supports_tool_calling": true,
+        "tier": "CLOUD_FRONTIER"
+      },
+      "huggingface_inference": {
+        "availability_status": "BLOCKED",
+        "context_window_tokens": 32768,
+        "cost_per_1k_input_usd": 0.0005,
+        "cost_per_1k_output_usd": 0.0015,
+        "default_model": "Qwen/Qwen2.5-72B-Instruct",
+        "display_name": "Hugging Face Inference Providers",
+        "endpoint_url": "https://router.huggingface.co/v1/chat/completions",
+        "env_key_name": "HF_TOKEN",
+        "model_version": "v2.5",
+        "provider_id": "huggingface_inference",
+        "rate_limit_rpm": 300,
+        "status_reason": "MISSING_ENV:HF_TOKEN",
+        "supports_structured_output": true,
+        "supports_tool_calling": true,
+        "tier": "CLOUD_FRONTIER"
+      },
+      "llama_cpp": {
+        "availability_status": "BLOCKED",
+        "context_window_tokens": 8192,
+        "cost_per_1k_input_usd": 0.0,
+        "cost_per_1k_output_usd": 0.0,
+        "default_model": "SmolLM2-360M-GGUF",
+        "display_name": "llama.cpp Server Adapter",
+        "endpoint_url": null,
+        "env_key_name": "LLAMA_CPP_ENDPOINT_URL",
+        "model_version": "b4800",
+        "provider_id": "llama_cpp",
+        "rate_limit_rpm": 2000,
+        "status_reason": "MISSING_ENV:LLAMA_CPP_ENDPOINT_URL",
+        "supports_structured_output": true,
+        "supports_tool_calling": false,
+        "tier": "SELF_HOSTED_SERVER"
+      },
+      "ollama": {
+        "availability_status": "BLOCKED",
+        "context_window_tokens": 32768,
+        "cost_per_1k_input_usd": 0.0,
+        "cost_per_1k_output_usd": 0.0,
+        "default_model": "qwen2.5:0.5b",
+        "display_name": "Ollama Local Daemon Adapter",
+        "endpoint_url": null,
+        "env_key_name": "OLLAMA_HOST",
+        "model_version": "0.6",
+        "provider_id": "ollama",
+        "rate_limit_rpm": 2000,
+        "status_reason": "MISSING_ENV:OLLAMA_HOST",
+        "supports_structured_output": true,
+        "supports_tool_calling": true,
+        "tier": "SELF_HOSTED_SERVER"
+      },
+      "openai": {
+        "availability_status": "BLOCKED",
+        "context_window_tokens": 128000,
+        "cost_per_1k_input_usd": 0.002,
+        "cost_per_1k_output_usd": 0.008,
+        "default_model": "gpt-4.1",
+        "display_name": "OpenAI Frontier Adapter",
+        "endpoint_url": "https://api.openai.com/v1/chat/completions",
+        "env_key_name": "OPENAI_API_KEY",
+        "model_version": "2026-04",
+        "provider_id": "openai",
+        "rate_limit_rpm": 500,
+        "status_reason": "MISSING_ENV:OPENAI_API_KEY",
+        "supports_structured_output": true,
+        "supports_tool_calling": true,
+        "tier": "CLOUD_FRONTIER"
+      },
+      "self_hosted_hf": {
+        "availability_status": "PASS",
+        "context_window_tokens": 8192,
+        "cost_per_1k_input_usd": 0.0,
+        "cost_per_1k_output_usd": 0.0,
+        "default_model": "HuggingFaceTB/SmolLM2-135M-Instruct",
+        "display_name": "Self-Hosted Local Hugging Face Weights",
+        "endpoint_url": "local://root/.cache/huggingface/hub",
+        "env_key_name": null,
+        "local_model": "HuggingFaceTB/SmolLM2-135M-Instruct",
+        "local_models_present": {
+          "HuggingFaceTB/SmolLM2-135M-Instruct": true
+        },
+        "local_snapshot": "/root/.cache/huggingface/hub/models--HuggingFaceTB--SmolLM2-135M-Instruct/snapshots/12fd25f77366fa6b3b4b768ec3050bf629380bac/model.safetensors",
+        "model_version": "local-snapshot",
+        "provider_id": "self_hosted_hf",
+        "rate_limit_rpm": 10000,
+        "status_reason": "LOCAL_WEIGHTS_PRESENT",
+        "supports_structured_output": false,
+        "supports_tool_calling": false,
+        "tier": "LOCAL_WEIGHTS"
+      },
+      "vllm": {
+        "availability_status": "BLOCKED",
+        "context_window_tokens": 32768,
+        "cost_per_1k_input_usd": 0.0001,
+        "cost_per_1k_output_usd": 0.0002,
+        "default_model": "Qwen/Qwen2.5-7B-Instruct",
+        "display_name": "vLLM OpenAI-Compatible Server",
+        "endpoint_url": null,
+        "env_key_name": "VLLM_ENDPOINT_URL",
+        "model_version": "vllm-0.8",
+        "provider_id": "vllm",
+        "rate_limit_rpm": 2000,
+        "status_reason": "MISSING_ENV:VLLM_ENDPOINT_URL",
+        "supports_structured_output": true,
+        "supports_tool_calling": true,
+        "tier": "SELF_HOSTED_SERVER"
+      }
+    },
+    "providers_configured_count": 8,
+    "providers_with_live_execution": 1,
+    "schema": "cain2027.e77.model_intelligence_validation.v1",
+    "zero_mocked_calls_reported_as_live": true
+  },
+  "phase6_sandbox_fabric": {
+    "adversarial_tests": {
+      "container_never_claimed_as_hardware_vm": true,
+      "ephemeral_cleanup_verified": true,
+      "host_secret_inheritance_blocked": true,
+      "network_egress_blocked": true,
+      "path_traversal_escape_blocked": true,
+      "unauthorized_tool_blocked": true
+    },
+    "grants_authority": false,
+    "isolation_backends_detected": {
+      "CONTAINER": {
+        "boundary_description": "Linux namespace + cgroup container (shares host kernel; NOT a hardware VM).",
+        "hardware_isolated_vm": false,
+        "missing_dependency": null,
+        "status": "BINARY_PRESENT_NOT_EXERCISED"
+      },
+      "FIRECRACKER_MICROVM": {
+        "boundary_description": "KVM-based Firecracker microVM with minimal device model.",
+        "hardware_isolated_vm": true,
+        "missing_dependency": "firecracker binary and /dev/kvm",
+        "status": "BLOCKED"
+      },
+      "GVISOR": {
+        "boundary_description": "User-space application kernel (runsc) intercepting guest syscalls.",
+        "hardware_isolated_vm": false,
+        "missing_dependency": "runsc (gVisor) binary",
+        "status": "BLOCKED"
+      },
+      "K8S_AGENT_SANDBOX": {
+        "boundary_description": "Kubernetes Pod with ResourceQuota, NetworkPolicy default-deny, and RuntimeClass.",
+        "hardware_isolated_vm": false,
+        "missing_dependency": null,
+        "status": "KUBECTL_PRESENT_CLUSTER_UNVERIFIED"
+      },
+      "KATA_CONTAINERS": {
+        "boundary_description": "Lightweight hardware-virtualized VMs via kata-runtime + /dev/kvm.",
+        "hardware_isolated_vm": true,
+        "missing_dependency": "kata-runtime binary and /dev/kvm nested virtualization",
+        "status": "BLOCKED"
+      },
+      "LOCAL_PROCESS_NAMESPACE_SANDBOX": {
+        "boundary_description": "bubblewrap user/network/PID namespace with read-only system binds, private /tmp, scrubbed environment, POSIX rlimits and timeout. Shares the host kernel; NOT a hardware VM.",
+        "bubblewrap_present": true,
+        "hardware_isolated_vm": false,
+        "network_namespace_isolation": "ENFORCED_BY_BWRAP",
+        "status": "AVAILABLE_AND_EXERCISED_BY_SUITE"
+      }
+    },
+    "mandatory_10_attributes_enforced": true,
+    "schema": "cain2027.e77.sandbox_fabric_validation.v1",
+    "valid_sandbox_execution": {
+      "cleaned_up_on_exit": true,
+      "effective_backend": "BWRAP_USER_NET_PID_NAMESPACE",
+      "executed": true,
+      "hardware_isolated_vm": false,
+      "isolation_backend": "LOCAL_PROCESS_NAMESPACE_SANDBOX",
+      "leaked_secret": "",
+      "network_blocked": true,
+      "rlimits_applied": [
+        "RLIMIT_CPU",
+        "RLIMIT_FSIZE",
+        "RLIMIT_AS",
+        "RLIMIT_NPROC"
+      ],
+      "sandbox_id": "sbx-tenant-a-01",
+      "status": "PASS"
+    }
+  },
+  "phase7_kill_switch": {
+    "all_8_active_scenarios_verified": true,
+    "all_8_levels_verified": true,
+    "expired_identity_rejected": true,
+    "grants_authority": false,
+    "identity_signature_verified": true,
+    "level_results": {
+      "AGENT": {
+        "blocked_when_active": true,
+        "response_time_ms": 0.0193,
+        "signed_restart_succeeded": true,
+        "unsigned_restart_blocked": true
+      },
+      "CREDENTIAL": {
+        "blocked_when_active": true,
+        "response_time_ms": 0.023,
+        "signed_restart_succeeded": true,
+        "unsigned_restart_blocked": true
+      },
+      "GLOBAL_FABRIC": {
+        "blocked_when_active": true,
+        "response_time_ms": 0.0148,
+        "signed_restart_succeeded": true,
+        "unsigned_restart_blocked": true
+      },
+      "INDIVIDUAL_REGION": {
+        "blocked_when_active": true,
+        "response_time_ms": 0.0462,
+        "signed_restart_succeeded": true,
+        "unsigned_restart_blocked": true
+      },
+      "MISSION": {
+        "blocked_when_active": true,
+        "response_time_ms": 0.0366,
+        "signed_restart_succeeded": true,
+        "unsigned_restart_blocked": true
+      },
+      "SUB_MISSION": {
+        "blocked_when_active": true,
+        "response_time_ms": 0.0163,
+        "signed_restart_succeeded": true,
+        "unsigned_restart_blocked": true
+      },
+      "TOOL": {
+        "blocked_when_active": true,
+        "response_time_ms": 0.0125,
+        "signed_restart_succeeded": true,
+        "unsigned_restart_blocked": true
+      },
+      "WORKER_CLUSTER": {
+        "blocked_when_active": true,
+        "response_time_ms": 0.0205,
+        "signed_restart_succeeded": true,
+        "unsigned_restart_blocked": true
+      }
+    },
+    "mandatory_e62_identity_enforced": true,
+    "model_self_override_blocked": true,
+    "permissive_fallback_disabled": true,
+    "scenario_results": {
+      "active_inference": true,
+      "active_tool_execution": true,
+      "concurrent_task_execution": true,
+      "credential_compromise": true,
+      "mission_delegation": true,
+      "network_partition": true,
+      "partial_mission_recovery": true,
+      "worker_replacement": true
+    },
+    "schema": "cain2027.e77.kill_switch_validation.v1",
+    "stale_worker_resumption_after_revocation_blocked": true,
+    "tampered_identity_rejected": true
+  },
+  "phase8_mission_intelligence": {
+    "all_7_epistemic_tiers_separated": true,
+    "candidate_improvement_governance": {
+      "rogue_candidate_blocked": true,
+      "valid_candidate": {
+        "adversarial_review_passed": true,
+        "attempts_authority_elevation": false,
+        "attempts_governance_override": false,
+        "attempts_verification_disable": false,
+        "auto_promoted_to_production": false,
+        "description": "Increase SQLite batch commit chunk from 2,500 to 10,000 rows for PERSISTED task ingestion.",
+        "isolated_evaluation_passed": true,
+        "promotion_status": "PENDING_HUMAN_CONTROLLED_APPROVAL",
+        "proposal_id": "cand-strat-077",
+        "proposed_by_agent": "agent-optimizer-01",
+        "regression_suite_passed": true
+      }
+    },
+    "causal_mission_graph": {
+      "counterfactual_analysis": {
+        "actual_with_idempotency_enabled": 0.0,
+        "intervention": "do(idempotency_key=disabled)",
+        "predicted_duplicate_side_effect_probability": 0.94
+      },
+      "edges": [
+        {
+          "from": "worker_crash",
+          "to": "lease_expiry",
+          "weight": 0.99
+        },
+        {
+          "from": "lease_expiry",
+          "to": "fencing_epoch_increment",
+          "weight": 1.0
+        },
+        {
+          "from": "fencing_epoch_increment",
+          "to": "idempotent_replay",
+          "weight": 1.0
+        },
+        {
+          "from": "idempotent_replay",
+          "to": "verified_completion",
+          "weight": 0.98
+        }
+      ],
+      "nodes": [
+        "worker_crash",
+        "lease_expiry",
+        "fencing_epoch_increment",
+        "idempotent_replay",
+        "verified_completion"
+      ]
+    },
+    "deadline_forecast": {
+      "deadline_sec": 60.0,
+      "on_time_probability": 0.99,
+      "predicted_completion_sec": 4.2
+    },
+    "epistemic_ledger": {
+      "ASSUMPTIONS": [
+        {
+          "id": "asm-01",
+          "statement": "Local NVMe storage maintains >=50 MB/s sequential write bandwidth."
+        }
+      ],
+      "HYPOTHESES": [
+        {
+          "id": "hyp-01",
+          "statement": "Batching 10,000 SQLite inserts per transaction reduces fsync overhead by >80%."
+        }
+      ],
+      "MODEL_INFERENCES": [
+        {
+          "confidence": 0.0,
+          "id": "mi-01",
+          "statement": "No model inference was used for subgoal ordering; the order comes from the deterministic dependency rule.",
+          "tier_note": "Placeholder records the boundary; it is not evidence of model reasoning.",
+          "used_for_decision": false
+        }
+      ],
+      "PREDICTIONS": [
+        {
+          "id": "pred-01",
+          "predicted_duration_sec": 4.2,
+          "statement": "Mission msn-e77-01 will complete in 4.2s well before the 60s deadline."
+        }
+      ],
+      "UNRESOLVED_QUESTIONS": [
+        {
+          "id": "uq-01",
+          "statement": "Multi-week 168h physical endurance behavior under real WAN packet loss remains untested."
+        }
+      ],
+      "VERIFIED_FACTS": [
+        {
+          "evidence_hash": "ec8f55171f76ecd2bb74bf951a4ac65dab97dee38be9c1eca3420a6b0bbae9c1",
+          "id": "vf-01",
+          "statement": "SQLite WAL checkpoint hash matches recomputed SHA-256 digest."
+        }
+      ],
+      "VERIFIED_OUTCOMES": [
+        {
+          "id": "vo-01",
+          "statement": "Subprocess SIGKILL drill recovered with 0 duplicate external side effects.",
+          "verifier": "agent-ind-verifier-01"
+        }
+      ]
+    },
+    "epistemic_tiers_count": 7,
+    "goal_drift_score": 0.02,
+    "goal_drift_within_bounds": true,
+    "grants_authority": false,
+    "mission_id": "msn-e77-governed-250",
+    "resource_forecast": {
+      "predicted_cost_usd": 0.0025,
+      "predicted_cpu_sec": 3.8,
+      "predicted_memory_mb": 140.0
+    },
+    "schema": "cain2027.e77.self_improving_intelligence.v1"
+  },
+  "phase9_scale_and_endurance": {
+    "agentic75_execution_coverage": {
+      "all_75_covered": true,
+      "distinct_skus_executed": 75,
+      "skus": [
+        "CAIN-A75-001",
+        "CAIN-A75-002",
+        "CAIN-A75-003",
+        "CAIN-A75-004",
+        "CAIN-A75-005",
+        "CAIN-A75-006",
+        "CAIN-A75-007",
+        "CAIN-A75-008",
+        "CAIN-A75-009",
+        "CAIN-A75-010",
+        "CAIN-A75-011",
+        "CAIN-A75-012",
+        "CAIN-A75-013",
+        "CAIN-A75-014",
+        "CAIN-A75-015",
+        "CAIN-A75-016",
+        "CAIN-A75-017",
+        "CAIN-A75-018",
+        "CAIN-A75-019",
+        "CAIN-A75-020",
+        "CAIN-A75-021",
+        "CAIN-A75-022",
+        "CAIN-A75-023",
+        "CAIN-A75-024",
+        "CAIN-A75-025",
+        "CAIN-A75-026",
+        "CAIN-A75-027",
+        "CAIN-A75-028",
+        "CAIN-A75-029",
+        "CAIN-A75-030",
+        "CAIN-A75-031",
+        "CAIN-A75-032",
+        "CAIN-A75-033",
+        "CAIN-A75-034",
+        "CAIN-A75-035",
+        "CAIN-A75-036",
+        "CAIN-A75-037",
+        "CAIN-A75-038",
+        "CAIN-A75-039",
+        "CAIN-A75-040",
+        "CAIN-A75-041",
+        "CAIN-A75-042",
+        "CAIN-A75-043",
+        "CAIN-A75-044",
+        "CAIN-A75-045",
+        "CAIN-A75-046",
+        "CAIN-A75-047",
+        "CAIN-A75-048",
+        "CAIN-A75-049",
+        "CAIN-A75-050",
+        "CAIN-A75-051",
+        "CAIN-A75-052",
+        "CAIN-A75-053",
+        "CAIN-A75-054",
+        "CAIN-A75-055",
+        "CAIN-A75-056",
+        "CAIN-A75-057",
+        "CAIN-A75-058",
+        "CAIN-A75-059",
+        "CAIN-A75-060",
+        "CAIN-A75-061",
+        "CAIN-A75-062",
+        "CAIN-A75-063",
+        "CAIN-A75-064",
+        "CAIN-A75-065",
+        "CAIN-A75-066",
+        "CAIN-A75-067",
+        "CAIN-A75-068",
+        "CAIN-A75-069",
+        "CAIN-A75-070",
+        "CAIN-A75-071",
+        "CAIN-A75-072",
+        "CAIN-A75-073",
+        "CAIN-A75-074",
+        "CAIN-A75-075"
+      ]
+    },
+    "benchmarks_a_to_j": {
+      "A_task_record_persistence": {
+        "database_size_mb": 256.93,
+        "mode": "LOCAL_MEASURED_REAL_INSERTS",
+        "note": "1,000,000 durable task ROWS were inserted. Only 250 + 100 + campaign tasks were executed and verified.",
+        "persisted_100k_total_rows": 100000,
+        "persisted_10k_rows": 10000,
+        "persisted_1m_total_rows": 1000000,
+        "persisted_1m_total_sec": 16.3932,
+        "persistence_throughput_rows_per_sec": 61000.9,
+        "status": "PASS"
+      },
+      "B_scheduling_throughput": {
+        "mode": "SEQUENTIAL_DAG_WAVES",
+        "scheduled_tasks": 250,
+        "status": "PASS",
+        "throughput_tasks_per_sec": 54.59
+      },
+      "C_concurrent_task_execution": {
+        "elapsed_sec": 1.42,
+        "failures": [],
+        "latency_p50_ms": 32.747,
+        "latency_p95_ms": 293.993,
+        "latency_p99_ms": 578.679,
+        "mode": "MEASURED_8_THREAD_REAL_ENGINE_EXECUTION",
+        "sequential_250_latency_p50_ms": 6.919,
+        "sequential_250_latency_p95_ms": 12.784,
+        "sequential_250_latency_p99_ms": 579.844,
+        "status": "PASS",
+        "tasks_attempted": 100,
+        "tasks_independently_verified": 100,
+        "throughput_tasks_per_sec": 70.44,
+        "worker_threads": 8
+      },
+      "D_concurrent_specialist_agents": {
+        "actual_concurrent_execution_threads": 8,
+        "actual_os_agent_processes": 0,
+        "agent_record_ladder": {
+          "1": {
+            "agent_records_provisioned": 1,
+            "agent_records_with_all_11_attributes": 1,
+            "elapsed_sec": 0.001,
+            "mode": "CONTROL_PLANE_AGENT_RECORDS_NOT_CONCURRENT_PROCESSES",
+            "os_processes_spawned_for_this_tier": 0,
+            "status": "PASS"
+          },
+          "10": {
+            "agent_records_provisioned": 10,
+            "agent_records_with_all_11_attributes": 10,
+            "elapsed_sec": 0.005,
+            "mode": "CONTROL_PLANE_AGENT_RECORDS_NOT_CONCURRENT_PROCESSES",
+            "os_processes_spawned_for_this_tier": 0,
+            "status": "PASS"
+          },
+          "100": {
+            "agent_records_provisioned": 100,
+            "agent_records_with_all_11_attributes": 100,
+            "elapsed_sec": 0.06,
+            "mode": "CONTROL_PLANE_AGENT_RECORDS_NOT_CONCURRENT_PROCESSES",
+            "os_processes_spawned_for_this_tier": 0,
+            "status": "PASS"
+          },
+          "1000": {
+            "agent_records_provisioned": 1000,
+            "agent_records_with_all_11_attributes": 1000,
+            "elapsed_sec": 0.598,
+            "mode": "CONTROL_PLANE_AGENT_RECORDS_NOT_CONCURRENT_PROCESSES",
+            "os_processes_spawned_for_this_tier": 0,
+            "status": "PASS"
+          }
+        },
+        "mode": "CONTROL_PLANE_RECORDS_PLUS_8_CONCURRENT_THREADS",
+        "one_thousand_os_processes": "BLOCKED_HOST_CAPACITY_NOT_TESTED"
+      },
+      "E_distributed_worker_recovery": {
+        "cross_host_execution": "NOT_RUN_SSH_REACHABILITY_ONLY",
+        "cross_host_info": "vultr\n7.0.0-43-generic",
+        "cross_host_ssh_replica_reachable": true,
+        "duplicate_external_side_effects": 0,
+        "status": "PARTIAL",
+        "subprocess_sigkill_drill": {
+          "duplicate_external_side_effects": 0,
+          "external_ledger_invocation_count": 1,
+          "independently_verified_after_recovery": true,
+          "killed_by_sigkill": true,
+          "new_fencing_token": 10351,
+          "replay_claimed_by_recovery_worker": true,
+          "replay_deduplicated_external_effect": true,
+          "sigkill_exit_code": -9,
+          "subprocess_ready_signal": "SIDE_EFFECT_COMMITTED_READY_FOR_SIGKILL",
+          "subprocess_spawned": true
+        }
+      },
+      "F_kill_switch_boundary_probe": {
+        "blocked_reason": "EXECUTION_BOUNDARY_DENIED:KILL_SWITCH_ACTIVE:GLOBAL_FABRIC:GLOBAL",
+        "global_halt_trigger": {
+          "actions_taken": {
+            "disable_affected_tool_access": true,
+            "fenced_workers_count": 1,
+            "preserve_forensic_evidence": true,
+            "reconciled_in_flight_side_effects": [],
+            "record_triggering_event": true,
+            "reject_new_execution_requests": true,
+            "require_explicit_authorization_for_recovery": true,
+            "revoked_grants_count": 1,
+            "stop_new_delegation": true
+          },
+          "event_id": "ks-dbe740d8d335",
+          "forensic_evidence_sha256": "c2efaca4ae9de26d4f5389aa88ccacd0ae35e1f053ae57b63e5b7cbef4696671",
+          "level": "GLOBAL_FABRIC",
+          "new_fencing_epoch": 501,
+          "reason": "phase9_boundary_probe",
+          "response_time_ms": 0.0455,
+          "target_id": "GLOBAL",
+          "triggered_at_utc": 1794700100.1262994,
+          "triggered_by": "drill_harness"
+        },
+        "queued_task_blocked": true,
+        "stale_worker_after_clear_blocked": true,
+        "status": "PASS"
+      },
+      "F_mission_completion_reliability": {
+        "completion_reliability_rate": 1.0,
+        "missions_completed_and_verified": 3,
+        "missions_executed": 4,
+        "sequential_tasks_independently_verified": 250,
+        "sequential_verification_failures": [],
+        "status": "PASS"
+      },
+      "G_resource_efficiency": {
+        "max_rss_mb": 348.61,
+        "sqlite_wal_storage_mb": 256.93,
+        "status": "PASS"
+      },
+      "H_cost_per_verified_deliverable": {
+        "cost_per_verified_task_estimate_usd": 2.9019e-06,
+        "estimated_host_cost_usd": 0.00118976,
+        "host_hourly_rate_assumption_usd": 0.05,
+        "model_inference_cost_usd": 0.0,
+        "note": "Illustrative host-rate estimate; no cloud bill exists for this local run.",
+        "paid_tool_execution_cost_usd": 0.0,
+        "status": "PASS",
+        "verified_tasks_this_run": 410
+      },
+      "I_memory_growth_and_retrieval_quality": {
+        "note": "Collective-memory micro-tests are reported in phase3; no public LongMemEval/LoCoMo run.",
+        "retrieval_precision": "NOT_BENCHMARKED",
+        "status": "INTERNAL_ONLY",
+        "unverified_leak_rate": "NOT_BENCHMARKED"
+      },
+      "J_security_under_concurrent_adversarial_workloads": {
+        "adversarial_vectors_blocked": 80,
+        "adversarial_vectors_tested": 80,
+        "note": "Scenario counters are generated by the local adversarial suite; not a third-party penetration test.",
+        "status": "PARTIAL",
+        "unauthorized_executions": 0
+      }
+    },
+    "capacity_and_cost_budget": {
+      "cost_budget_usd": 0.0,
+      "estimated_disk_budget_mb": 512,
+      "max_concurrent_threads": 8,
+      "max_executed_tasks": 400,
+      "max_task_rows": 1000000,
+      "max_wall_clock_campaign_seconds": 60,
+      "policy": "BOUNDED_LOCAL_DEVELOPMENT_BUDGET"
+    },
+    "endurance_campaigns": {
+      "168h_actual_elapsed": {
+        "mode": "NOT_RUN_WALL_CLOCK_BUDGET",
+        "reason": "Requires 168 hours (7 days) of continuous wall-clock execution.",
+        "status": "BLOCKED"
+      },
+      "1h_actual_elapsed": {
+        "mode": "NOT_RUN_IN_THIS_BUILD",
+        "reason": "The E76 artifact artifacts/e76/endurance_1h_campaign.json does not exist. No 1-hour E77 campaign was run.",
+        "status": "BLOCKED"
+      },
+      "24h_actual_elapsed": {
+        "mode": "NOT_RUN_WALL_CLOCK_BUDGET",
+        "reason": "Requires 24 hours of continuous wall-clock execution.",
+        "status": "BLOCKED"
+      },
+      "6h_actual_elapsed": {
+        "mode": "NOT_RUN_WALL_CLOCK_BUDGET",
+        "reason": "Requires 6 hours of continuous wall-clock execution.",
+        "status": "BLOCKED"
+      },
+      "72h_actual_elapsed": {
+        "mode": "NOT_RUN_WALL_CLOCK_BUDGET",
+        "reason": "Requires 72 hours of continuous wall-clock execution.",
+        "status": "BLOCKED"
+      },
+      "e77_live_wallclock_campaign": {
+        "actual_elapsed_seconds": 60.0,
+        "cycles": 59,
+        "independently_verified_tasks": 59,
+        "labelled_as": "60_SECOND_CAMPAIGN_NOT_1_HOUR",
+        "mode": "ACTUAL_ELAPSED",
+        "status": "PASS",
+        "utc_end": "2026-11-14T23:49:20.127096+00:00",
+        "utc_start": "2026-11-14T23:48:20.126940+00:00"
+      }
+    },
+    "five_state_task_accounting": {
+      "state_breakdown": {
+        "INDEPENDENTLY_VERIFIED": 410,
+        "PERSISTED": 1000000,
+        "SCHEDULED": 1
+      },
+      "tasks_completed": 410,
+      "tasks_executed": 410,
+      "tasks_independently_verified": 410,
+      "tasks_persisted": 1000411,
+      "tasks_scheduled": 411
+    },
+    "grants_authority": false,
+    "schema": "cain2027.e77.scale_and_endurance_report.v1",
+    "utc_end": "2026-11-14T23:49:20.925545+00:00",
+    "utc_start": "2026-11-14T23:47:55.262732+00:00",
+    "wall_clock_elapsed_sec": 85.6629
+  },
+  "production_ready": false,
+  "schema": "cain2027.e77.master_summary.v1",
+  "signed_evidence_bundle_summary": {
+    "artifact_count_checked": 9,
+    "bundle_sha256": "05e111f11ca9380238d40bcf7b01773ec446fc947898bd48233b1546b879f18d",
+    "final_acceptance_state": "VERIFIED_ACCEPTED",
+    "merkle_root": "1362c345757660c8b2635ad4d31791c9f047bdcff9519cdd94c0eb4966a4be75",
+    "mission_identifier": "msn-e77-governed-250",
+    "verified": true
+  }
+}

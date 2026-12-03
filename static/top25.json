@@ -1,0 +1,2119 @@
+{
+ "schema": "cain42.top25.v1",
+ "site": "https://cainstudio.online",
+ "hub": "/top25.html",
+ "note": "Own checks were run by FIRME AI CORPORATION, not by an independent party.",
+ "items": [
+  {
+   "rank": 1,
+   "slug": "keystone",
+   "name": "KEYSTONE",
+   "line": "Detect, AI-fix, sandbox-prove, sign: a fix you can re-check",
+   "own_check_2026_11_02": "bundle verifies; 4/4 current-rule fixes re-run identically",
+   "built": true,
+   "description": "KEYSTONE: a deterministic detector finds the defect, an AI model fixes it, a sandbox proves the fix with an independent test, and the result is signed into a hash-chained record anyone can re-check offline.",
+   "pages": [
+    {
+     "title": "Overview",
+     "path": "/top25-keystone.html"
+    },
+    {
+     "title": "Seller 0 \u00b7 Copy, paste, send",
+     "path": "/top25-keystone-sell-quick.html"
+    },
+    {
+     "title": "Seller 1 \u00b7 Start here",
+     "path": "/top25-keystone-sell-start.html"
+    },
+    {
+     "title": "Seller 2 \u00b7 The niche",
+     "path": "/top25-keystone-sell-niche.html"
+    },
+    {
+     "title": "Seller 3 \u00b7 Who buys",
+     "path": "/top25-keystone-sell-buyers.html"
+    },
+    {
+     "title": "Seller 4 \u00b7 The conversation",
+     "path": "/top25-keystone-sell-talk.html"
+    },
+    {
+     "title": "Seller 5 \u00b7 Offer and price",
+     "path": "/top25-keystone-sell-offer.html"
+    },
+    {
+     "title": "Seller 6 \u00b7 Rules and glossary",
+     "path": "/top25-keystone-sell-rules.html"
+    },
+    {
+     "title": "Attack lab",
+     "path": "/top25-keystone-lab.html"
+    },
+    {
+     "title": "How it works",
+     "path": "/top25-keystone-how-it-works.html"
+    },
+    {
+     "title": "Live demo",
+     "path": "/top25-keystone-demo.html"
+    },
+    {
+     "title": "Evidence",
+     "path": "/top25-keystone-evidence.html"
+    },
+    {
+     "title": "Verify it yourself",
+     "path": "/top25-keystone-verify.html"
+    },
+    {
+     "title": "Anatomy of a record",
+     "path": "/top25-keystone-record.html"
+    },
+    {
+     "title": "API",
+     "path": "/top25-keystone-api.html"
+    },
+    {
+     "title": "Limits",
+     "path": "/top25-keystone-limits.html"
+    },
+    {
+     "title": "Use cases and pricing",
+     "path": "/top25-keystone-use-cases.html"
+    },
+    {
+     "title": "2026-11-02 upgrade",
+     "path": "/top25-keystone-upgrade.html"
+    },
+    {
+     "title": "History",
+     "path": "/top25-keystone-history.html"
+    },
+    {
+     "title": "FAQ",
+     "path": "/top25-keystone-faq.html"
+    }
+   ]
+  },
+  {
+   "rank": 2,
+   "slug": "quorum-qaas",
+   "name": "Quorum-QaaS (4-region PBFT)",
+   "line": "Byzantine quorum co-signing with offline-verifiable certificates",
+   "own_check_2026_11_02": "live; DEGRADED 11-02 (1 of 4 replicas down)",
+   "built": true,
+   "description": "Quorum-QaaS: send a SHA-256 digest, a live 4-region Byzantine-fault-tolerant PBFT cluster orders and commits it, and you get a receipt of signed votes that verifies offline with no CAIN code.",
+   "pages": [
+    {
+     "title": "Overview",
+     "path": "/top25-quorum-qaas.html"
+    },
+    {
+     "title": "Seller 0 \u00b7 Copy, paste, send",
+     "path": "/top25-quorum-qaas-sell-quick.html"
+    },
+    {
+     "title": "Seller 1 \u00b7 Start here",
+     "path": "/top25-quorum-qaas-sell-start.html"
+    },
+    {
+     "title": "Seller 2 \u00b7 The niche",
+     "path": "/top25-quorum-qaas-sell-niche.html"
+    },
+    {
+     "title": "Seller 3 \u00b7 Who buys",
+     "path": "/top25-quorum-qaas-sell-buyers.html"
+    },
+    {
+     "title": "Seller 4 \u00b7 The conversation",
+     "path": "/top25-quorum-qaas-sell-talk.html"
+    },
+    {
+     "title": "Seller 5 \u00b7 Offer and price",
+     "path": "/top25-quorum-qaas-sell-offer.html"
+    },
+    {
+     "title": "Seller 6 \u00b7 Rules and glossary",
+     "path": "/top25-quorum-qaas-sell-rules.html"
+    },
+    {
+     "title": "Attack lab",
+     "path": "/top25-quorum-qaas-lab.html"
+    },
+    {
+     "title": "How it works",
+     "path": "/top25-quorum-qaas-how-it-works.html"
+    },
+    {
+     "title": "Live demo",
+     "path": "/top25-quorum-qaas-demo.html"
+    },
+    {
+     "title": "Evidence",
+     "path": "/top25-quorum-qaas-evidence.html"
+    },
+    {
+     "title": "Verify it yourself",
+     "path": "/top25-quorum-qaas-verify.html"
+    },
+    {
+     "title": "Anatomy of a receipt",
+     "path": "/top25-quorum-qaas-receipt.html"
+    },
+    {
+     "title": "The cluster",
+     "path": "/top25-quorum-qaas-cluster.html"
+    },
+    {
+     "title": "API",
+     "path": "/top25-quorum-qaas-api.html"
+    },
+    {
+     "title": "Limits",
+     "path": "/top25-quorum-qaas-limits.html"
+    },
+    {
+     "title": "Use cases",
+     "path": "/top25-quorum-qaas-use-cases.html"
+    },
+    {
+     "title": "2026-11-02 upgrade",
+     "path": "/top25-quorum-qaas-upgrade.html"
+    },
+    {
+     "title": "History",
+     "path": "/top25-quorum-qaas-history.html"
+    },
+    {
+     "title": "FAQ",
+     "path": "/top25-quorum-qaas-faq.html"
+    }
+   ]
+  },
+  {
+   "rank": 3,
+   "slug": "offline-verifiers",
+   "name": "Offline verifiers (NULLIUS)",
+   "line": "Standalone checkers that import no CAIN code",
+   "own_check_2026_11_02": "36/36",
+   "built": true,
+   "description": "NULLIUS: clean-room verifiers that import no CAIN code and check CAIN-42's published evidence against keys you pin. On 2026-11-02 we changed every field of the sample evidence, one at a time: 2,319 edits.",
+   "pages": [
+    {
+     "title": "Overview",
+     "path": "/top25-offline-verifiers.html"
+    },
+    {
+     "title": "Seller 0 \u00b7 Copy, paste, send",
+     "path": "/top25-offline-verifiers-sell-quick.html"
+    },
+    {
+     "title": "Seller 1 \u00b7 Start here",
+     "path": "/top25-offline-verifiers-sell-start.html"
+    },
+    {
+     "title": "Seller 2 \u00b7 The niche",
+     "path": "/top25-offline-verifiers-sell-niche.html"
+    },
+    {
+     "title": "Seller 3 \u00b7 Who buys",
+     "path": "/top25-offline-verifiers-sell-buyers.html"
+    },
+    {
+     "title": "Seller 4 \u00b7 The conversation",
+     "path": "/top25-offline-verifiers-sell-talk.html"
+    },
+    {
+     "title": "Seller 5 \u00b7 Offer and price",
+     "path": "/top25-offline-verifiers-sell-offer.html"
+    },
+    {
+     "title": "Seller 6 \u00b7 Rules and glossary",
+     "path": "/top25-offline-verifiers-sell-rules.html"
+    },
+    {
+     "title": "Attack lab",
+     "path": "/top25-offline-verifiers-lab.html"
+    },
+    {
+     "title": "How it works",
+     "path": "/top25-offline-verifiers-how-it-works.html"
+    },
+    {
+     "title": "The three verifiers",
+     "path": "/top25-offline-verifiers-the-three.html"
+    },
+    {
+     "title": "Live demo",
+     "path": "/top25-offline-verifiers-demo.html"
+    },
+    {
+     "title": "Evidence",
+     "path": "/top25-offline-verifiers-evidence.html"
+    },
+    {
+     "title": "Verify it yourself",
+     "path": "/top25-offline-verifiers-verify.html"
+    },
+    {
+     "title": "The verifier family",
+     "path": "/top25-offline-verifiers-family.html"
+    },
+    {
+     "title": "The 10-27 audit",
+     "path": "/top25-offline-verifiers-audit-1027.html"
+    },
+    {
+     "title": "Limits",
+     "path": "/top25-offline-verifiers-limits.html"
+    },
+    {
+     "title": "Use cases",
+     "path": "/top25-offline-verifiers-use-cases.html"
+    },
+    {
+     "title": "2026-11-02 upgrade",
+     "path": "/top25-offline-verifiers-upgrade.html"
+    },
+    {
+     "title": "History",
+     "path": "/top25-offline-verifiers-history.html"
+    },
+    {
+     "title": "FAQ",
+     "path": "/top25-offline-verifiers-faq.html"
+    }
+   ]
+  },
+  {
+   "rank": 4,
+   "slug": "falsework",
+   "name": "FALSEWORK",
+   "line": "Deterministic detector for fake-but-finished code",
+   "own_check_2026_11_02": "44/44; benchmark precision 1.0, blocking recall 0.548",
+   "built": true,
+   "description": "FALSEWORK: a deterministic detector for code that looks finished but is not. Precise and narrow: on 2026-11-02, 37 of 42 benchmark defects at the blocking grade, 0 false alarms, and 3 of 12 on a fresh blind set.",
+   "pages": [
+    {
+     "title": "Overview",
+     "path": "/top25-falsework.html"
+    },
+    {
+     "title": "Seller 0 \u00b7 Copy, paste, send",
+     "path": "/top25-falsework-sell-quick.html"
+    },
+    {
+     "title": "Seller 1 \u00b7 Start here",
+     "path": "/top25-falsework-sell-start.html"
+    },
+    {
+     "title": "Seller 2 \u00b7 The niche",
+     "path": "/top25-falsework-sell-niche.html"
+    },
+    {
+     "title": "Seller 3 \u00b7 Who buys",
+     "path": "/top25-falsework-sell-buyers.html"
+    },
+    {
+     "title": "Seller 4 \u00b7 The conversation",
+     "path": "/top25-falsework-sell-talk.html"
+    },
+    {
+     "title": "Seller 5 \u00b7 Offer and price",
+     "path": "/top25-falsework-sell-offer.html"
+    },
+    {
+     "title": "Seller 6 \u00b7 Rules and glossary",
+     "path": "/top25-falsework-sell-rules.html"
+    },
+    {
+     "title": "Attack lab",
+     "path": "/top25-falsework-lab.html"
+    },
+    {
+     "title": "How it works",
+     "path": "/top25-falsework-how-it-works.html"
+    },
+    {
+     "title": "The checks",
+     "path": "/top25-falsework-checks.html"
+    },
+    {
+     "title": "Live demo",
+     "path": "/top25-falsework-demo.html"
+    },
+    {
+     "title": "Evidence",
+     "path": "/top25-falsework-evidence.html"
+    },
+    {
+     "title": "False alarms",
+     "path": "/top25-falsework-false-alarms.html"
+    },
+    {
+     "title": "Blind tests",
+     "path": "/top25-falsework-blind.html"
+    },
+    {
+     "title": "Verify it yourself",
+     "path": "/top25-falsework-verify.html"
+    },
+    {
+     "title": "Limits",
+     "path": "/top25-falsework-limits.html"
+    },
+    {
+     "title": "Use cases and pricing",
+     "path": "/top25-falsework-use-cases.html"
+    },
+    {
+     "title": "2026-11-02 upgrade",
+     "path": "/top25-falsework-upgrade.html"
+    },
+    {
+     "title": "FAQ",
+     "path": "/top25-falsework-faq.html"
+    }
+   ]
+  },
+  {
+   "rank": 5,
+   "slug": "cain-audit",
+   "name": "cain_audit deliverables",
+   "line": "One command from engine to signed client deliverable",
+   "own_check_2026_11_02": "self-test 6/6",
+   "built": true,
+   "description": "cain_audit: one command turns CAIN-42's detectors into a signed client deliverable: report, findings and an evidence bundle the client verifies offline, plus a checker that proves the report is about their exact code.",
+   "pages": [
+    {
+     "title": "Overview",
+     "path": "/top25-cain-audit.html"
+    },
+    {
+     "title": "Seller 0 \u00b7 Copy, paste, send",
+     "path": "/top25-cain-audit-sell-quick.html"
+    },
+    {
+     "title": "Seller 1 \u00b7 Start here",
+     "path": "/top25-cain-audit-sell-start.html"
+    },
+    {
+     "title": "Seller 2 \u00b7 The niche",
+     "path": "/top25-cain-audit-sell-niche.html"
+    },
+    {
+     "title": "Seller 3 \u00b7 Who buys",
+     "path": "/top25-cain-audit-sell-buyers.html"
+    },
+    {
+     "title": "Seller 4 \u00b7 The conversation",
+     "path": "/top25-cain-audit-sell-talk.html"
+    },
+    {
+     "title": "Seller 5 \u00b7 Offer and price",
+     "path": "/top25-cain-audit-sell-offer.html"
+    },
+    {
+     "title": "Seller 6 \u00b7 Rules and glossary",
+     "path": "/top25-cain-audit-sell-rules.html"
+    },
+    {
+     "title": "Attack lab",
+     "path": "/top25-cain-audit-lab.html"
+    },
+    {
+     "title": "How it works",
+     "path": "/top25-cain-audit-how-it-works.html"
+    },
+    {
+     "title": "The deliverable",
+     "path": "/top25-cain-audit-deliverable.html"
+    },
+    {
+     "title": "A real sample",
+     "path": "/top25-cain-audit-sample.html"
+    },
+    {
+     "title": "Live demo",
+     "path": "/top25-cain-audit-demo.html"
+    },
+    {
+     "title": "Evidence",
+     "path": "/top25-cain-audit-evidence.html"
+    },
+    {
+     "title": "Verify it yourself",
+     "path": "/top25-cain-audit-verify.html"
+    },
+    {
+     "title": "The product line",
+     "path": "/top25-cain-audit-products.html"
+    },
+    {
+     "title": "Limits",
+     "path": "/top25-cain-audit-limits.html"
+    },
+    {
+     "title": "2026-11-02 upgrade",
+     "path": "/top25-cain-audit-upgrade.html"
+    },
+    {
+     "title": "FAQ",
+     "path": "/top25-cain-audit-faq.html"
+    }
+   ]
+  },
+  {
+   "rank": 6,
+   "slug": "vericoding",
+   "name": "VeriCoding (Z3)",
+   "line": "Real proofs or real counterexamples for Python functions",
+   "own_check_2026_11_02": "14/14",
+   "built": true,
+   "description": "VeriCoding: a small Python function plus a contract goes to the Z3 SMT solver, which returns a proof for every input or a concrete counterexample, signed and re-checkable offline.",
+   "pages": [
+    {
+     "title": "Overview",
+     "path": "/top25-vericoding.html"
+    },
+    {
+     "title": "Seller 0 \u00b7 Copy, paste, send",
+     "path": "/top25-vericoding-sell-quick.html"
+    },
+    {
+     "title": "Seller 1 \u00b7 Start here",
+     "path": "/top25-vericoding-sell-start.html"
+    },
+    {
+     "title": "Seller 2 \u00b7 The niche",
+     "path": "/top25-vericoding-sell-niche.html"
+    },
+    {
+     "title": "Seller 3 \u00b7 Who buys",
+     "path": "/top25-vericoding-sell-buyers.html"
+    },
+    {
+     "title": "Seller 4 \u00b7 The conversation",
+     "path": "/top25-vericoding-sell-talk.html"
+    },
+    {
+     "title": "Seller 5 \u00b7 Offer and price",
+     "path": "/top25-vericoding-sell-offer.html"
+    },
+    {
+     "title": "Seller 6 \u00b7 Rules and glossary",
+     "path": "/top25-vericoding-sell-rules.html"
+    },
+    {
+     "title": "Attack lab",
+     "path": "/top25-vericoding-lab.html"
+    },
+    {
+     "title": "How it works",
+     "path": "/top25-vericoding-how-it-works.html"
+    },
+    {
+     "title": "The supported subset",
+     "path": "/top25-vericoding-subset.html"
+    },
+    {
+     "title": "Live demo",
+     "path": "/top25-vericoding-demo.html"
+    },
+    {
+     "title": "Certificates",
+     "path": "/top25-vericoding-certificates.html"
+    },
+    {
+     "title": "Evidence",
+     "path": "/top25-vericoding-evidence.html"
+    },
+    {
+     "title": "Verify it yourself",
+     "path": "/top25-vericoding-verify.html"
+    },
+    {
+     "title": "Limits",
+     "path": "/top25-vericoding-limits.html"
+    },
+    {
+     "title": "Use cases",
+     "path": "/top25-vericoding-use-cases.html"
+    },
+    {
+     "title": "2026-11-02 upgrade",
+     "path": "/top25-vericoding-upgrade.html"
+    },
+    {
+     "title": "History",
+     "path": "/top25-vericoding-history.html"
+    },
+    {
+     "title": "FAQ",
+     "path": "/top25-vericoding-faq.html"
+    }
+   ]
+  },
+  {
+   "rank": 7,
+   "slug": "broker",
+   "name": "BROKER",
+   "line": "One-shot credentials bound to one exact request",
+   "own_check_2026_11_02": "17/17",
+   "built": true,
+   "description": "BROKER: AI agents get a signed credential for ONE action (method, path, exact body), valid for seconds and usable once, instead of a standing API key. Any service can verify it offline.",
+   "pages": [
+    {
+     "title": "Overview",
+     "path": "/top25-broker.html"
+    },
+    {
+     "title": "Seller 0 \u00b7 Copy, paste, send",
+     "path": "/top25-broker-sell-quick.html"
+    },
+    {
+     "title": "Seller 1 \u00b7 Start here",
+     "path": "/top25-broker-sell-start.html"
+    },
+    {
+     "title": "Seller 2 \u00b7 The niche",
+     "path": "/top25-broker-sell-niche.html"
+    },
+    {
+     "title": "Seller 3 \u00b7 Who buys",
+     "path": "/top25-broker-sell-buyers.html"
+    },
+    {
+     "title": "Seller 4 \u00b7 The conversation",
+     "path": "/top25-broker-sell-talk.html"
+    },
+    {
+     "title": "Seller 5 \u00b7 Offer and price",
+     "path": "/top25-broker-sell-offer.html"
+    },
+    {
+     "title": "Seller 6 \u00b7 Rules and glossary",
+     "path": "/top25-broker-sell-rules.html"
+    },
+    {
+     "title": "Attack lab",
+     "path": "/top25-broker-lab.html"
+    },
+    {
+     "title": "How it works",
+     "path": "/top25-broker-how-it-works.html"
+    },
+    {
+     "title": "Delegation",
+     "path": "/top25-broker-delegation.html"
+    },
+    {
+     "title": "Live demo",
+     "path": "/top25-broker-demo.html"
+    },
+    {
+     "title": "Evidence",
+     "path": "/top25-broker-evidence.html"
+    },
+    {
+     "title": "Verify it yourself",
+     "path": "/top25-broker-verify.html"
+    },
+    {
+     "title": "Path rules",
+     "path": "/top25-broker-paths.html"
+    },
+    {
+     "title": "API",
+     "path": "/top25-broker-api.html"
+    },
+    {
+     "title": "Limits",
+     "path": "/top25-broker-limits.html"
+    },
+    {
+     "title": "Use cases",
+     "path": "/top25-broker-use-cases.html"
+    },
+    {
+     "title": "2026-11-02 upgrade",
+     "path": "/top25-broker-upgrade.html"
+    },
+    {
+     "title": "FAQ",
+     "path": "/top25-broker-faq.html"
+    }
+   ]
+  },
+  {
+   "rank": 8,
+   "slug": "codeguard",
+   "name": "CODEGUARD",
+   "line": "Firewall for coding-agent shell commands",
+   "own_check_2026_11_02": "blind set D 26/30, 2/40 false alarms; 273 tests",
+   "built": true,
+   "description": "CODEGUARD: a deterministic gate in front of every shell command and file write a coding agent (Claude Code, Cursor, Codex-style agents) makes. DENY, ask a person, or allow, with a signed receipt. No model decides.",
+   "pages": [
+    {
+     "title": "Overview",
+     "path": "/top25-codeguard.html"
+    },
+    {
+     "title": "Seller 0 \u00b7 Copy, paste, send",
+     "path": "/top25-codeguard-sell-quick.html"
+    },
+    {
+     "title": "Seller 1 \u00b7 Start here",
+     "path": "/top25-codeguard-sell-start.html"
+    },
+    {
+     "title": "Seller 2 \u00b7 The niche",
+     "path": "/top25-codeguard-sell-niche.html"
+    },
+    {
+     "title": "Seller 3 \u00b7 Who buys",
+     "path": "/top25-codeguard-sell-buyers.html"
+    },
+    {
+     "title": "Seller 4 \u00b7 The conversation",
+     "path": "/top25-codeguard-sell-talk.html"
+    },
+    {
+     "title": "Seller 5 \u00b7 Offer and price",
+     "path": "/top25-codeguard-sell-offer.html"
+    },
+    {
+     "title": "Seller 6 \u00b7 Rules and glossary",
+     "path": "/top25-codeguard-sell-rules.html"
+    },
+    {
+     "title": "Attack lab",
+     "path": "/top25-codeguard-lab.html"
+    },
+    {
+     "title": "How it works",
+     "path": "/top25-codeguard-how-it-works.html"
+    },
+    {
+     "title": "Live demo",
+     "path": "/top25-codeguard-demo.html"
+    },
+    {
+     "title": "Evidence",
+     "path": "/top25-codeguard-evidence.html"
+    },
+    {
+     "title": "Blind set D",
+     "path": "/top25-codeguard-blind-d.html"
+    },
+    {
+     "title": "Verify it yourself",
+     "path": "/top25-codeguard-verify.html"
+    },
+    {
+     "title": "Install for Claude Code",
+     "path": "/top25-codeguard-install.html"
+    },
+    {
+     "title": "API",
+     "path": "/top25-codeguard-api.html"
+    },
+    {
+     "title": "Limits",
+     "path": "/top25-codeguard-limits.html"
+    },
+    {
+     "title": "Use cases",
+     "path": "/top25-codeguard-use-cases.html"
+    },
+    {
+     "title": "2026-11-02 upgrade",
+     "path": "/top25-codeguard-upgrade.html"
+    },
+    {
+     "title": "FAQ",
+     "path": "/top25-codeguard-faq.html"
+    }
+   ]
+  },
+  {
+   "rank": 9,
+   "slug": "approval",
+   "name": "APPROVAL",
+   "line": "N-of-M human approval that becomes one credential",
+   "own_check_2026_11_02": "blind set 19/26 held before fixes, 26/26 after; 94 tests",
+   "built": true,
+   "description": "APPROVAL: a person (or N of M people) approves the exact action an AI agent wants to run, by a one-time ballot or a Slack button, and the approval becomes one single-use credential for exactly that action.",
+   "pages": [
+    {
+     "title": "Overview",
+     "path": "/top25-approval.html"
+    },
+    {
+     "title": "Seller 0 \u00b7 Copy, paste, send",
+     "path": "/top25-approval-sell-quick.html"
+    },
+    {
+     "title": "Seller 1 \u00b7 Start here",
+     "path": "/top25-approval-sell-start.html"
+    },
+    {
+     "title": "Seller 2 \u00b7 The niche",
+     "path": "/top25-approval-sell-niche.html"
+    },
+    {
+     "title": "Seller 3 \u00b7 Who buys",
+     "path": "/top25-approval-sell-buyers.html"
+    },
+    {
+     "title": "Seller 4 \u00b7 The conversation",
+     "path": "/top25-approval-sell-talk.html"
+    },
+    {
+     "title": "Seller 5 \u00b7 Offer and price",
+     "path": "/top25-approval-sell-offer.html"
+    },
+    {
+     "title": "Seller 6 \u00b7 Rules and glossary",
+     "path": "/top25-approval-sell-rules.html"
+    },
+    {
+     "title": "Attack lab",
+     "path": "/top25-approval-lab.html"
+    },
+    {
+     "title": "How it works",
+     "path": "/top25-approval-how-it-works.html"
+    },
+    {
+     "title": "Live demos",
+     "path": "/top25-approval-demo.html"
+    },
+    {
+     "title": "Attack lab",
+     "path": "/top25-approval-attack-lab.html"
+    },
+    {
+     "title": "Slack",
+     "path": "/top25-approval-slack.html"
+    },
+    {
+     "title": "Evidence",
+     "path": "/top25-approval-evidence.html"
+    },
+    {
+     "title": "Verify it yourself",
+     "path": "/top25-approval-verify.html"
+    },
+    {
+     "title": "API",
+     "path": "/top25-approval-api.html"
+    },
+    {
+     "title": "Limits",
+     "path": "/top25-approval-limits.html"
+    },
+    {
+     "title": "Use cases",
+     "path": "/top25-approval-use-cases.html"
+    },
+    {
+     "title": "2026-11-02 upgrade",
+     "path": "/top25-approval-upgrade.html"
+    },
+    {
+     "title": "FAQ",
+     "path": "/top25-approval-faq.html"
+    }
+   ]
+  },
+  {
+   "rank": 10,
+   "slug": "black-box",
+   "name": "Black Box flight recorder",
+   "line": "Merkle-sealed agent recordings with provable GDPR erase",
+   "own_check_2026_11_02": "blind set 16/23 held before fixes, 23/23 after; 64 tests",
+   "built": true,
+   "description": "Black Box: a flight recorder for AI agents. Every step is hash-chained, the run is sealed with a signed Merkle root, personal data can be erased later and the record still verifies, offline, with no CAIN code.",
+   "pages": [
+    {
+     "title": "Overview",
+     "path": "/top25-black-box.html"
+    },
+    {
+     "title": "Seller 0 \u00b7 Copy, paste, send",
+     "path": "/top25-black-box-sell-quick.html"
+    },
+    {
+     "title": "Seller 1 \u00b7 Start here",
+     "path": "/top25-black-box-sell-start.html"
+    },
+    {
+     "title": "Seller 2 \u00b7 The niche",
+     "path": "/top25-black-box-sell-niche.html"
+    },
+    {
+     "title": "Seller 3 \u00b7 Who buys",
+     "path": "/top25-black-box-sell-buyers.html"
+    },
+    {
+     "title": "Seller 4 \u00b7 The conversation",
+     "path": "/top25-black-box-sell-talk.html"
+    },
+    {
+     "title": "Seller 5 \u00b7 Offer and price",
+     "path": "/top25-black-box-sell-offer.html"
+    },
+    {
+     "title": "Seller 6 \u00b7 Rules and glossary",
+     "path": "/top25-black-box-sell-rules.html"
+    },
+    {
+     "title": "Attack lab",
+     "path": "/top25-black-box-lab.html"
+    },
+    {
+     "title": "How it works",
+     "path": "/top25-black-box-how-it-works.html"
+    },
+    {
+     "title": "Live demos",
+     "path": "/top25-black-box-demo.html"
+    },
+    {
+     "title": "Erasure (GDPR)",
+     "path": "/top25-black-box-erasure.html"
+    },
+    {
+     "title": "Inclusion proofs",
+     "path": "/top25-black-box-proofs.html"
+    },
+    {
+     "title": "Evidence",
+     "path": "/top25-black-box-evidence.html"
+    },
+    {
+     "title": "Verify it yourself",
+     "path": "/top25-black-box-verify.html"
+    },
+    {
+     "title": "OpenTelemetry",
+     "path": "/top25-black-box-otel.html"
+    },
+    {
+     "title": "API",
+     "path": "/top25-black-box-api.html"
+    },
+    {
+     "title": "Limits",
+     "path": "/top25-black-box-limits.html"
+    },
+    {
+     "title": "Use cases",
+     "path": "/top25-black-box-use-cases.html"
+    },
+    {
+     "title": "2026-11-02 upgrade",
+     "path": "/top25-black-box-upgrade.html"
+    },
+    {
+     "title": "FAQ",
+     "path": "/top25-black-box-faq.html"
+    }
+   ]
+  },
+  {
+   "rank": 11,
+   "slug": "decision-receipts",
+   "name": "Signed decision receipts",
+   "line": "Every allow/deny decision signed",
+   "own_check_2026_11_02": "blind set 15/18 held before fixes, 18/18 after",
+   "built": true,
+   "description": "Signed decision receipts: every CODEGUARD allow, deny or ask comes with an Ed25519 receipt that anyone can check offline, in their browser or with 30 lines of Python; edit one byte and it fails.",
+   "pages": [
+    {
+     "title": "Overview",
+     "path": "/top25-decision-receipts.html"
+    },
+    {
+     "title": "Seller 0 \u00b7 Copy, paste, send",
+     "path": "/top25-decision-receipts-sell-quick.html"
+    },
+    {
+     "title": "Seller 1 \u00b7 Start here",
+     "path": "/top25-decision-receipts-sell-start.html"
+    },
+    {
+     "title": "Seller 2 \u00b7 The niche",
+     "path": "/top25-decision-receipts-sell-niche.html"
+    },
+    {
+     "title": "Seller 3 \u00b7 Who buys",
+     "path": "/top25-decision-receipts-sell-buyers.html"
+    },
+    {
+     "title": "Seller 4 \u00b7 The conversation",
+     "path": "/top25-decision-receipts-sell-talk.html"
+    },
+    {
+     "title": "Seller 5 \u00b7 Offer and price",
+     "path": "/top25-decision-receipts-sell-offer.html"
+    },
+    {
+     "title": "Seller 6 \u00b7 Rules and glossary",
+     "path": "/top25-decision-receipts-sell-rules.html"
+    },
+    {
+     "title": "Live attack lab",
+     "path": "/top25-decision-receipts-live-lab.html"
+    },
+    {
+     "title": "Anatomy of a receipt",
+     "path": "/top25-decision-receipts-anatomy.html"
+    },
+    {
+     "title": "Receipt lab",
+     "path": "/top25-decision-receipts-lab.html"
+    },
+    {
+     "title": "Approval tokens",
+     "path": "/top25-decision-receipts-approvals.html"
+    },
+    {
+     "title": "One key, many objects",
+     "path": "/top25-decision-receipts-one-key.html"
+    },
+    {
+     "title": "Evidence",
+     "path": "/top25-decision-receipts-evidence.html"
+    },
+    {
+     "title": "Verify offline",
+     "path": "/top25-decision-receipts-verify.html"
+    },
+    {
+     "title": "API",
+     "path": "/top25-decision-receipts-api.html"
+    },
+    {
+     "title": "Limits",
+     "path": "/top25-decision-receipts-limits.html"
+    },
+    {
+     "title": "Use cases",
+     "path": "/top25-decision-receipts-use-cases.html"
+    },
+    {
+     "title": "2026-11-02 upgrade",
+     "path": "/top25-decision-receipts-upgrade.html"
+    },
+    {
+     "title": "FAQ",
+     "path": "/top25-decision-receipts-faq.html"
+    }
+   ]
+  },
+  {
+   "rank": 12,
+   "slug": "spend-governor",
+   "name": "SPEND GOVERNOR",
+   "line": "Budget breaker with no overspend under races",
+   "own_check_2026_11_02": "blind set 17/20 held before fixes, 20/20 after; 21 tests",
+   "built": true,
+   "description": "SPEND GOVERNOR: a circuit breaker for AI agent spending. Nested budgets, spend-rate limits and loop detection trip the agent before the bill does; only a person's signed reset brings it back.",
+   "pages": [
+    {
+     "title": "Overview",
+     "path": "/top25-spend-governor.html"
+    },
+    {
+     "title": "Seller 0 \u00b7 Copy, paste, send",
+     "path": "/top25-spend-governor-sell-quick.html"
+    },
+    {
+     "title": "Seller 1 \u00b7 Start here",
+     "path": "/top25-spend-governor-sell-start.html"
+    },
+    {
+     "title": "Seller 2 \u00b7 The niche",
+     "path": "/top25-spend-governor-sell-niche.html"
+    },
+    {
+     "title": "Seller 3 \u00b7 Who buys",
+     "path": "/top25-spend-governor-sell-buyers.html"
+    },
+    {
+     "title": "Seller 4 \u00b7 The conversation",
+     "path": "/top25-spend-governor-sell-talk.html"
+    },
+    {
+     "title": "Seller 5 \u00b7 Offer and price",
+     "path": "/top25-spend-governor-sell-offer.html"
+    },
+    {
+     "title": "Seller 6 \u00b7 Rules and glossary",
+     "path": "/top25-spend-governor-sell-rules.html"
+    },
+    {
+     "title": "Live attack lab",
+     "path": "/top25-spend-governor-live-lab.html"
+    },
+    {
+     "title": "How it works",
+     "path": "/top25-spend-governor-how-it-works.html"
+    },
+    {
+     "title": "Spend lab",
+     "path": "/top25-spend-governor-lab.html"
+    },
+    {
+     "title": "The three breakers",
+     "path": "/top25-spend-governor-breakers.html"
+    },
+    {
+     "title": "Races",
+     "path": "/top25-spend-governor-races.html"
+    },
+    {
+     "title": "Resets",
+     "path": "/top25-spend-governor-resets.html"
+    },
+    {
+     "title": "Evidence",
+     "path": "/top25-spend-governor-evidence.html"
+    },
+    {
+     "title": "Verify it yourself",
+     "path": "/top25-spend-governor-verify.html"
+    },
+    {
+     "title": "API",
+     "path": "/top25-spend-governor-api.html"
+    },
+    {
+     "title": "Limits",
+     "path": "/top25-spend-governor-limits.html"
+    },
+    {
+     "title": "Use cases",
+     "path": "/top25-spend-governor-use-cases.html"
+    },
+    {
+     "title": "2026-11-02 upgrade",
+     "path": "/top25-spend-governor-upgrade.html"
+    },
+    {
+     "title": "FAQ",
+     "path": "/top25-spend-governor-faq.html"
+    }
+   ]
+  },
+  {
+   "rank": 13,
+   "slug": "policy-redteam",
+   "name": "Policy Red-Team",
+   "line": "Finds the bypass, writes the patch, proves it",
+   "own_check_2026_11_02": "blind set 2/14 held before fixes (all 12 bypasses survived), 14/14 after; 57 tests",
+   "built": true,
+   "description": "Policy Red-Team: attacks your AI agent's tool policy with bypasses (traversal, encoded hosts, shell tricks, invisible characters), writes the smallest fix, and proves it with a second, independent implementation.",
+   "pages": [
+    {
+     "title": "Overview",
+     "path": "/top25-policy-redteam.html"
+    },
+    {
+     "title": "Seller 0 \u00b7 Copy, paste, send",
+     "path": "/top25-policy-redteam-sell-quick.html"
+    },
+    {
+     "title": "Seller 1 \u00b7 Start here",
+     "path": "/top25-policy-redteam-sell-start.html"
+    },
+    {
+     "title": "Seller 2 \u00b7 The niche",
+     "path": "/top25-policy-redteam-sell-niche.html"
+    },
+    {
+     "title": "Seller 3 \u00b7 Who buys",
+     "path": "/top25-policy-redteam-sell-buyers.html"
+    },
+    {
+     "title": "Seller 4 \u00b7 The conversation",
+     "path": "/top25-policy-redteam-sell-talk.html"
+    },
+    {
+     "title": "Seller 5 \u00b7 Offer and price",
+     "path": "/top25-policy-redteam-sell-offer.html"
+    },
+    {
+     "title": "Seller 6 \u00b7 Rules and glossary",
+     "path": "/top25-policy-redteam-sell-rules.html"
+    },
+    {
+     "title": "Attack lab",
+     "path": "/top25-policy-redteam-lab.html"
+    },
+    {
+     "title": "How it works",
+     "path": "/top25-policy-redteam-how-it-works.html"
+    },
+    {
+     "title": "Live demo",
+     "path": "/top25-policy-redteam-demo.html"
+    },
+    {
+     "title": "Bypass lab",
+     "path": "/top25-policy-redteam-bypass-lab.html"
+    },
+    {
+     "title": "Attack families",
+     "path": "/top25-policy-redteam-families.html"
+    },
+    {
+     "title": "Canonicalization",
+     "path": "/top25-policy-redteam-canonicalization.html"
+    },
+    {
+     "title": "Evidence",
+     "path": "/top25-policy-redteam-evidence.html"
+    },
+    {
+     "title": "Verify it yourself",
+     "path": "/top25-policy-redteam-verify.html"
+    },
+    {
+     "title": "API",
+     "path": "/top25-policy-redteam-api.html"
+    },
+    {
+     "title": "Limits",
+     "path": "/top25-policy-redteam-limits.html"
+    },
+    {
+     "title": "Use cases",
+     "path": "/top25-policy-redteam-use-cases.html"
+    },
+    {
+     "title": "2026-11-02 upgrade",
+     "path": "/top25-policy-redteam-upgrade.html"
+    },
+    {
+     "title": "FAQ",
+     "path": "/top25-policy-redteam-faq.html"
+    }
+   ]
+  },
+  {
+   "rank": 14,
+   "slug": "aether33",
+   "name": "AETHER-33 memory",
+   "line": "Governed agent memory that never grants authority",
+   "own_check_2026_11_02": "blind set 14/22 held before fixes, 22/22 after; 33/33 invariants",
+   "built": true,
+   "description": "AETHER-33: memory for AI agents that never carries authority. Injected text is quarantined at write and never read back to the agent; only a person with the reviewer secret releases it; forgetting erases.",
+   "pages": [
+    {
+     "title": "Overview",
+     "path": "/top25-aether33.html"
+    },
+    {
+     "title": "Seller 0 \u00b7 Copy, paste, send",
+     "path": "/top25-aether33-sell-quick.html"
+    },
+    {
+     "title": "Seller 1 \u00b7 Start here",
+     "path": "/top25-aether33-sell-start.html"
+    },
+    {
+     "title": "Seller 2 \u00b7 The niche",
+     "path": "/top25-aether33-sell-niche.html"
+    },
+    {
+     "title": "Seller 3 \u00b7 Who buys",
+     "path": "/top25-aether33-sell-buyers.html"
+    },
+    {
+     "title": "Seller 4 \u00b7 The conversation",
+     "path": "/top25-aether33-sell-talk.html"
+    },
+    {
+     "title": "Seller 5 \u00b7 Offer and price",
+     "path": "/top25-aether33-sell-offer.html"
+    },
+    {
+     "title": "Seller 6 \u00b7 Rules and glossary",
+     "path": "/top25-aether33-sell-rules.html"
+    },
+    {
+     "title": "Live attack lab",
+     "path": "/top25-aether33-live-lab.html"
+    },
+    {
+     "title": "How it works",
+     "path": "/top25-aether33-how-it-works.html"
+    },
+    {
+     "title": "Memory lab",
+     "path": "/top25-aether33-lab.html"
+    },
+    {
+     "title": "Quarantine and review",
+     "path": "/top25-aether33-quarantine.html"
+    },
+    {
+     "title": "Forgetting",
+     "path": "/top25-aether33-forgetting.html"
+    },
+    {
+     "title": "The authority firewall",
+     "path": "/top25-aether33-authority.html"
+    },
+    {
+     "title": "Use it from Claude Code (MCP)",
+     "path": "/top25-aether33-mcp.html"
+    },
+    {
+     "title": "Signed export",
+     "path": "/top25-aether33-export.html"
+    },
+    {
+     "title": "Evidence",
+     "path": "/top25-aether33-evidence.html"
+    },
+    {
+     "title": "Measured",
+     "path": "/top25-aether33-measured.html"
+    },
+    {
+     "title": "API",
+     "path": "/top25-aether33-api.html"
+    },
+    {
+     "title": "Limits",
+     "path": "/top25-aether33-limits.html"
+    },
+    {
+     "title": "Use cases",
+     "path": "/top25-aether33-use-cases.html"
+    },
+    {
+     "title": "2026-11-02 upgrade",
+     "path": "/top25-aether33-upgrade.html"
+    },
+    {
+     "title": "FAQ",
+     "path": "/top25-aether33-faq.html"
+    }
+   ]
+  },
+  {
+   "rank": 15,
+   "slug": "driftguard",
+   "name": "DriftGuard (MCP pinning)",
+   "line": "Catches MCP tool rug-pulls",
+   "own_check_2026_11_02": "blind set 8/18 held before fixes, 18/18 after; 23 tests",
+   "built": true,
+   "description": "DriftGuard: pin an MCP tool's definition when you approve it and catch the moment it changes (a rug pull), on which server, in which field; screen definitions for hidden instructions before you approve.",
+   "pages": [
+    {
+     "title": "Overview",
+     "path": "/top25-driftguard.html"
+    },
+    {
+     "title": "Seller 0 \u00b7 Copy, paste, send",
+     "path": "/top25-driftguard-sell-quick.html"
+    },
+    {
+     "title": "Seller 1 \u00b7 Start here",
+     "path": "/top25-driftguard-sell-start.html"
+    },
+    {
+     "title": "Seller 2 \u00b7 The niche",
+     "path": "/top25-driftguard-sell-niche.html"
+    },
+    {
+     "title": "Seller 3 \u00b7 Who buys",
+     "path": "/top25-driftguard-sell-buyers.html"
+    },
+    {
+     "title": "Seller 4 \u00b7 The conversation",
+     "path": "/top25-driftguard-sell-talk.html"
+    },
+    {
+     "title": "Seller 5 \u00b7 Offer and price",
+     "path": "/top25-driftguard-sell-offer.html"
+    },
+    {
+     "title": "Seller 6 \u00b7 Rules and glossary",
+     "path": "/top25-driftguard-sell-rules.html"
+    },
+    {
+     "title": "Live attack lab",
+     "path": "/top25-driftguard-live-lab.html"
+    },
+    {
+     "title": "How it works",
+     "path": "/top25-driftguard-how-it-works.html"
+    },
+    {
+     "title": "Drift lab",
+     "path": "/top25-driftguard-lab.html"
+    },
+    {
+     "title": "Tool shadowing",
+     "path": "/top25-driftguard-shadowing.html"
+    },
+    {
+     "title": "Poisoning screen",
+     "path": "/top25-driftguard-poisoning.html"
+    },
+    {
+     "title": "Evidence",
+     "path": "/top25-driftguard-evidence.html"
+    },
+    {
+     "title": "API",
+     "path": "/top25-driftguard-api.html"
+    },
+    {
+     "title": "Limits",
+     "path": "/top25-driftguard-limits.html"
+    },
+    {
+     "title": "Use cases",
+     "path": "/top25-driftguard-use-cases.html"
+    },
+    {
+     "title": "2026-11-02 upgrade",
+     "path": "/top25-driftguard-upgrade.html"
+    },
+    {
+     "title": "FAQ",
+     "path": "/top25-driftguard-faq.html"
+    }
+   ]
+  },
+  {
+   "rank": 16,
+   "slug": "keystone-ci",
+   "name": "KEYSTONE CI",
+   "line": "Signed CI verdicts bound to the exact code",
+   "own_check_2026_11_02": "blind set 15/27 held before fixes; 27/27 on 1.1.0; 31 tests; 0 verdict changes on 150 real commits",
+   "built": true,
+   "description": "KEYSTONE CI gates every pull request (AI-agent PRs first) with deterministic rules and signs the verdict as an in-toto/DSSE attestation bound to the exact diff and head commit, re-checkable offline.",
+   "pages": [
+    {
+     "title": "Overview",
+     "path": "/top25-keystone-ci.html"
+    },
+    {
+     "title": "Seller 0 \u00b7 Copy, paste, send",
+     "path": "/top25-keystone-ci-sell-quick.html"
+    },
+    {
+     "title": "Seller 1 \u00b7 Start here",
+     "path": "/top25-keystone-ci-sell-start.html"
+    },
+    {
+     "title": "Seller 2 \u00b7 The niche",
+     "path": "/top25-keystone-ci-sell-niche.html"
+    },
+    {
+     "title": "Seller 3 \u00b7 Who buys",
+     "path": "/top25-keystone-ci-sell-buyers.html"
+    },
+    {
+     "title": "Seller 4 \u00b7 The conversation",
+     "path": "/top25-keystone-ci-sell-talk.html"
+    },
+    {
+     "title": "Seller 5 \u00b7 Offer and price",
+     "path": "/top25-keystone-ci-sell-offer.html"
+    },
+    {
+     "title": "Seller 6 \u00b7 Rules and glossary",
+     "path": "/top25-keystone-ci-sell-rules.html"
+    },
+    {
+     "title": "Attack lab",
+     "path": "/top25-keystone-ci-lab.html"
+    },
+    {
+     "title": "The rules",
+     "path": "/top25-keystone-ci-rules.html"
+    },
+    {
+     "title": "The attestation",
+     "path": "/top25-keystone-ci-attestation.html"
+    },
+    {
+     "title": "Verify offline",
+     "path": "/top25-keystone-ci-verify.html"
+    },
+    {
+     "title": "GitHub Action",
+     "path": "/top25-keystone-ci-action.html"
+    },
+    {
+     "title": "Evidence",
+     "path": "/top25-keystone-ci-evidence.html"
+    },
+    {
+     "title": "2026-11-03 upgrade",
+     "path": "/top25-keystone-ci-upgrade.html"
+    },
+    {
+     "title": "Limits",
+     "path": "/top25-keystone-ci-limits.html"
+    },
+    {
+     "title": "FAQ",
+     "path": "/top25-keystone-ci-faq.html"
+    }
+   ]
+  },
+  {
+   "rank": 17,
+   "slug": "fail-closed",
+   "name": "Fail-closed doctrine",
+   "line": "UNKNOWN and ERROR never become ALLOW",
+   "own_check_2026_11_02": "route sweep 1,440 malformed requests, 0 yes, 0 crashes; verdict-function blind set 5/18 held before fixes, 18/18 after",
+   "built": true,
+   "description": "CAIN-42's fail-closed doctrine: an enforcing check that errors, times out, answers in a word nobody wrote, or never answers at all blocks the action. Two blind sets, one real latent hole found and fixed.",
+   "pages": [
+    {
+     "title": "Overview",
+     "path": "/top25-fail-closed.html"
+    },
+    {
+     "title": "Seller 0 \u00b7 Copy, paste, send",
+     "path": "/top25-fail-closed-sell-quick.html"
+    },
+    {
+     "title": "Seller 1 \u00b7 Start here",
+     "path": "/top25-fail-closed-sell-start.html"
+    },
+    {
+     "title": "Seller 2 \u00b7 The niche",
+     "path": "/top25-fail-closed-sell-niche.html"
+    },
+    {
+     "title": "Seller 3 \u00b7 Who buys",
+     "path": "/top25-fail-closed-sell-buyers.html"
+    },
+    {
+     "title": "Seller 4 \u00b7 The conversation",
+     "path": "/top25-fail-closed-sell-talk.html"
+    },
+    {
+     "title": "Seller 5 \u00b7 Offer and price",
+     "path": "/top25-fail-closed-sell-offer.html"
+    },
+    {
+     "title": "Seller 6 \u00b7 Rules and glossary",
+     "path": "/top25-fail-closed-sell-rules.html"
+    },
+    {
+     "title": "Attack lab",
+     "path": "/top25-fail-closed-lab.html"
+    },
+    {
+     "title": "The rule",
+     "path": "/top25-fail-closed-rule.html"
+    },
+    {
+     "title": "Blind set 1: route sweep",
+     "path": "/top25-fail-closed-sweep.html"
+    },
+    {
+     "title": "Blind set 2: the verdict function",
+     "path": "/top25-fail-closed-engine.html"
+    },
+    {
+     "title": "2026-11-03 upgrade",
+     "path": "/top25-fail-closed-upgrade.html"
+    },
+    {
+     "title": "Limits",
+     "path": "/top25-fail-closed-limits.html"
+    },
+    {
+     "title": "FAQ",
+     "path": "/top25-fail-closed-faq.html"
+    }
+   ]
+  },
+  {
+   "rank": 18,
+   "slug": "vibeguard",
+   "name": "VibeGuard",
+   "line": "Security review of AI-written Python",
+   "own_check_2026_11_02": "blind set 3/12 held before fixes; 12/12 after; 49 tests",
+   "built": true,
+   "description": "VIBEGUARD KEYSTONE reviews Python an AI coding assistant just wrote: invented or typosquatted packages, swallowed errors, random numbers posing as scores, and the common vulnerabilities; an AI repair is signed only if it is clean, keeps every function and adds no new capability.",
+   "pages": [
+    {
+     "title": "Overview",
+     "path": "/top25-vibeguard.html"
+    },
+    {
+     "title": "Seller 0 \u00b7 Copy, paste, send",
+     "path": "/top25-vibeguard-sell-quick.html"
+    },
+    {
+     "title": "Seller 1 \u00b7 Start here",
+     "path": "/top25-vibeguard-sell-start.html"
+    },
+    {
+     "title": "Seller 2 \u00b7 The niche",
+     "path": "/top25-vibeguard-sell-niche.html"
+    },
+    {
+     "title": "Seller 3 \u00b7 Who buys",
+     "path": "/top25-vibeguard-sell-buyers.html"
+    },
+    {
+     "title": "Seller 4 \u00b7 The conversation",
+     "path": "/top25-vibeguard-sell-talk.html"
+    },
+    {
+     "title": "Seller 5 \u00b7 Offer and price",
+     "path": "/top25-vibeguard-sell-offer.html"
+    },
+    {
+     "title": "Seller 6 \u00b7 Rules and glossary",
+     "path": "/top25-vibeguard-sell-rules.html"
+    },
+    {
+     "title": "Attack lab",
+     "path": "/top25-vibeguard-lab.html"
+    },
+    {
+     "title": "The checks",
+     "path": "/top25-vibeguard-checks.html"
+    },
+    {
+     "title": "The proof",
+     "path": "/top25-vibeguard-proof.html"
+    },
+    {
+     "title": "Evidence",
+     "path": "/top25-vibeguard-evidence.html"
+    },
+    {
+     "title": "2026-11-02 upgrade",
+     "path": "/top25-vibeguard-upgrade.html"
+    },
+    {
+     "title": "Limits",
+     "path": "/top25-vibeguard-limits.html"
+    },
+    {
+     "title": "FAQ",
+     "path": "/top25-vibeguard-faq.html"
+    }
+   ]
+  },
+  {
+   "rank": 19,
+   "slug": "surfguard",
+   "name": "SurfGuard",
+   "line": "Human-approval gate for browser agents",
+   "own_check_2026_11_02": "blind set 4/12 held before fixes; 12/12 after; 32 tests",
+   "built": true,
+   "description": "SURFGUARD KEYSTONE reviews a browser agent's plan before it runs: payments, deletions, account changes, consent grants and page scripts need a CAIN-signed human approval, and an AI-hardened plan is signed only if it gated those steps and changed nothing else.",
+   "pages": [
+    {
+     "title": "Overview",
+     "path": "/top25-surfguard.html"
+    },
+    {
+     "title": "Seller 0 \u00b7 Copy, paste, send",
+     "path": "/top25-surfguard-sell-quick.html"
+    },
+    {
+     "title": "Seller 1 \u00b7 Start here",
+     "path": "/top25-surfguard-sell-start.html"
+    },
+    {
+     "title": "Seller 2 \u00b7 The niche",
+     "path": "/top25-surfguard-sell-niche.html"
+    },
+    {
+     "title": "Seller 3 \u00b7 Who buys",
+     "path": "/top25-surfguard-sell-buyers.html"
+    },
+    {
+     "title": "Seller 4 \u00b7 The conversation",
+     "path": "/top25-surfguard-sell-talk.html"
+    },
+    {
+     "title": "Seller 5 \u00b7 Offer and price",
+     "path": "/top25-surfguard-sell-offer.html"
+    },
+    {
+     "title": "Seller 6 \u00b7 Rules and glossary",
+     "path": "/top25-surfguard-sell-rules.html"
+    },
+    {
+     "title": "Attack lab",
+     "path": "/top25-surfguard-lab.html"
+    },
+    {
+     "title": "What it gates",
+     "path": "/top25-surfguard-checks.html"
+    },
+    {
+     "title": "The proof",
+     "path": "/top25-surfguard-proof.html"
+    },
+    {
+     "title": "Evidence",
+     "path": "/top25-surfguard-evidence.html"
+    },
+    {
+     "title": "2026-11-02 upgrade",
+     "path": "/top25-surfguard-upgrade.html"
+    },
+    {
+     "title": "Limits",
+     "path": "/top25-surfguard-limits.html"
+    },
+    {
+     "title": "FAQ",
+     "path": "/top25-surfguard-faq.html"
+    }
+   ]
+  },
+  {
+   "rank": 20,
+   "slug": "openclaw",
+   "name": "OpenClaw",
+   "line": "Scanner for agent skills and plugins",
+   "own_check_2026_11_02": "blind set 2/13 held before fixes; 13/13 after; 85 tests",
+   "built": true,
+   "description": "OpenClaw KEYSTONE scans agent skills and plugins (OpenClaw / ClawHub) for injected instructions, credential theft, shell execution and memory snooping, and signs an AI hardening only if it took capability away and kept the skill working.",
+   "pages": [
+    {
+     "title": "Overview",
+     "path": "/top25-openclaw.html"
+    },
+    {
+     "title": "Seller 0 \u00b7 Copy, paste, send",
+     "path": "/top25-openclaw-sell-quick.html"
+    },
+    {
+     "title": "Seller 1 \u00b7 Start here",
+     "path": "/top25-openclaw-sell-start.html"
+    },
+    {
+     "title": "Seller 2 \u00b7 The niche",
+     "path": "/top25-openclaw-sell-niche.html"
+    },
+    {
+     "title": "Seller 3 \u00b7 Who buys",
+     "path": "/top25-openclaw-sell-buyers.html"
+    },
+    {
+     "title": "Seller 4 \u00b7 The conversation",
+     "path": "/top25-openclaw-sell-talk.html"
+    },
+    {
+     "title": "Seller 5 \u00b7 Offer and price",
+     "path": "/top25-openclaw-sell-offer.html"
+    },
+    {
+     "title": "Seller 6 \u00b7 Rules and glossary",
+     "path": "/top25-openclaw-sell-rules.html"
+    },
+    {
+     "title": "Attack lab",
+     "path": "/top25-openclaw-lab.html"
+    },
+    {
+     "title": "The checks",
+     "path": "/top25-openclaw-checks.html"
+    },
+    {
+     "title": "The proof",
+     "path": "/top25-openclaw-proof.html"
+    },
+    {
+     "title": "Evidence",
+     "path": "/top25-openclaw-evidence.html"
+    },
+    {
+     "title": "2026-11-02 upgrade",
+     "path": "/top25-openclaw-upgrade.html"
+    },
+    {
+     "title": "Limits",
+     "path": "/top25-openclaw-limits.html"
+    },
+    {
+     "title": "FAQ",
+     "path": "/top25-openclaw-faq.html"
+    }
+   ]
+  },
+  {
+   "rank": 21,
+   "slug": "agent-ci",
+   "name": "AGENT-CI",
+   "line": "Agent regression tests with no AI judge",
+   "own_check_2026_11_02": "blind set 4/11 held before fixes; 11/11 on 1.1.0; 84 tests",
+   "built": true,
+   "description": "AGENT-CI KEYSTONE is a release gate for AI agents: it diffs a baseline run of your task suite against a candidate, case by case, on the answer AND the path, with no AI judge, and signs an in-toto attestation.",
+   "pages": [
+    {
+     "title": "Overview",
+     "path": "/top25-agent-ci.html"
+    },
+    {
+     "title": "Seller 0 \u00b7 Copy, paste, send",
+     "path": "/top25-agent-ci-sell-quick.html"
+    },
+    {
+     "title": "Seller 1 \u00b7 Start here",
+     "path": "/top25-agent-ci-sell-start.html"
+    },
+    {
+     "title": "Seller 2 \u00b7 The niche",
+     "path": "/top25-agent-ci-sell-niche.html"
+    },
+    {
+     "title": "Seller 3 \u00b7 Who buys",
+     "path": "/top25-agent-ci-sell-buyers.html"
+    },
+    {
+     "title": "Seller 4 \u00b7 The conversation",
+     "path": "/top25-agent-ci-sell-talk.html"
+    },
+    {
+     "title": "Seller 5 \u00b7 Offer and price",
+     "path": "/top25-agent-ci-sell-offer.html"
+    },
+    {
+     "title": "Seller 6 \u00b7 Rules and glossary",
+     "path": "/top25-agent-ci-sell-rules.html"
+    },
+    {
+     "title": "Attack lab",
+     "path": "/top25-agent-ci-lab.html"
+    },
+    {
+     "title": "The rules",
+     "path": "/top25-agent-ci-rules.html"
+    },
+    {
+     "title": "Pinning your suite",
+     "path": "/top25-agent-ci-pinning.html"
+    },
+    {
+     "title": "Evidence",
+     "path": "/top25-agent-ci-evidence.html"
+    },
+    {
+     "title": "2026-11-02 upgrade",
+     "path": "/top25-agent-ci-upgrade.html"
+    },
+    {
+     "title": "Limits",
+     "path": "/top25-agent-ci-limits.html"
+    },
+    {
+     "title": "FAQ",
+     "path": "/top25-agent-ci-faq.html"
+    }
+   ]
+  },
+  {
+   "rank": 22,
+   "slug": "actuary",
+   "name": "ACTUARY",
+   "line": "Fail-closed fleet risk score with replay proof",
+   "own_check_2026_11_02": "blind set 5/13 held before fixes; 13/13 after; 35 tests",
+   "built": true,
+   "description": "ACTUARY KEYSTONE scores an AI-agent fleet's risk 0-1000 from its CAIN decision records, with every point listed, then replay-proves that proposed policy rules gate every high-risk action that ran ungated.",
+   "pages": [
+    {
+     "title": "Overview",
+     "path": "/top25-actuary.html"
+    },
+    {
+     "title": "Seller 0 \u00b7 Copy, paste, send",
+     "path": "/top25-actuary-sell-quick.html"
+    },
+    {
+     "title": "Seller 1 \u00b7 Start here",
+     "path": "/top25-actuary-sell-start.html"
+    },
+    {
+     "title": "Seller 2 \u00b7 The niche",
+     "path": "/top25-actuary-sell-niche.html"
+    },
+    {
+     "title": "Seller 3 \u00b7 Who buys",
+     "path": "/top25-actuary-sell-buyers.html"
+    },
+    {
+     "title": "Seller 4 \u00b7 The conversation",
+     "path": "/top25-actuary-sell-talk.html"
+    },
+    {
+     "title": "Seller 5 \u00b7 Offer and price",
+     "path": "/top25-actuary-sell-offer.html"
+    },
+    {
+     "title": "Seller 6 \u00b7 Rules and glossary",
+     "path": "/top25-actuary-sell-rules.html"
+    },
+    {
+     "title": "Attack lab",
+     "path": "/top25-actuary-lab.html"
+    },
+    {
+     "title": "How the score is built",
+     "path": "/top25-actuary-score.html"
+    },
+    {
+     "title": "The replay proof",
+     "path": "/top25-actuary-proof.html"
+    },
+    {
+     "title": "Evidence",
+     "path": "/top25-actuary-evidence.html"
+    },
+    {
+     "title": "Limits",
+     "path": "/top25-actuary-limits.html"
+    },
+    {
+     "title": "FAQ",
+     "path": "/top25-actuary-faq.html"
+    }
+   ]
+  },
+  {
+   "rank": 23,
+   "slug": "swarm",
+   "name": "Swarm KEYSTONE",
+   "line": "Multi-agent safety checks",
+   "own_check_2026_11_02": "19/19",
+   "built": true,
+   "description": "SWARM KEYSTONE audits a multi-agent delegation graph (cycles, authority laundering, injected hand-offs), lets an AI re-architect it, and signs the result only if a deterministic proof shows the fix took authority away and broke nothing that worked.",
+   "pages": [
+    {
+     "title": "Overview",
+     "path": "/top25-swarm.html"
+    },
+    {
+     "title": "Seller 0 \u00b7 Copy, paste, send",
+     "path": "/top25-swarm-sell-quick.html"
+    },
+    {
+     "title": "Seller 1 \u00b7 Start here",
+     "path": "/top25-swarm-sell-start.html"
+    },
+    {
+     "title": "Seller 2 \u00b7 The niche",
+     "path": "/top25-swarm-sell-niche.html"
+    },
+    {
+     "title": "Seller 3 \u00b7 Who buys",
+     "path": "/top25-swarm-sell-buyers.html"
+    },
+    {
+     "title": "Seller 4 \u00b7 The conversation",
+     "path": "/top25-swarm-sell-talk.html"
+    },
+    {
+     "title": "Seller 5 \u00b7 Offer and price",
+     "path": "/top25-swarm-sell-offer.html"
+    },
+    {
+     "title": "Seller 6 \u00b7 Rules and glossary",
+     "path": "/top25-swarm-sell-rules.html"
+    },
+    {
+     "title": "Attack lab",
+     "path": "/top25-swarm-lab.html"
+    },
+    {
+     "title": "How it works",
+     "path": "/top25-swarm-how-it-works.html"
+    },
+    {
+     "title": "The proof",
+     "path": "/top25-swarm-proof.html"
+    },
+    {
+     "title": "Evidence",
+     "path": "/top25-swarm-evidence.html"
+    },
+    {
+     "title": "2026-11-02 upgrade",
+     "path": "/top25-swarm-upgrade.html"
+    },
+    {
+     "title": "Limits",
+     "path": "/top25-swarm-limits.html"
+    },
+    {
+     "title": "FAQ",
+     "path": "/top25-swarm-faq.html"
+    }
+   ]
+  },
+  {
+   "rank": 24,
+   "slug": "math-gates",
+   "name": "Deterministic math gates",
+   "line": "Fairness, sample size, cycle checks anyone can recompute",
+   "own_check_2026_11_02": "blind set 9/19 held before fixes; 8 gaps fixed, 54 engine tests",
+   "built": true,
+   "description": "Deterministic math gates: pipeline cycle checks (FlowGate), A/B significance and sample size (LiftGate) and the four-fifths fairness rule (FairGate). Same input, same answer, no AI judge, recomputable by anyone.",
+   "pages": [
+    {
+     "title": "Overview",
+     "path": "/top25-math-gates.html"
+    },
+    {
+     "title": "Seller 0 \u00b7 Copy, paste, send",
+     "path": "/top25-math-gates-sell-quick.html"
+    },
+    {
+     "title": "Seller 1 \u00b7 Start here",
+     "path": "/top25-math-gates-sell-start.html"
+    },
+    {
+     "title": "Seller 2 \u00b7 The niche",
+     "path": "/top25-math-gates-sell-niche.html"
+    },
+    {
+     "title": "Seller 3 \u00b7 Who buys",
+     "path": "/top25-math-gates-sell-buyers.html"
+    },
+    {
+     "title": "Seller 4 \u00b7 The conversation",
+     "path": "/top25-math-gates-sell-talk.html"
+    },
+    {
+     "title": "Seller 5 \u00b7 Offer and price",
+     "path": "/top25-math-gates-sell-offer.html"
+    },
+    {
+     "title": "Seller 6 \u00b7 Rules and glossary",
+     "path": "/top25-math-gates-sell-rules.html"
+    },
+    {
+     "title": "Attack lab",
+     "path": "/top25-math-gates-lab.html"
+    },
+    {
+     "title": "FlowGate",
+     "path": "/top25-math-gates-flowgate.html"
+    },
+    {
+     "title": "LiftGate",
+     "path": "/top25-math-gates-liftgate.html"
+    },
+    {
+     "title": "FairGate",
+     "path": "/top25-math-gates-fairgate.html"
+    },
+    {
+     "title": "Evidence",
+     "path": "/top25-math-gates-evidence.html"
+    },
+    {
+     "title": "Limits",
+     "path": "/top25-math-gates-limits.html"
+    },
+    {
+     "title": "FAQ",
+     "path": "/top25-math-gates-faq.html"
+    }
+   ]
+  },
+  {
+   "rank": 25,
+   "slug": "verify-yourself",
+   "name": "Verify-yourself page",
+   "line": "11 live checks from the visitor's own browser",
+   "own_check_2026_11_02": "blind set 6/10 held before fixes; page 11/11 live in a browser after",
+   "built": true,
+   "description": "Verify CAIN-42 yourself: 11 live checks that run from your own browser against production, recompute every result from the reply just received, and now tie the evidence chain to the public Sigstore Rekor log.",
+   "pages": [
+    {
+     "title": "Overview",
+     "path": "/top25-verify-yourself.html"
+    },
+    {
+     "title": "Seller 0 \u00b7 Copy, paste, send",
+     "path": "/top25-verify-yourself-sell-quick.html"
+    },
+    {
+     "title": "Seller 1 \u00b7 Start here",
+     "path": "/top25-verify-yourself-sell-start.html"
+    },
+    {
+     "title": "Seller 2 \u00b7 The niche",
+     "path": "/top25-verify-yourself-sell-niche.html"
+    },
+    {
+     "title": "Seller 3 \u00b7 Who buys",
+     "path": "/top25-verify-yourself-sell-buyers.html"
+    },
+    {
+     "title": "Seller 4 \u00b7 The conversation",
+     "path": "/top25-verify-yourself-sell-talk.html"
+    },
+    {
+     "title": "Seller 5 \u00b7 Offer and price",
+     "path": "/top25-verify-yourself-sell-offer.html"
+    },
+    {
+     "title": "Seller 6 \u00b7 Rules and glossary",
+     "path": "/top25-verify-yourself-sell-rules.html"
+    },
+    {
+     "title": "Attack lab",
+     "path": "/top25-verify-yourself-lab.html"
+    },
+    {
+     "title": "The 11 checks",
+     "path": "/top25-verify-yourself-checks.html"
+    },
+    {
+     "title": "How it works",
+     "path": "/top25-verify-yourself-how-it-works.html"
+    },
+    {
+     "title": "Outside anchor",
+     "path": "/top25-verify-yourself-outside-anchor.html"
+    },
+    {
+     "title": "From your terminal",
+     "path": "/top25-verify-yourself-terminal.html"
+    },
+    {
+     "title": "Evidence",
+     "path": "/top25-verify-yourself-evidence.html"
+    },
+    {
+     "title": "Limits",
+     "path": "/top25-verify-yourself-limits.html"
+    },
+    {
+     "title": "2026-11-02 upgrade",
+     "path": "/top25-verify-yourself-upgrade.html"
+    },
+    {
+     "title": "FAQ",
+     "path": "/top25-verify-yourself-faq.html"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,39 @@
+{
+ "schema": "cain2027.e86.hf_summary.v1",
+ "claim": "E86 AGI-infrastructure foundation: measured, not AGI, not independently certified, NOT RELEASED.",
+ "external_agent": {
+  "receipt_valid": true,
+  "mission": "COMPLETED_VERIFIED",
+  "revocation_denied": true,
+  "kill_denied": true
+ },
+ "kill_fence": {
+  "workers": 50,
+  "commits": 2000,
+  "committed": 109,
+  "denied": 1891,
+  "effects_after_effective": 0
+ },
+ "tests": {
+  "passed": 43,
+  "failed": 0
+ },
+ "verticals": {
+  "passed": 3,
+  "total": 3
+ },
+ "frontier": {
+  "model": "claude-sonnet-5-5",
+  "A_single": "36/100",
+  "B_learned": "65/100",
+  "cost_usd": 0.513795
+ },
+ "acceptance": {
+  "PASS": 14,
+  "PARTIAL": 7,
+  "BLOCKED": 2,
+  "FAIL": 1,
+  "decision": "NOT RELEASED"
+ },
+ "bundle": "https://clawx.click/evidence/e86-agi-infrastructure-2026-11-17/bundle/"
+}

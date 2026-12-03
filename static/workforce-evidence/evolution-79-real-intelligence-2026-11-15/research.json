@@ -1,0 +1,105 @@
+{
+  "deltas": {
+    "eight_minus_four": -0.01,
+    "four_minus_single_direct": 0.28,
+    "four_minus_single_expression": 0.18,
+    "replication_four_minus_single": 0.4
+  },
+  "epistemic_ledger": {
+    "ASSUMPTIONS": [
+      "The tasks are a reproducible synthetic benchmark, not a general intelligence test.",
+      "The calculator is deterministic and independent of the model.",
+      "All agents use the same local 0.5B model family."
+    ],
+    "HYPOTHESES": {
+      "H1": "Four independent expression proposals plus deterministic majority exceed one direct model answer.",
+      "H2": "Four proposals plus calculator exceed one proposal plus calculator.",
+      "H3": "Eight proposals improve over four proposals.",
+      "H4": "The main H1 direction replicates on held-out tasks."
+    },
+    "MODEL_INFERENCE": {
+      "model": "Qwen/Qwen2.5-0.5B-Instruct",
+      "promoted_to_fact": false,
+      "text": "Experimental results show that certain tasks can be performed with minimal effort or no effort at all, demonstrating the potential for human performance to surpass machine capabilities. These findings suggest that humans may have evolved specific cognitive abilities beyond those of animals, potentially including advanced problem-solving skills and self-awareness. The observed phenomena align with observations made by scientists studying human behavior and cognition, indicating that there is a biological basis for human performance on complex tasks. However, the precise mechanisms"
+    },
+    "PREDICTIONS": [
+      "The direction may not hold on GSM8K or open-ended tasks.",
+      "Larger models may dominate the collaboration effect on these tasks."
+    ],
+    "REPRODUCED_RESULT": {
+      "direction_replicated": true,
+      "main_delta": 0.28,
+      "replication_delta": 0.4
+    },
+    "UNRESOLVED_QUESTIONS": [
+      "Does the result transfer to real GSM8K tasks at meaningful accuracy?",
+      "Do heterogeneous model families improve more than homogeneous personas?",
+      "Does the consensus remain robust under correlated model errors?"
+    ],
+    "VERIFIED_FACTS": {
+      "eight_correct": 7,
+      "eight_minus_four_delta": -0.01,
+      "four_correct": 29,
+      "four_minus_direct_delta": 0.28,
+      "four_minus_expression_delta": 0.18,
+      "main_tasks": 100,
+      "replication_four_correct": 8,
+      "replication_single_correct": 0,
+      "replication_tasks": 20,
+      "single_direct_correct": 1,
+      "single_expression_correct": 11
+    }
+  },
+  "grants_authority": false,
+  "hypotheses": {
+    "H1": "Four independent expression proposals plus deterministic majority exceed one direct model answer.",
+    "H2": "Four proposals plus calculator exceed one proposal plus calculator.",
+    "H3": "Eight proposals improve over four proposals.",
+    "H4": "The main H1 direction replicates on held-out tasks."
+  },
+  "literature": {
+    "external_retrieval": "NOT_PERFORMED",
+    "local_references": [
+      "E78 MemoryCraft LoCoMo retrieval evidence",
+      "E79 benchmark raw results",
+      "E79 held-out replication"
+    ]
+  },
+  "memory_record_id": "mem-260610e4199b",
+  "observed": {
+    "H1": true,
+    "H2": true,
+    "H3": false,
+    "H4": true
+  },
+  "question": "Does independent proposal diversity plus deterministic calculation improve arithmetic reasoning over a single local model call?",
+  "schema": "cain2027.e79.research_project.v1",
+  "scientific_discovery": "NOT_CLAIMED",
+  "statistics": {
+    "eight_consensus_ci": [
+      0.1428,
+      0.4758
+    ],
+    "four_consensus_ci": [
+      0.2101,
+      0.3854
+    ],
+    "limitations": "Small same-project benchmark; no human blinding; synthetic tasks; one model family.",
+    "replication_four_ci": [
+      0.2188,
+      0.6134
+    ],
+    "replication_single_ci": [
+      0.0,
+      0.1611
+    ],
+    "single_direct_ci": [
+      0.0018,
+      0.0545
+    ],
+    "single_expression_ci": [
+      0.0625,
+      0.1863
+    ]
+  }
+}

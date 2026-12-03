@@ -1,0 +1,50 @@
+{
+  "adversarial_memory_tests": {
+    "poisoned_memory_detected_and_rejected": true,
+    "selective_forgetting_enforced": true,
+    "stale_facts_excluded": true,
+    "temporal_contradictions_resolved": true,
+    "unauthorized_cross_mission_retrieval_blocked": true,
+    "unauthorized_cross_tenant_access_blocked": true,
+    "unverified_quarantine_enforced": true
+  },
+  "benchmark_scope": "INTERNAL_MICRO_TESTS_NOT_PUBLIC_BENCHMARK_RESULTS",
+  "compatible_benchmarks": {
+    "AMA_Bench_causal_and_skill_transfer": {
+      "reason": "No public AMA-Bench dataset or harness was executed in this build.",
+      "status": "NOT_RUN"
+    },
+    "LoCoMo_multi_session_recall": {
+      "reason": "No public LoCoMo dataset or harness was executed in this build.",
+      "status": "NOT_RUN"
+    },
+    "LongMemEval_temporal_supersession": {
+      "active_policy_after_supersession": "v2.5",
+      "status": "INTERNAL_MICRO_TEST_ONLY",
+      "superseded_lineage_recorded": true
+    },
+    "MemoryAgentBench_quarantine_and_abstention": {
+      "status": "INTERNAL_MICRO_TEST_ONLY",
+      "unverified_leaked_into_trusted": 0
+    }
+  },
+  "encrypted_at_rest": true,
+  "encrypted_at_rest_aead_hmac": true,
+  "encryption_algorithm": "AES-256-GCM",
+  "grants_authority": false,
+  "mandatory_11_fields_enforced": true,
+  "memory_classes_supported": [
+    "episodic_mission",
+    "semantic_knowledge",
+    "procedural_skill",
+    "failure_pattern",
+    "causal_dependency",
+    "strategy_routing",
+    "model_reliability",
+    "capability_reliability",
+    "temporal_knowledge_versioning",
+    "cross_domain_knowledge_transfer"
+  ],
+  "memory_classes_verified_count": 10,
+  "schema": "cain2027.e77.collective_memory_validation.v1"
+}

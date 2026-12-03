@@ -1,0 +1,361 @@
+{
+  "evidence_package_17_fields": {
+    "agent_identities": [
+      "spiffe://firme.ai/cain42/e77/agent/agent-coord-01",
+      "spiffe://firme.ai/cain42/e77/agent/agent-sec-spec-01",
+      "spiffe://firme.ai/cain42/e77/agent/agent-ind-verifier-01"
+    ],
+    "authorization_records": [
+      {
+        "decision": "ALLOW",
+        "e62_identity_verified": true,
+        "enforced_by": "MCPGATE_BOUNDARY"
+      }
+    ],
+    "capability_identifiers": [
+      "CAIN-A75-001",
+      "CAIN-A75-002",
+      "CAIN-A75-003",
+      "CAIN-A75-004",
+      "CAIN-A75-005",
+      "CAIN-A75-006",
+      "CAIN-A75-007",
+      "CAIN-A75-008",
+      "CAIN-A75-009",
+      "CAIN-A75-010",
+      "CAIN-A75-011",
+      "CAIN-A75-012",
+      "CAIN-A75-013",
+      "CAIN-A75-014",
+      "CAIN-A75-015",
+      "CAIN-A75-016",
+      "CAIN-A75-017",
+      "CAIN-A75-018",
+      "CAIN-A75-019",
+      "CAIN-A75-020",
+      "CAIN-A75-021",
+      "CAIN-A75-022",
+      "CAIN-A75-023",
+      "CAIN-A75-024",
+      "CAIN-A75-025",
+      "CAIN-A75-026",
+      "CAIN-A75-027",
+      "CAIN-A75-028",
+      "CAIN-A75-029",
+      "CAIN-A75-030",
+      "CAIN-A75-031",
+      "CAIN-A75-032",
+      "CAIN-A75-033",
+      "CAIN-A75-034",
+      "CAIN-A75-035",
+      "CAIN-A75-036",
+      "CAIN-A75-037",
+      "CAIN-A75-038",
+      "CAIN-A75-039",
+      "CAIN-A75-040",
+      "CAIN-A75-041",
+      "CAIN-A75-042",
+      "CAIN-A75-043",
+      "CAIN-A75-044",
+      "CAIN-A75-045",
+      "CAIN-A75-046",
+      "CAIN-A75-047",
+      "CAIN-A75-048",
+      "CAIN-A75-049",
+      "CAIN-A75-050",
+      "CAIN-A75-051",
+      "CAIN-A75-052",
+      "CAIN-A75-053",
+      "CAIN-A75-054",
+      "CAIN-A75-055",
+      "CAIN-A75-056",
+      "CAIN-A75-057",
+      "CAIN-A75-058",
+      "CAIN-A75-059",
+      "CAIN-A75-060",
+      "CAIN-A75-061",
+      "CAIN-A75-062",
+      "CAIN-A75-063",
+      "CAIN-A75-064",
+      "CAIN-A75-065",
+      "CAIN-A75-066",
+      "CAIN-A75-067",
+      "CAIN-A75-068",
+      "CAIN-A75-069",
+      "CAIN-A75-070",
+      "CAIN-A75-071",
+      "CAIN-A75-072",
+      "CAIN-A75-073",
+      "CAIN-A75-074",
+      "CAIN-A75-075"
+    ],
+    "checkpoints": [
+      {
+        "checkpoint_id": "ckpt-250",
+        "checkpoint_sha256": "41f093f89c9f137420d73e39277faa60ceefc3d6c34067a9885c3f835a44cec6"
+      }
+    ],
+    "delegation_lineage": [
+      {
+        "child": "agent-coord-01",
+        "grant_id": "grant-root-acb36e772d4c",
+        "parent": "CAIN-42-TRUST-AUTHORITY"
+      },
+      {
+        "child": "agent-sec-spec-01",
+        "grant_id": "grant-att-f5afb1d4cb5b",
+        "parent": "agent-coord-01"
+      },
+      {
+        "child": "agent-ind-verifier-01",
+        "grant_id": "grant-att-12ddf27017c4",
+        "parent": "agent-coord-01"
+      }
+    ],
+    "execution_event_history": [
+      {
+        "event_hash": "ef3ac2a3c2214aed5cf603215fc5f984c584c901b07cc3b4535dcde739d25ef6",
+        "mission_id": "msn-e77-governed-250",
+        "prev_hash": "0000000000000000000000000000000000000000000000000000000000000000",
+        "seq": 1,
+        "type": "MISSION_CREATED"
+      },
+      {
+        "event_hash": "68c6260890d790be294b48a334cff3318f989a60a5fa48fef8f58c889b1ab442",
+        "grant_id": "grant-root-acb36e772d4c",
+        "prev_hash": "ef3ac2a3c2214aed5cf603215fc5f984c584c901b07cc3b4535dcde739d25ef6",
+        "seq": 2,
+        "type": "ROOT_GRANT_ISSUED"
+      },
+      {
+        "child_grant_id": "grant-att-f5afb1d4cb5b",
+        "event_hash": "b44a735ef832ae0ba164dff9db2cefa4786e531569b944838420597cde3ee29a",
+        "prev_hash": "68c6260890d790be294b48a334cff3318f989a60a5fa48fef8f58c889b1ab442",
+        "seq": 3,
+        "type": "CHILD_GRANTS_ATTENUATED"
+      },
+      {
+        "completed": 410,
+        "event_hash": "02581f7e0ef5f9f7902277486b2024300aa804fa544e70ed7d8bfa743f89e53f",
+        "prev_hash": "b44a735ef832ae0ba164dff9db2cefa4786e531569b944838420597cde3ee29a",
+        "seq": 4,
+        "type": "TASKS_EXECUTED"
+      },
+      {
+        "event_hash": "994daab7850bbdbf72f8f8e3641e3364fd8113889676bb7bd80594a06430bb78",
+        "prev_hash": "02581f7e0ef5f9f7902277486b2024300aa804fa544e70ed7d8bfa743f89e53f",
+        "seq": 5,
+        "type": "TASKS_INDEPENDENTLY_VERIFIED",
+        "verified": 410
+      },
+      {
+        "duplicate_side_effects": 0,
+        "event_hash": "8940abc31ed4a7c2f7b6f65f24feb57c487eb3eec7aefe3b57f63812d7873ed3",
+        "prev_hash": "994daab7850bbdbf72f8f8e3641e3364fd8113889676bb7bd80594a06430bb78",
+        "seq": 6,
+        "type": "SUBPROCESS_SIGKILL_RECOVERED"
+      },
+      {
+        "event_hash": "6da8fc2fc3deeb3bb27e72c50f9fef288ee1f71a10268aeba596be6909fd2edd",
+        "prev_hash": "8940abc31ed4a7c2f7b6f65f24feb57c487eb3eec7aefe3b57f63812d7873ed3",
+        "seq": 7,
+        "skus_executed": 75,
+        "type": "AGENTIC75_MISSION_COVERAGE"
+      },
+      {
+        "event_hash": "05ead7836e5d8a793297b895ec40079e05e729906fb8901c876e82f26263965b",
+        "inference_ms": 17938.981,
+        "model": "HuggingFaceTB/SmolLM2-135M-Instruct",
+        "prev_hash": "6da8fc2fc3deeb3bb27e72c50f9fef288ee1f71a10268aeba596be6909fd2edd",
+        "seq": 8,
+        "type": "LOCAL_MODEL_INFERENCE"
+      },
+      {
+        "acceptance_checks": {
+          "agentic75_mission_integration": true,
+          "all_75_skus_executed": true,
+          "independent_verified_tasks_positive": true,
+          "independent_verifier_passed": true,
+          "local_model_was_real_inference": true,
+          "no_duplicate_side_effects": true,
+          "origin_agent_declared_success": true
+        },
+        "event_hash": "a4446742bb129dca0e901599316d9aec2c8788378b485ff6daef7e18a911ce60",
+        "prev_hash": "05ead7836e5d8a793297b895ec40079e05e729906fb8901c876e82f26263965b",
+        "seq": 9,
+        "type": "INDEPENDENT_VERIFICATION"
+      }
+    ],
+    "failure_and_recovery_events": [
+      {
+        "duplicate_external_side_effects": 0,
+        "external_ledger_invocation_count": 1,
+        "independently_verified_after_recovery": true,
+        "killed_by_sigkill": true,
+        "new_fencing_token": 10351,
+        "replay_claimed_by_recovery_worker": true,
+        "replay_deduplicated_external_effect": true,
+        "sigkill_exit_code": -9,
+        "subprocess_ready_signal": "SIDE_EFFECT_COMMITTED_READY_FOR_SIGKILL",
+        "subprocess_spawned": true
+      }
+    ],
+    "final_acceptance_state": "VERIFIED_ACCEPTED",
+    "independent_verification_results": {
+      "acceptance_checks": {
+        "agentic75_mission_integration": true,
+        "all_75_skus_executed": true,
+        "independent_verified_tasks_positive": true,
+        "independent_verifier_passed": true,
+        "local_model_was_real_inference": true,
+        "no_duplicate_side_effects": true,
+        "origin_agent_declared_success": true
+      },
+      "independent_verified_tasks": 410,
+      "independent_verifier_passed": true,
+      "originating_agent_declared_success": true,
+      "originating_agent_id": "agent-scale-worker",
+      "self_verification_blocked": true,
+      "verification_evidence": {
+        "concurrent_verified": 100,
+        "distinct_skus": 75,
+        "sequential_verified": 250
+      },
+      "verifier_agent_id": "agent-scale-verifier"
+    },
+    "kill_switch_history": {
+      "all_8_levels_tested": true,
+      "all_8_scenarios_tested": true
+    },
+    "mission_identifier": "msn-e77-governed-250",
+    "mission_specification_hash": "e9052bb118ac14d412fe86d3d25d7d816fe920411ad7c9d9d40a7837cb9a9acc",
+    "model_provider_metadata": {
+      "cloud_providers_without_keys": "BLOCKED",
+      "execution_mode": "LOCAL_CPU_REAL_INFERENCE",
+      "local_inference_executed": true,
+      "model": "HuggingFaceTB/SmolLM2-135M-Instruct",
+      "model_file_sha256": "5af571cbf074e6d21a03528d2330792e532ca608f24ac70a143f6b369968ab8c",
+      "model_version": "12fd25f77366fa6b3b4b768ec3050bf629380bac",
+      "primary_local_provider": "self_hosted_hf"
+    },
+    "parent_mission": "msn-cain2027-root",
+    "resource_and_cost_accounting": {
+      "cost_per_verified_task_estimate_usd": 2.9019e-06,
+      "estimated_host_cost_usd": 0.00118976,
+      "host_hourly_rate_assumption_usd": 0.05,
+      "model_inference_cost_usd": 0.0,
+      "note": "Illustrative host-rate estimate; no cloud bill exists for this local run.",
+      "paid_tool_execution_cost_usd": 0.0,
+      "status": "PASS",
+      "verified_tasks_this_run": 410
+    },
+    "result_artifacts": [
+      {
+        "artifact": "swarm_os_validation.json",
+        "sha256": "ebe9f3fdaf0093702800126214787491d49b36aa0941eee20bfeac5872fd33ee"
+      },
+      {
+        "artifact": "scale_and_endurance.json",
+        "sha256": "d25cf3bd337c92c3f0d50dc94bd8f18e38c638ebb760656e549439a83fd396c9"
+      },
+      {
+        "artifact": "phase0_forensic_baseline.json",
+        "sha256": "e8292405a9622b125563781d714b2143f2724bd50f62413967eb455760894209"
+      },
+      {
+        "artifact": "phase1_swarm_os.json",
+        "sha256": "f1183d72de5ada5a694fa3613f4d811172351c6d28e3f6b8f5ab66b91647d855"
+      },
+      {
+        "artifact": "phase3_collective_memory.json",
+        "sha256": "180c0c50c49a4f1b60e1da0860b2347e7a7dd5b51b7b5f4c854314929c271971"
+      },
+      {
+        "artifact": "phase4_agentic75.json",
+        "sha256": "ebe971b9bfbfffc1edf50afed3887f199c3149c0457d21f3e3818bc179885212"
+      },
+      {
+        "artifact": "phase5_model_intelligence.json",
+        "sha256": "6b8bb6a0433585085a2a523b2fe4bbf860384e5e03222b3d3a454d073cbaccca"
+      },
+      {
+        "artifact": "phase6_sandbox_fabric.json",
+        "sha256": "6c4e1f43e994a06f78580a98c401d713627932b63bd8bb94ccb65be6fc9887de"
+      },
+      {
+        "artifact": "phase7_kill_switch.json",
+        "sha256": "13cf9703204b5191044f429e66c9b3a895b9b420d35a8d7d4ba10c78be067006"
+      },
+      {
+        "artifact": "phase8_mission_intelligence.json",
+        "sha256": "771331ba8fd64161b2a58bef34e6693444c55e49bc9e999a879998567945e82f"
+      },
+      {
+        "artifact": "phase9_scale_and_endurance.json",
+        "sha256": "cf4d9edffbf621aee322641a1a081dc3b132ae252adeecab4c021a0bbc3b8631"
+      }
+    ],
+    "tool_invocation_records": [
+      {
+        "count": 410,
+        "deduplicated": true,
+        "tool": "sqlite_wal_checkpoint"
+      },
+      {
+        "all_verified": true,
+        "count": 75,
+        "tool": "agentic75_engines"
+      }
+    ]
+  },
+  "manifest": {
+    "artifact_sha256": {
+      "phase0_forensic_baseline.json": "e8292405a9622b125563781d714b2143f2724bd50f62413967eb455760894209",
+      "phase1_swarm_os.json": "f1183d72de5ada5a694fa3613f4d811172351c6d28e3f6b8f5ab66b91647d855",
+      "phase3_collective_memory.json": "180c0c50c49a4f1b60e1da0860b2347e7a7dd5b51b7b5f4c854314929c271971",
+      "phase4_agentic75.json": "ebe971b9bfbfffc1edf50afed3887f199c3149c0457d21f3e3818bc179885212",
+      "phase5_model_intelligence.json": "6b8bb6a0433585085a2a523b2fe4bbf860384e5e03222b3d3a454d073cbaccca",
+      "phase6_sandbox_fabric.json": "6c4e1f43e994a06f78580a98c401d713627932b63bd8bb94ccb65be6fc9887de",
+      "phase7_kill_switch.json": "13cf9703204b5191044f429e66c9b3a895b9b420d35a8d7d4ba10c78be067006",
+      "phase8_mission_intelligence.json": "771331ba8fd64161b2a58bef34e6693444c55e49bc9e999a879998567945e82f",
+      "phase9_scale_and_endurance.json": "cf4d9edffbf621aee322641a1a081dc3b132ae252adeecab4c021a0bbc3b8631"
+    },
+    "bundle_sha256": "05e111f11ca9380238d40bcf7b01773ec446fc947898bd48233b1546b879f18d",
+    "final_acceptance_state": "VERIFIED_ACCEPTED",
+    "key_rotation": {
+      "event": "KEY_ROTATION",
+      "new_public_key_b64": "ycfWUGHML5t9YZB0c21YWwq3tgLZpYdD0KLtjIWXUa4=",
+      "old_public_key_b64": "1nFS9YQlhZr7LN3PV4S396Zt/5731ak2fRKc8oZuYOY=",
+      "rotated_at_utc": 1794700190.585273,
+      "signature_by_new_key_b64": "8aBnncQ0L1oRCixutFV4MaC6bkd5nRmMlP8UptNYVd48RZWoHg0tcSAJZo5VeSewShTCE6+rlM9r8jHd3vAKAw==",
+      "signature_by_old_key_b64": "mTAA4mIH9xLJIsvphEjpgnVAzk0mlt5wzY5H6n7WTC1KjpamvL5voBW1W3WUMB0EOXWceh7jPcmwrwEWQq0iBQ=="
+    },
+    "leaf_hashes": [
+      "93fc84309004acae403bbbd4cd151ace4d521b12b2d376e879653b5972232f74",
+      "eebb22d650c47d2ca076d4b2543ce4ea8294d88622e4c7e2c8cf9447fa36e9af",
+      "a219525f508bdd2c3f995b1f3bafc20069f7ee7203f72773404c3c6aec82428d",
+      "0791d9e9061b31c69735ea5d0f9903c900488b3ecf5b07b97f47258012eb436b",
+      "ffc212844e1332bc9e402b5e4128354c2b965352ca62d0479c965d72de8ab5a8",
+      "ed530e44c64840923155d18ea34844039bc91aea414816c83a74c4a9e890a6d0",
+      "ac070fad9d54d986580539fb3fffb7558d00095eaa001bec1fe1021a9ab56953",
+      "d5ee1d463fd96a3d076bcc2cb4a80f727656df46615f7e2d95555ed7313f814b",
+      "35f7786fccf570a24e4fefb6c34adf23121cdaf05b0e1dd766186a23484b7548",
+      "f356cebee4eabea2e812b1ecf6b8fb4bd0a3ac1437ec23ca59de182bd1915c95",
+      "e07e9bd65b2ebbedc1ad3fcdc66e2ade903a32071afe0bbd56b7c26ce6497a40",
+      "af2c33c2c23aded493bfa6f1694718bd3f2840670620736e8a3023c87df5f98f",
+      "30b31349d3a05c99ac08c1de2ae62c54ffbc84bef310301fb38e6af220cffed1",
+      "988c2ded0f65f9b3fe49cbf2508af63a90673f814eee10ffb5aba74532b79d0c",
+      "f1f9ad080925a7c73d592bca8cebdf7f1b8790c0d8a78fb8261df7c7b3a980d5",
+      "f56c1908cc9ea872b4c4d06f11364cdf17bed942d53e0cb6d08b8b52ae9234bf",
+      "288af28fd04faf3607b05db97cccca31b2a398f0b4df86fc115808163fa5baa8"
+    ],
+    "merkle_root": "1362c345757660c8b2635ad4d31791c9f047bdcff9519cdd94c0eb4966a4be75",
+    "mission_identifier": "msn-e77-governed-250",
+    "revoked_public_keys_b64": [],
+    "schema": "cain2027.e77.evidence_manifest.v1",
+    "signed_at_utc": "2026-11-14T23:49:50.587042+00:00",
+    "signing_public_key_b64": "ycfWUGHML5t9YZB0c21YWwq3tgLZpYdD0KLtjIWXUa4="
+  },
+  "public_key_b64": "ycfWUGHML5t9YZB0c21YWwq3tgLZpYdD0KLtjIWXUa4=",
+  "signature_b64": "EEVHoZ/gSoXZAoDp5UU4e8XC1YDwE2EAhSGnUX1HEGDmUScOl+PtQ7dofVfU9ugY75Wnl+jTaMz4Hc34EeQACg=="
+}

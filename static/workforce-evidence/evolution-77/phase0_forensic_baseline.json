@@ -1,0 +1,132 @@
+{
+  "e76_module_hashes": {
+    "cain/cain2027/e76/__init__.py": "bdf7d6f495ffc38d705033b24cdb2372094ab18fa891bac47786599cf88fa65b",
+    "cain/cain2027/e76/context_and_capabilities.py": "6df2f71468a136715aab653270576f899f9f33a2fb8a7b40aaf9d6898b6d5742",
+    "cain/cain2027/e76/distributed_lab_security.py": "dd40519fde67e26675eb85d6a3835480b99f1ae2a6d5f6878ed6074be3766fb7",
+    "cain/cain2027/e76/forensic_reconciliation.py": "b77b68fef6dadc135583658f8bbbdaf98d732208c9a74317f9810fddea063b9a",
+    "cain/cain2027/e76/learning_models_collective.py": "a9be4725fc5d8a21643aca7417ce5c4507283c32832f590c2c4807c24eaea7bc",
+    "cain/cain2027/e76/meta_controller.py": "11dee02e2ac06db819bf50059c8d29938b601d40167994f4387a771fdff99ff0",
+    "cain/cain2027/e76/missions_and_scorecard76.py": "18d79a823f9f063ab73e124d95153827f6518dc17c250eb9da286cef07bc3602"
+  },
+  "e76_offline_verifier": {
+    "bundle_dir": "artifacts/e76/bundle",
+    "failed_checks": [],
+    "manifest_signature_valid": true,
+    "passed_count": 10,
+    "returncode": 0,
+    "total_checks": 10,
+    "verified": true
+  },
+  "frontier_research_evaluation": [
+    {
+      "decision": "ADOPT deterministic DAG state transitions and adaptive topology routing; REJECT implicit trust between delegated agents.",
+      "merit": "Graph-based state machines (LangGraph) and role-based crews (CrewAI) provide ergonomic DAG definitions but lack cryptographic authority attenuation, fencing tokens, and independent verification gates.",
+      "source": "LangGraph / CrewAI / Microsoft Agent Framework (2025-2026)"
+    },
+    {
+      "decision": "IMPLEMENT directly in MillionTaskMissionEngine77 using SQLite WAL event logs, monotonic fencing epochs, and side-effect idempotency registries.",
+      "merit": "Event-sourced workflow history, heartbeating activity leases, idempotency keys, and deterministic replay prevent duplicate external side effects on worker crashes.",
+      "source": "Temporal Durable Execution Architecture"
+    },
+    {
+      "decision": "IMPLEMENT SandboxExecutionFabric77 with explicit CPU/RAM/FD/process/timeout limits and filesystem/secret isolation; honestly classify local Linux namespace/rlimit sandboxes as LOCAL_PROCESS_NAMESPACE_SANDBOX and mark Kata/Firecracker hardware microVMs as BLOCKED where nested KVM/container runtime privileges are absent.",
+      "merit": "Defense-in-depth workload isolation separates untrusted tool execution from host kernel and sibling tenants.",
+      "source": "Kubernetes Agent Sandbox / gVisor / Kata Containers / Firecracker"
+    },
+    {
+      "decision": "IMPLEMENT compatible evaluation suites inside CollectiveMemorySubstrate77 and run adversarial memory poisoning, stale-fact supersession, and cross-tenant isolation tests.",
+      "merit": "Evaluate long-horizon multi-session recall, temporal ordering, contradiction resolution, abstention on unverified premises, and causal trajectory memory.",
+      "source": "LoCoMo, LongMemEval, MemoryAgentBench, AMA-Bench"
+    },
+    {
+      "decision": "ENFORCE across all 8 kill-switch levels, attenuated Ed25519 child grants, and quarantined unverified memory proposals.",
+      "merit": "Mandates least-privilege delegation, human-in-the-loop/kill-switch controls, provenance tracking, and memory sanitization.",
+      "source": "NIST AI RMF 1.0 & OWASP Top 10 for Agentic Applications (ASI01-ASI10)"
+    }
+  ],
+  "git_lineage": {
+    "all_preserved": true,
+    "current_branch": "evolution-77",
+    "e76_is_ancestor_of_head": true,
+    "grants_authority": false,
+    "is_evolution_77_branch": true,
+    "preserved_branches": {
+      "evolution-73": {
+        "actual_commit": "9b09f1796e100793eaeb99dae1c6a11f1579f415",
+        "expected_commit": "9b09f1796e100793eaeb99dae1c6a11f1579f415",
+        "preserved": true
+      },
+      "evolution-74": {
+        "actual_commit": "bb332d001b3eb6cbe1a4dc9a59ebb8c4233a35c7",
+        "expected_commit": "bb332d001b3eb6cbe1a4dc9a59ebb8c4233a35c7",
+        "preserved": true
+      },
+      "evolution-75": {
+        "actual_commit": "bb5cc00eabfa403fb0a0898c397a690053279c6e",
+        "expected_commit": "bb5cc00eabfa403fb0a0898c397a690053279c6e",
+        "preserved": true
+      },
+      "evolution-76": {
+        "actual_commit": "badc320c41a38b5c76266d044aacff4c79ad96e5",
+        "expected_commit": "badc320c41a38b5c76266d044aacff4c79ad96e5",
+        "preserved": true
+      }
+    }
+  },
+  "grants_authority": false,
+  "identified_limitations_in_e76": [
+    {
+      "area": "Swarm OS & Attenuated Delegation",
+      "e76_state": "CollectiveTopologyOrchestrator76 supported 6 topologies for bounded agent groups without a full 11-attribute agent lifecycle registry, dead-letter queue, or per-child Ed25519 attenuated capability grants.",
+      "e77_remediation": "Implement SwarmOperatingSystem77 with 11 mandatory agent attributes, separately signed attenuated child grants, adaptive team sizing, DLQ, and credential revocation.",
+      "id": "GAP-E76-01"
+    },
+    {
+      "area": "High-Volume Durable Task Persistence & Subprocess Crash Recovery",
+      "e76_state": "E76 tested cross-host SSH recovery and SQLite persistence for 5 missions, not tens/hundreds of thousands of durable task records or actual OS subprocess SIGKILL replay deduplication.",
+      "e77_remediation": "Implement MillionTaskMissionEngine77 with high-speed SQLite WAL batch persistence, 5-state task accounting, and real subprocess SIGKILL worker crash/replay verification.",
+      "id": "GAP-E76-02"
+    },
+    {
+      "area": "Agentic75 Coverage",
+      "e76_state": "42/75 capabilities mission-integrated; 33/75 remained catalogued/implemented but not integrated into mission planning across all 15 specialist families.",
+      "e77_remediation": "Integrate all 75/75 capabilities across the 15 required specialist families with isolated and composed verification.",
+      "id": "GAP-E76-03"
+    },
+    {
+      "area": "Multi-Level Kill Switch & E62 Mandatory Identity",
+      "e76_state": "E62 identity had a permissive fallback if unset in older gateways, and kill-switch granularity did not independently cover all 8 levels (Global, Region, Cluster, Mission, Sub-mission, Agent, Tool, Credential) with signed clearance required for restart.",
+      "e77_remediation": "Implement MultiLevelKillSwitch77 with mandatory E62 identity enforcement, 8 independent kill-switch levels, and signed recovery clearance.",
+      "id": "GAP-E76-04"
+    },
+    {
+      "area": "ClawX Authenticated Mission Command Center",
+      "e76_state": "ClawX served static evidence bundles and basic status probes without a 20-capability / 11-view RBAC mission command & independent evidence verification backend.",
+      "e77_remediation": "Implement ClawXCommandCenter77 with strict RBAC authentication, 20 live backend capabilities, 11 views, secret/tenant redaction, and independent signature/Merkle verification.",
+      "id": "GAP-E76-05"
+    }
+  ],
+  "reusable_components": [
+    {
+      "component": "CognitiveMetaController76 & StrategicCausalReasoner76",
+      "e77_action": "EXTEND into SelfImprovingMissionIntelligence77 with 7-tier epistemic separation, deadline/resource forecasting, and expected utility optimization.",
+      "source": "cain/cain2027/e76/meta_controller.py"
+    },
+    {
+      "component": "OpenWorldCapabilityEcosystem76 & Agentic75Ecosystem",
+      "e77_action": "EXTEND mission integration from 42/75 to 75/75 across all 15 specialist families with explicit contracts and independent verification.",
+      "source": "cain/cain2027/e76/context_and_capabilities.py & cain/cain2027/agentic75_ecosystem.py"
+    },
+    {
+      "component": "ContinualLearningEngine76 & ProvenanceMemorySystem",
+      "e77_action": "EXTEND into CollectiveMemorySubstrate77 with 10 memory classes, 11 mandatory record fields, AEAD/HMAC-XOR authenticated encryption, and LoCoMo/LongMemEval/MemoryAgentBench/AMA-Bench compatible evaluations.",
+      "source": "cain/cain2027/e76/learning_models_collective.py & cain/cain2027/memory_system.py"
+    },
+    {
+      "component": "DistributedPersistentAutonomy76",
+      "e77_action": "EXTEND into MillionTaskMissionEngine77 with SQLite WAL batch task persistence, subprocess worker SIGKILL crash recovery, and strict 5-state task accounting.",
+      "source": "cain/cain2027/e76/distributed_lab_security.py"
+    }
+  ],
+  "schema": "cain2027.e77.phase0_forensic_baseline.v1"
+}

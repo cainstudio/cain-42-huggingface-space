@@ -1,0 +1,207 @@
+{
+  "files": [
+    {
+      "path": "README.md",
+      "sha256": "e0a534bfb0092f3307d59b3e192810eaa68802fec8e32dfe3f4acf8b59fe1a7f",
+      "size": 1039
+    },
+    {
+      "path": "REPRODUCE.txt",
+      "sha256": "048d46146cad654f15c6a9fa5e7624e19f8089216da33a772c62b7fdc037a64b",
+      "size": 236
+    },
+    {
+      "path": "agentic75.json",
+      "sha256": "0f15ee1ccb7d6bcdae5af08a86b6e2011a0939dfc27ba95b21e5fc501b5614d6",
+      "size": 33187
+    },
+    {
+      "path": "agents.json",
+      "sha256": "10f916331f910b25888fecfa203d5b0f1d94b9647307a3f6f85bc0ba69f06d47",
+      "size": 15840
+    },
+    {
+      "path": "benchmark.json",
+      "sha256": "ba02befd1548e1fb6f7bd85769c25445e2cca20c289e9995b416e04941013c97",
+      "size": 322494
+    },
+    {
+      "path": "clawx.json",
+      "sha256": "db781c8cd473d11166589dc9596842d1687c3ef4c6dafbec5f10ef83f855fd19",
+      "size": 475
+    },
+    {
+      "path": "concurrency.json",
+      "sha256": "2ae9871a38ad96e87334187c75cff039ef5d5eeb2e5a8fd2c9c24eca6967a1b5",
+      "size": 1152
+    },
+    {
+      "path": "docs/AGENTIC75_INTEGRATION_REPORT.md",
+      "sha256": "5b4d66abb73426bea60607e1c34d30a357e60c799035caae070bc813c31708b6",
+      "size": 354
+    },
+    {
+      "path": "docs/AUTONOMOUS_RESEARCH_REPORT.md",
+      "sha256": "1aeb974d19a1b08948f8b8e57985b5983c1bfa62c8b58f68a04092abbe95c778",
+      "size": 792
+    },
+    {
+      "path": "docs/CLAWX_REPORT.md",
+      "sha256": "0345c308ffead1b77431accc7095153eecfe5cd74d6a6f1c7b9a9a0a70041be3",
+      "size": 425
+    },
+    {
+      "path": "docs/COLLECTIVE_BENCHMARK_REPORT.md",
+      "sha256": "3af4169ed11fd7229703589b37ff9cda4ed0e63b6fcccbf5b2814ace3271fb4d",
+      "size": 1249
+    },
+    {
+      "path": "docs/COLLECTIVE_REASONING_REPORT.md",
+      "sha256": "158a917950998aadc41b16cd715c97213a5bc5f8a0702df24e481cf0b9134c8c",
+      "size": 600
+    },
+    {
+      "path": "docs/E78_FORENSIC_BASELINE.md",
+      "sha256": "aa0e01608567676b52eb5469274d3f5de69c2d1f912323881e429d54d4533532",
+      "size": 642
+    },
+    {
+      "path": "docs/E79_ARCHITECTURE_SPECIFICATION.md",
+      "sha256": "32cdc41a1fa7da555896615d958e8509df2ea3061831b065df446fa08979baad",
+      "size": 1037
+    },
+    {
+      "path": "docs/E79_GAP_ANALYSIS.md",
+      "sha256": "af6c3a3d2a437b11c170c11263443a7bf40185e2276a45654250da1a7de4150c",
+      "size": 1050
+    },
+    {
+      "path": "docs/EVIDENCE_REPORT.md",
+      "sha256": "363dd1864d2798277dbb19da895f50007205103319914ce0ec58d161574421f1",
+      "size": 461
+    },
+    {
+      "path": "docs/FINAL_REPORT.md",
+      "sha256": "e3784154ac643ac69c9e4bf206ac772f653d0a68e8a2fa4fe09a12c0c7a3d47c",
+      "size": 1837
+    },
+    {
+      "path": "docs/LIMITATIONS.md",
+      "sha256": "7902224193f14b20bd58392a98885392267034606f0e48110e2c3a0dda2a679c",
+      "size": 858
+    },
+    {
+      "path": "docs/MEMORY_EVALUATION_REPORT.md",
+      "sha256": "27c3945b9e96726859a3a6247d5c875b47c35288fb9f568ca046daff3f2a96aa",
+      "size": 495
+    },
+    {
+      "path": "docs/REAL_MODEL_INTELLIGENCE_REPORT.md",
+      "sha256": "eda8130a8ea8f39e4c6c91903ff69af55328c1729b84f64b644c57c0f1c6f9a5",
+      "size": 783
+    },
+    {
+      "path": "docs/RELEASE_GATE.md",
+      "sha256": "783f7f55c6cedf338c515822283942b75ba2104c997fffd77b521f2856922b3e",
+      "size": 1493
+    },
+    {
+      "path": "docs/SECURITY_REPORT.md",
+      "sha256": "47fe75609fa7711e1b5f7c191de89b22b2512396509f016292a8032885970528",
+      "size": 515
+    },
+    {
+      "path": "e79_master_summary.json",
+      "sha256": "023f690dfeb62e363eea26810adeeaefe10dbf02e18df3cf25649a59072077b3",
+      "size": 420235
+    },
+    {
+      "path": "evidence.json",
+      "sha256": "b0500b943d2450d1ca2d389c40867d06ce8351f4423dad17e580bf853a617ff1",
+      "size": 251488
+    },
+    {
+      "path": "governance.json",
+      "sha256": "b45f524980343bd38215d8beeba41e8686996957783b5fc23e4e6440a3c7ed01",
+      "size": 2760
+    },
+    {
+      "path": "gsm8k_probe.json",
+      "sha256": "f8ea97af40014c503aee69c05127d5dc9fa0eb6ba39b7796bdc8067f7ac44d50",
+      "size": 2017
+    },
+    {
+      "path": "index.html",
+      "sha256": "2f2240623b2e9e3a9029bb1ecf32c42c9356380941a87652263b924cf8a0d4b3",
+      "size": 5660
+    },
+    {
+      "path": "memory_eval.json",
+      "sha256": "6d5cb6967d7143bde322561ae1e6f37a4f1db401fea1c7b857c2bf52afaf8d84",
+      "size": 24798
+    },
+    {
+      "path": "model_health.json",
+      "sha256": "1c2c9fcaa07650f9832b7b7f7212ca2f022494b57612282146661f8050565386",
+      "size": 701
+    },
+    {
+      "path": "model_scale_comparison.json",
+      "sha256": "97aada66c2ed8138a03e9930657700e610cf666b200ad55480bbe4b3525383cc",
+      "size": 1630
+    },
+    {
+      "path": "off_host_anchor.json",
+      "sha256": "cb8205e388a4d4bce362b8ba384a8d7db9a7cbccdc2a8887ba94fd5d264188e1",
+      "size": 130
+    },
+    {
+      "path": "offline_verification_result.json",
+      "sha256": "42125dbb639c4ed4b14542961ec9c85a9aa2f2d1b95e52828384622568fc431c",
+      "size": 3668
+    },
+    {
+      "path": "phase0_baseline.json",
+      "sha256": "527075a39edb019819d2ec43017ef0ea29603b06dbeab0f0c5beac647237ab01",
+      "size": 1090
+    },
+    {
+      "path": "public_key.txt",
+      "sha256": "ba8f76ce38c33b3e73407ec22c2da5e9807b717d9adc39da00f2972ace7ed949",
+      "size": 45
+    },
+    {
+      "path": "replication.json",
+      "sha256": "792bc3b29fd9f097f0476a1f996246472317185b001029bf3867e5af29689ee5",
+      "size": 22196
+    },
+    {
+      "path": "research.json",
+      "sha256": "7d8e1d43f314512d19cba530d6446fe8e21e717eda5d3673131e1f3d79889779",
+      "size": 3929
+    },
+    {
+      "path": "run_manifest.json",
+      "sha256": "8c2262d54bda0a3312e24e05f42a2159058636025d1d4fc02a5ef4c710624db2",
+      "size": 502
+    },
+    {
+      "path": "security.json",
+      "sha256": "8ed831ba9120f7bc2f372621a8b5379cdc5c5d9855da8cc5d2627cc3e9ac8a48",
+      "size": 4301
+    },
+    {
+      "path": "test_report.json",
+      "sha256": "d960db2a9ac2d35ad746e06c509e7ca4beb4124f4e5c82962bafa169c89bc8a9",
+      "size": 107
+    },
+    {
+      "path": "verify_e79_offline.py",
+      "sha256": "9d1ba11c2ca8ad84ea84b6826f900217ff0d8a14e113ba5cf5e1d0d33a078d03",
+      "size": 11244
+    }
+  ],
+  "schema": "cain2027.e79.bundle_manifest.v1",
+  "signed_package": "evidence.json",
+  "slug": "evolution-79-real-intelligence-2026-11-15"
+}

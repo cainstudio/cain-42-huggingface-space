@@ -1,0 +1,22 @@
+{
+ "entity": "FIRME AI CORPORATION",
+ "prereg_hashes": {
+  "part02_baseline": "257690383f7119e9fcbb5538f74fba6e7ec31031af6bf300c93430d2b5d2bcf5",
+  "part03_capability_acquisition": "6eed3ff5ae5ffe661d10cff9b78d182ceee6f5d1c613db603d75901cb124d16c",
+  "part04_causal_world_model": "0145e0dac357ded49f54ab79175edadc3410e170cc9985020cd5b2de6726511c",
+  "part05_cross_domain_transfer": "1c3cbdd033afe9d267d5c0f1a2dc122854b7fbc1adecbe7e6654bef0c4338017",
+  "part06_scientific_cycles": [
+   "92f152a418ac1fad9be1b2b2ed11368b4028da0dfe605ab7ed8e19e317f8b7b6",
+   "69841e99f33b44fa3a44290f25ee3dd2619d856c34350d5fa56c983676bbac0f",
+   "0a87db5c65b745bc8cbf8f28ccbee0337f6db2a80cb096ce2889f05ec046433e",
+   "e8eabc668161f39d306615297b4027035f4b3ade40e3c9cd59ecf383af8999f3"
+  ],
+  "part07_neural_generalization": "9a4160b94738e376ee3561947211daaaaefb78a9c58d451fdb55ab2bbec14489",
+  "part08_metacognition": "8194fb07350c892db3d43097ff258c7a2967338090ef335c096e212780fad882",
+  "part10_collective_intelligence": "fcd2e6675df3e4477f05e5bfdafb6c8152c39696476731ee83b1a07e7ed9fd85",
+  "part13_amabench": "bfb707710d1053d10910f8222658ad7572bd6ba46cb1598a6ba8322a2c422a8c",
+  "part13_arc_agi_2": "53266cb9008058d766207e7a5bdf1c0d60acfdcd24274fa3604553041037592e",
+  "strategic_test": "7e0fea6d20a1c87c48c6d7754d6874bf6b63a973018a5ebadcd499374558e830"
+ },
+ "schema": "cain.e123_open_world.preregistration.v1"
+}

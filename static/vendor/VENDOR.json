@@ -1,0 +1,20 @@
+{
+ "schema": "cain42.vendored-dependencies.v1",
+ "files": {
+  "transformers-4.3.0.min.js": {
+   "package": "@huggingface/transformers",
+   "version": "4.3.0",
+   "upstream_file": "dist/transformers.min.js",
+   "upstream_url": "https://cdn.jsdelivr.net/npm/@huggingface/transformers@4.3.0/dist/transformers.min.js",
+   "also_served_at": "https://cdn.jsdelivr.net/npm/@huggingface/transformers@4.3.0 (byte-identical on 2026-10-30)",
+   "integrity": "sha384-qgXJ7dcf8bYoYbel57c9rhOd7qRdLSraaF9XvjXERQll0Pf5e/HV8CDccvn3xgTp",
+   "sha256": "1475fd440e9932ab206682ee42cb18f6097403e9ee77ea62084c592d0f83597d",
+   "bytes": 581935,
+   "fetched_at": "2026-10-30T12:00:21Z",
+   "runtime_fetches_not_vendored": [
+    "ONNX Runtime WASM + glue from https://cdn.jsdelivr.net/npm/onnxruntime-web@<pinned version>/dist/ (no hash check; OPEN item)",
+    "model weights Xenova/all-MiniLM-L6-v2 from huggingface.co (OPEN item)"
+   ]
+  }
+ }
+}

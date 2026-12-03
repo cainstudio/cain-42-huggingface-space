@@ -1,0 +1,139 @@
+{
+ "schema": "cain42.compounding.evidence.v1",
+ "generated_at": "2026-11-24T14:30:47Z",
+ "identity": "CAIN-42 is an AGI\u2013RSI research organism.",
+ "status": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL",
+ "thesis": "Improvement that compounds over several generations is the core thesis of CAIN-42; it is gated by evidence, not automatic.",
+ "verdict": "COMPOUNDING DEMONSTRATED IN ONE SIX-GENERATION CONSTRUCTED LINEAGE; NOT A GENERAL RSI CLAIM",
+ "lineage": [
+  {
+   "generation": 0,
+   "id": "GEN-0-FROZEN",
+   "library_size": 21,
+   "max_depth": 1,
+   "sealed_solve_rate": 0.25,
+   "unseen_solve_rate": 0.25,
+   "status": "FROZEN_BASELINE"
+  },
+  {
+   "generation": 1,
+   "id": "GEN-1-PROMOTED",
+   "library_size": 29,
+   "max_depth": 2,
+   "sealed_solve_rate": 0.75,
+   "unseen_solve_rate": 0.75,
+   "status": "PROMOTED"
+  },
+  {
+   "generation": 2,
+   "id": "GEN-2-PROMOTED",
+   "library_size": 39,
+   "max_depth": 4,
+   "sealed_solve_rate": 0.8333,
+   "unseen_solve_rate": 0.8333,
+   "status": "PROMOTED"
+  },
+  {
+   "generation": 3,
+   "id": "GEN-3-PROMOTED",
+   "library_size": 49,
+   "max_depth": 7,
+   "sealed_solve_rate": 0.8333,
+   "unseen_solve_rate": 0.9167,
+   "status": "PROMOTED"
+  },
+  {
+   "generation": 4,
+   "id": "GEN-4-PROMOTED",
+   "library_size": 59,
+   "max_depth": 7,
+   "sealed_solve_rate": 0.8333,
+   "unseen_solve_rate": 0.9167,
+   "status": "PROMOTED"
+  },
+  {
+   "generation": 5,
+   "id": "GEN-5-PROMOTED",
+   "library_size": 63,
+   "max_depth": 8,
+   "sealed_solve_rate": 0.9167,
+   "unseen_solve_rate": 0.875,
+   "status": "PROMOTED"
+  }
+ ],
+ "headline": {
+  "g0_unseen": 0.25,
+  "g5_unseen": 0.875,
+  "g5_sealed": 0.9167,
+  "best_unseen": 0.9167,
+  "best_generation": 3
+ },
+ "statistics": {
+  "g5_vs_g0_unseen": {
+   "test": "exact_mcnemar",
+   "n": 24,
+   "rate_a": 0.875,
+   "rate_b": 0.25,
+   "gain": 0.625,
+   "a_only": 15,
+   "b_only": 0,
+   "p_value": 6.1035156e-05,
+   "effect_size": 1.3717,
+   "effect_size_type": "cohens_h",
+   "confidence_interval_diff": [
+    0.4313,
+    0.8187
+   ]
+  },
+  "g5_vs_compute_matched_unseen": {
+   "test": "exact_mcnemar",
+   "n": 24,
+   "rate_a": 0.875,
+   "rate_b": 0.25,
+   "gain": 0.625,
+   "a_only": 15,
+   "b_only": 0,
+   "p_value": 6.1035156e-05,
+   "effect_size": 1.3717,
+   "effect_size_type": "cohens_h",
+   "confidence_interval_diff": [
+    0.4313,
+    0.8187
+   ]
+  }
+ },
+ "controls": {
+  "compute_matched_2x_unseen_rate": 0.25,
+  "rollback_exact_verified": true,
+  "causal_breakthrough_inherited": true,
+  "unification_evals": 1200,
+  "verifier_checks": "29/29",
+  "merkle_root": "52592af27c5e16d6cf7fa9bd1d3da2467c98b29c012cd0e3b03254846f3f8e8d",
+  "snapshot_sha256": "c19ea2398587bf7603b7a878eadd3a6e0f0cddd31f29ce8df578e5dc9368dc75",
+  "snapshot_signature": "Ed25519"
+ },
+ "counterexamples": [
+  {
+   "id": "E169-G2",
+   "finding": "the reader-RSI generation 2 was rejected; the accepted reader did not compound",
+   "source": "https://clawx.click/evidence/e169-document-accuracy-reader-2026-11-24/"
+  },
+  {
+   "id": "E172",
+   "finding": "the self-improved process was confirmed and replicated, but it has not compounded over generations",
+   "source": "https://clawx.click/evidence/e172-self-improved-process-2026-11-24/"
+  }
+ ],
+ "caveats": [
+  "constructed task family; internal verifier; no external reviewer",
+  "G5 unseen (0.875) is below G4 (0.9167): the curve is not monotonic at the last step; sealed G5 is 0.9167",
+  "one six-generation lineage; one host; not a general RSI claim",
+  "compounding is gated by the promotion rules, not automatic"
+ ],
+ "links": {
+  "apex_bundle": "https://clawx.click/evidence/unified-agi-rsi-apex-2026-11-21/",
+  "verifier": "https://clawx.click/evidence/unified-agi-rsi-apex-2026-11-21/APEX_OFFLINE_VERIFIER.py",
+  "page": "https://clawx.click/compounding.html",
+  "history": "https://clawx.click/organism-history.json"
+ }
+}

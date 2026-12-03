@@ -1,0 +1,150 @@
+{
+  "artifact_count_checked": 9,
+  "bundle_sha256": "05e111f11ca9380238d40bcf7b01773ec446fc947898bd48233b1546b879f18d",
+  "checks": {
+    "01_required_artifacts_present": true,
+    "02_zero_cain_imports": true,
+    "03_git_baseline_reproduced": true,
+    "04_run_manifest_matches_baseline": true,
+    "05_swarm_attenuation_and_fencing": true,
+    "06_million_rows_are_rows_not_execution": true,
+    "07_real_task_execution_and_verification": true,
+    "08_concurrency_is_measured_not_claimed": true,
+    "09_sigkill_recovery_zero_duplicate_side_effects": true,
+    "10_kill_switch_stops_queued_task": true,
+    "11_endurance_is_honestly_bounded": true,
+    "12_memory_aes_gcm_and_isolation": true,
+    "13_agentic75_real_mission_integration": true,
+    "14_local_model_really_executed": true,
+    "15_cloud_providers_not_faked": true,
+    "16_sandbox_boundary_is_real_and_labelled": true,
+    "17_identity_tokens_are_signed": true,
+    "18_kill_switch_all_levels_and_scenarios": true,
+    "19_seventeen_evidence_fields": true,
+    "20_bundle_and_merkle_root": true,
+    "21_event_hash_chain": true,
+    "22_ed25519_and_key_rotation": true,
+    "23_artifact_hashes_match_raw_results": true,
+    "24_acceptance_is_evidence_derived": true,
+    "25_clawx_is_local_and_authenticated": true,
+    "26_anchor_is_labelled_partial": true,
+    "27_scorecard_is_not_self_awarded": true
+  },
+  "details": {
+    "01_required_artifacts_present": {
+      "missing": []
+    },
+    "02_zero_cain_imports": {
+      "cain_modules_loaded": []
+    },
+    "03_git_baseline_reproduced": {
+      "e76_total": 10,
+      "e76_verifier": 10
+    },
+    "04_run_manifest_matches_baseline": {
+      "branch": "evolution-77",
+      "run_commit": "331cc7cec90a1d331ba3e615f6628f7ebac6abfe"
+    },
+    "05_swarm_attenuation_and_fencing": {
+      "budget_escalation_blocked": true,
+      "capability_escalation_blocked": true,
+      "independent_verifier_distinct_from_executor": true,
+      "root_grant_id": "grant-root-acb36e772d4c",
+      "valid_child_grant_id": "grant-att-f5afb1d4cb5b",
+      "verifier_child_grant_id": "grant-att-12ddf27017c4"
+    },
+    "06_million_rows_are_rows_not_execution": {
+      "executed": 410,
+      "persisted": 1000411
+    },
+    "07_real_task_execution_and_verification": {
+      "concurrent_verified": 100,
+      "distinct_skus": 75,
+      "sequential_verified": 250
+    },
+    "08_concurrency_is_measured_not_claimed": {
+      "worker_threads": 8
+    },
+    "09_sigkill_recovery_zero_duplicate_side_effects": {
+      "duplicate_external_side_effects": 0,
+      "external_ledger_invocation_count": 1,
+      "independently_verified_after_recovery": true,
+      "killed_by_sigkill": true,
+      "new_fencing_token": 10351,
+      "replay_claimed_by_recovery_worker": true,
+      "replay_deduplicated_external_effect": true,
+      "sigkill_exit_code": -9,
+      "subprocess_ready_signal": "SIDE_EFFECT_COMMITTED_READY_FOR_SIGKILL",
+      "subprocess_spawned": true
+    },
+    "10_kill_switch_stops_queued_task": {
+      "reason": "EXECUTION_BOUNDARY_DENIED:KILL_SWITCH_ACTIVE:GLOBAL_FABRIC:GLOBAL"
+    },
+    "11_endurance_is_honestly_bounded": {
+      "campaign_seconds": 60.0,
+      "campaign_status": "PASS"
+    },
+    "12_memory_aes_gcm_and_isolation": {
+      "algorithm": "AES-256-GCM"
+    },
+    "13_agentic75_real_mission_integration": {
+      "catalogued": 75,
+      "composable": 75,
+      "implemented": 75,
+      "importable": 75,
+      "independently_verified": 75,
+      "mission_integrated": 75,
+      "tested": 75,
+      "transfer_note": "No new unfamiliar-task transfer benchmark was run in E77. E75/E76 transfer claims are preserved as history, not re-counted here.",
+      "transferred_to_unfamiliar_tasks": 0
+    },
+    "14_local_model_really_executed": {
+      "latency_ms": 17938.981,
+      "model": "HuggingFaceTB/SmolLM2-135M-Instruct",
+      "output_tokens": 32
+    },
+    "15_cloud_providers_not_faked": {
+      "providers_with_live_execution": 1
+    },
+    "16_sandbox_boundary_is_real_and_labelled": {
+      "effective_backend": "BWRAP_USER_NET_PID_NAMESPACE"
+    },
+    "17_identity_tokens_are_signed": {},
+    "18_kill_switch_all_levels_and_scenarios": {},
+    "19_seventeen_evidence_fields": {
+      "missing": []
+    },
+    "20_bundle_and_merkle_root": {
+      "bundle_sha256": "05e111f11ca9380238d40bcf7b01773ec446fc947898bd48233b1546b879f18d",
+      "merkle_root": "1362c345757660c8b2635ad4d31791c9f047bdcff9519cdd94c0eb4966a4be75"
+    },
+    "23_artifact_hashes_match_raw_results": {
+      "count": 9,
+      "failures": []
+    },
+    "24_acceptance_is_evidence_derived": {
+      "agentic75_mission_integration": true,
+      "all_75_skus_executed": true,
+      "independent_verified_tasks_positive": true,
+      "independent_verifier_passed": true,
+      "local_model_was_real_inference": true,
+      "no_duplicate_side_effects": true,
+      "origin_agent_declared_success": true
+    },
+    "25_clawx_is_local_and_authenticated": {
+      "deployment_status": "LOCAL_BACKEND_ONLY_NOT_DEPLOYED"
+    },
+    "26_anchor_is_labelled_partial": {
+      "anchor_status": "PARTIAL_MUTABLE_REMOTE_FILE_SAME_ADMIN_DOMAIN"
+    },
+    "27_scorecard_is_not_self_awarded": {
+      "grade": "C+",
+      "score": 6.58
+    }
+  },
+  "merkle_root": "1362c345757660c8b2635ad4d31791c9f047bdcff9519cdd94c0eb4966a4be75",
+  "passed_count": 27,
+  "schema": "cain2027.e77.offline_verification_result.v2",
+  "total_checks": 27,
+  "verified": true
+}

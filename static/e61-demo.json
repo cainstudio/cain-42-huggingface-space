@@ -1,0 +1,43 @@
+{
+  "files": {
+    "anchors.json": "/tmp/e61-hf/anchors.json",
+    "bundle.json": "/tmp/e61-hf/bundle.json",
+    "owners.json": "/tmp/e61-hf/owners.json",
+    "verify_identity.py": "/tmp/e61-hf/verify_identity.py"
+  },
+  "labels": {
+    "credentials": "SOFTWARE_ISSUED_ED25519",
+    "external_idp": "NOT_CONTACTED",
+    "organizations": "SIMULATED_LOCAL_TWO_ORG",
+    "spire": "NOT_CONTACTED"
+  },
+  "ok": true,
+  "schema": "cain61.quickstart.v1",
+  "steps": [
+    {
+      "boundary_count": 1,
+      "decision": "ALLOW_COMMIT",
+      "executed": true,
+      "step": "permitted cross-org delegated MCP read"
+    },
+    {
+      "status": "VALID",
+      "step": "independent offline verification"
+    },
+    {
+      "exit_code": 0,
+      "status": "VALID",
+      "step": "standalone offline verifier"
+    },
+    {
+      "boundary_count": 1,
+      "decision": "DENY",
+      "executed": false,
+      "reasons": [
+        "IDENTITY_REVOKED",
+        "CREDENTIAL_REVOKED"
+      ],
+      "step": "same call after credential revocation"
+    }
+  ]
+}

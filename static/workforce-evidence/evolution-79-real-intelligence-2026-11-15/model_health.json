@@ -1,0 +1,20 @@
+{
+  "cloud": {
+    "attempts": 6,
+    "execution_class": "BLOCKED_BILLING",
+    "last_error": "Real HTTP attempts were made (discovery 200; inference 400 credit balance). 0 model outputs and 0 verified tasks. This is not a live model call.",
+    "provider": "anthropic",
+    "retry_policy": "DO_NOT_RETRY_KNOWN_BILLING_FAILURE",
+    "tasks_verified": 0
+  },
+  "grants_authority": false,
+  "local": {
+    "available": true,
+    "execution_class": "LOCAL_MODEL_INFERENCE",
+    "model_id": "Qwen/Qwen2.5-0.5B-Instruct",
+    "model_key": "qwen2.5-0.5b-instruct",
+    "parameter_class": "0.5B",
+    "path": "/root/.cache/cain-e79/Qwen2.5-0.5B-Instruct"
+  },
+  "schema": "cain2027.e79.provider_health.v1"
+}

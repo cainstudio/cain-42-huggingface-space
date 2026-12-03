@@ -1,0 +1,24 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Try CAIN-42 open source in your browser</title>
+<meta name="description" content="Run FALSEWORK, the PROOFLOOP community detector and proofloop-verify in your browser. Free, open source, your code never leaves your computer.">
+<link rel="stylesheet" href="try.css?v=1"></head>
+<body><main>
+<p class="k">CAIN-42 open source &middot; runs in your browser</p>
+<h1>Use the open-source tools right now. Your code never leaves this page.</h1>
+<p class="sub">The real Apache-2.0 packages (the same files as the <a href="https://cainstudio.online/open-source/">downloads</a>, checked against their published SHA-256) run inside your browser with WebAssembly Python. Nothing is uploaded, nothing is stored, no account. First load fetches Python once (about 10 MB).</p>
+<div class="tabs" role="tablist">
+<button role="tab" aria-selected="true" data-tab="fw">FALSEWORK &middot; find AI slop</button>
+<button role="tab" aria-selected="false" data-tab="pl">PROOFLOOP &middot; find reachable bugs</button>
+<button role="tab" aria-selected="false" data-tab="vf">proofloop-verify &middot; check a proof</button>
+</div>
+<section class="panel" id="panel">
+<h2 id="p-h"></h2><p id="p-p"></p>
+<textarea id="code" spellcheck="false" aria-label="Input"></textarea>
+<div class="row"><button class="b" id="run" type="button">Run</button><button class="b s" id="sample" type="button">Load an example</button>
+<select id="lang" aria-label="Language"><option value="py">Python</option><option value="js">JavaScript</option><option value="ts">TypeScript</option></select></div>
+<p class="st" id="st" aria-live="polite"></p>
+<div class="out" id="out" aria-live="polite"></div>
+</section>
+<p class="note">Want the exploit <b>proved</b>, not just found? That needs a sandbox, so it runs on your machine: <code>pip install https://cainstudio.online/open-source/proofloop-0.1.0-py3-none-any.whl</code> then <code>proofloop scan . --prove</code>, or the free GitHub Action. <a href="https://cainstudio.online/open-source/">All downloads &rarr;</a></p>
+</main>
+<script src="try.js?v=1"></script></body></html>

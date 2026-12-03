@@ -1,0 +1,69 @@
+{
+  "adversarial_tests": {
+    "container_never_claimed_as_hardware_vm": true,
+    "ephemeral_cleanup_verified": true,
+    "host_secret_inheritance_blocked": true,
+    "network_egress_blocked": true,
+    "path_traversal_escape_blocked": true,
+    "unauthorized_tool_blocked": true
+  },
+  "grants_authority": false,
+  "isolation_backends_detected": {
+    "CONTAINER": {
+      "boundary_description": "Linux namespace + cgroup container (shares host kernel; NOT a hardware VM).",
+      "hardware_isolated_vm": false,
+      "missing_dependency": null,
+      "status": "BINARY_PRESENT_NOT_EXERCISED"
+    },
+    "FIRECRACKER_MICROVM": {
+      "boundary_description": "KVM-based Firecracker microVM with minimal device model.",
+      "hardware_isolated_vm": true,
+      "missing_dependency": "firecracker binary and /dev/kvm",
+      "status": "BLOCKED"
+    },
+    "GVISOR": {
+      "boundary_description": "User-space application kernel (runsc) intercepting guest syscalls.",
+      "hardware_isolated_vm": false,
+      "missing_dependency": "runsc (gVisor) binary",
+      "status": "BLOCKED"
+    },
+    "K8S_AGENT_SANDBOX": {
+      "boundary_description": "Kubernetes Pod with ResourceQuota, NetworkPolicy default-deny, and RuntimeClass.",
+      "hardware_isolated_vm": false,
+      "missing_dependency": null,
+      "status": "KUBECTL_PRESENT_CLUSTER_UNVERIFIED"
+    },
+    "KATA_CONTAINERS": {
+      "boundary_description": "Lightweight hardware-virtualized VMs via kata-runtime + /dev/kvm.",
+      "hardware_isolated_vm": true,
+      "missing_dependency": "kata-runtime binary and /dev/kvm nested virtualization",
+      "status": "BLOCKED"
+    },
+    "LOCAL_PROCESS_NAMESPACE_SANDBOX": {
+      "boundary_description": "bubblewrap user/network/PID namespace with read-only system binds, private /tmp, scrubbed environment, POSIX rlimits and timeout. Shares the host kernel; NOT a hardware VM.",
+      "bubblewrap_present": true,
+      "hardware_isolated_vm": false,
+      "network_namespace_isolation": "ENFORCED_BY_BWRAP",
+      "status": "AVAILABLE_AND_EXERCISED_BY_SUITE"
+    }
+  },
+  "mandatory_10_attributes_enforced": true,
+  "schema": "cain2027.e77.sandbox_fabric_validation.v1",
+  "valid_sandbox_execution": {
+    "cleaned_up_on_exit": true,
+    "effective_backend": "BWRAP_USER_NET_PID_NAMESPACE",
+    "executed": true,
+    "hardware_isolated_vm": false,
+    "isolation_backend": "LOCAL_PROCESS_NAMESPACE_SANDBOX",
+    "leaked_secret": "",
+    "network_blocked": true,
+    "rlimits_applied": [
+      "RLIMIT_CPU",
+      "RLIMIT_FSIZE",
+      "RLIMIT_AS",
+      "RLIMIT_NPROC"
+    ],
+    "sandbox_id": "sbx-tenant-a-01",
+    "status": "PASS"
+  }
+}

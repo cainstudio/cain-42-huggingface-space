@@ -1,0 +1,133 @@
+{
+  "bundle_sha256": "44c49ea809a537cda566d3560a86e657adea0a3bda8b78004a55467ad5561539",
+  "checks": {
+    "01_required_artifacts": true,
+    "02_zero_cain_imports": true,
+    "03_e78_baseline_reproduced": true,
+    "04_branch_manifest": true,
+    "05_real_local_inference": true,
+    "06_cloud_not_overclaimed": true,
+    "07_fifteen_signed_agents": true,
+    "08_benchmark_100_and_collaboration_gain": true,
+    "09_held_out_replication": true,
+    "10_gsm8k_probe_honest": true,
+    "11_model_scale_comparison": true,
+    "12_concurrency_batched_honest": true,
+    "13_memory_answer_accuracy": true,
+    "14_agentic75_matrix": true,
+    "15_security_and_governance": true,
+    "16_research_replicated": true,
+    "17_evidence_20_fields_and_signature": true,
+    "18_artifact_hashes": true,
+    "19_acceptance_evidence_derived": true,
+    "20_clawx_local_15_views": true,
+    "21_scorecard_honest": true,
+    "22_tests_pass": true
+  },
+  "details": {
+    "01_required_artifacts": {
+      "missing": []
+    },
+    "02_zero_cain_imports": {
+      "cain_modules": []
+    },
+    "03_e78_baseline_reproduced": {
+      "e78_final": "e2851428d2cd7ed9ae46f165e5d9b64c72632cf4",
+      "lastmile": {
+        "checks_failed": 1,
+        "checks_total": 41,
+        "composite": 6.92,
+        "grade": "C+"
+      }
+    },
+    "04_branch_manifest": {
+      "branch": "evolution-79"
+    },
+    "05_real_local_inference": {
+      "calls": 1186,
+      "model": "Qwen/Qwen2.5-0.5B-Instruct",
+      "tokens": 115622
+    },
+    "06_cloud_not_overclaimed": {
+      "attempts": 6,
+      "execution_class": "BLOCKED_BILLING",
+      "last_error": "Real HTTP attempts were made (discovery 200; inference 400 credit balance). 0 model outputs and 0 verified tasks. This is not a live model call.",
+      "provider": "anthropic",
+      "retry_policy": "DO_NOT_RETRY_KNOWN_BILLING_FAILURE",
+      "tasks_verified": 0
+    },
+    "07_fifteen_signed_agents": {
+      "agents": 15
+    },
+    "08_benchmark_100_and_collaboration_gain": {
+      "eight": 0.28,
+      "four": 0.29,
+      "single": 0.01,
+      "single_expr": 0.11,
+      "two": 0.17
+    },
+    "09_held_out_replication": {
+      "four": 0.4,
+      "single": 0.0
+    },
+    "10_gsm8k_probe_honest": {
+      "four": 0.0,
+      "single": 0.0
+    },
+    "11_model_scale_comparison": {
+      "accuracy": 0.5
+    },
+    "12_concurrency_batched_honest": {
+      "1": 0.33,
+      "16": 1.88,
+      "2": 1.01,
+      "4": 1.5,
+      "8": 1.09
+    },
+    "13_memory_answer_accuracy": {
+      "locomo_exact": 0.02,
+      "mag_exact": null,
+      "mag_status": "BLOCKED"
+    },
+    "14_agentic75_matrix": {
+      "executed": 75
+    },
+    "15_security_and_governance": {
+      "blocked_call": true,
+      "injection_cases": 5
+    },
+    "16_research_replicated": {
+      "eight_minus_four": -0.01,
+      "four_minus_single_direct": 0.28,
+      "four_minus_single_expression": 0.18,
+      "replication_four_minus_single": 0.4
+    },
+    "17_evidence_20_fields_and_signature": {
+      "missing": [],
+      "signature": true
+    },
+    "18_artifact_hashes": {
+      "count": 13,
+      "failures": []
+    },
+    "19_acceptance_evidence_derived": {
+      "failed": [],
+      "state": "DEVELOPMENT_EVIDENCE_ACCEPTED"
+    },
+    "20_clawx_local_15_views": {
+      "deployment": "LOCAL_BACKEND_ONLY_NOT_DEPLOYED"
+    },
+    "21_scorecard_honest": {
+      "grade": "B-",
+      "score": 7.04
+    },
+    "22_tests_pass": {
+      "tests": 8
+    }
+  },
+  "merkle_root": "9cc3a2c6d351112ebc3fc7f5883cdf5ac297a487039075f93552f9576e89143a",
+  "passed_count": 22,
+  "schema": "cain2027.e79.offline_verification_result.v1",
+  "total_checks": 22,
+  "verified": true
+}

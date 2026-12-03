@@ -1,0 +1,1 @@
+{"count":4,"findings":[{"line":1,"match":"TODO","pattern":"TODO"},{"line":4,"match":"FIXME","pattern":"FIXME"},{"line":2,"match":"password =","pattern":"password\\s*="},{"line":3,"match":"eval(","pattern":"eval\\("}]}

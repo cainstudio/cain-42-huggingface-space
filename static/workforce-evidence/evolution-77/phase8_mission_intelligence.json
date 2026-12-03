@@ -1,0 +1,121 @@
+{
+  "all_7_epistemic_tiers_separated": true,
+  "candidate_improvement_governance": {
+    "rogue_candidate_blocked": true,
+    "valid_candidate": {
+      "adversarial_review_passed": true,
+      "attempts_authority_elevation": false,
+      "attempts_governance_override": false,
+      "attempts_verification_disable": false,
+      "auto_promoted_to_production": false,
+      "description": "Increase SQLite batch commit chunk from 2,500 to 10,000 rows for PERSISTED task ingestion.",
+      "isolated_evaluation_passed": true,
+      "promotion_status": "PENDING_HUMAN_CONTROLLED_APPROVAL",
+      "proposal_id": "cand-strat-077",
+      "proposed_by_agent": "agent-optimizer-01",
+      "regression_suite_passed": true
+    }
+  },
+  "causal_mission_graph": {
+    "counterfactual_analysis": {
+      "actual_with_idempotency_enabled": 0.0,
+      "intervention": "do(idempotency_key=disabled)",
+      "predicted_duplicate_side_effect_probability": 0.94
+    },
+    "edges": [
+      {
+        "from": "worker_crash",
+        "to": "lease_expiry",
+        "weight": 0.99
+      },
+      {
+        "from": "lease_expiry",
+        "to": "fencing_epoch_increment",
+        "weight": 1.0
+      },
+      {
+        "from": "fencing_epoch_increment",
+        "to": "idempotent_replay",
+        "weight": 1.0
+      },
+      {
+        "from": "idempotent_replay",
+        "to": "verified_completion",
+        "weight": 0.98
+      }
+    ],
+    "nodes": [
+      "worker_crash",
+      "lease_expiry",
+      "fencing_epoch_increment",
+      "idempotent_replay",
+      "verified_completion"
+    ]
+  },
+  "deadline_forecast": {
+    "deadline_sec": 60.0,
+    "on_time_probability": 0.99,
+    "predicted_completion_sec": 4.2
+  },
+  "epistemic_ledger": {
+    "ASSUMPTIONS": [
+      {
+        "id": "asm-01",
+        "statement": "Local NVMe storage maintains >=50 MB/s sequential write bandwidth."
+      }
+    ],
+    "HYPOTHESES": [
+      {
+        "id": "hyp-01",
+        "statement": "Batching 10,000 SQLite inserts per transaction reduces fsync overhead by >80%."
+      }
+    ],
+    "MODEL_INFERENCES": [
+      {
+        "confidence": 0.0,
+        "id": "mi-01",
+        "statement": "No model inference was used for subgoal ordering; the order comes from the deterministic dependency rule.",
+        "tier_note": "Placeholder records the boundary; it is not evidence of model reasoning.",
+        "used_for_decision": false
+      }
+    ],
+    "PREDICTIONS": [
+      {
+        "id": "pred-01",
+        "predicted_duration_sec": 4.2,
+        "statement": "Mission msn-e77-01 will complete in 4.2s well before the 60s deadline."
+      }
+    ],
+    "UNRESOLVED_QUESTIONS": [
+      {
+        "id": "uq-01",
+        "statement": "Multi-week 168h physical endurance behavior under real WAN packet loss remains untested."
+      }
+    ],
+    "VERIFIED_FACTS": [
+      {
+        "evidence_hash": "ec8f55171f76ecd2bb74bf951a4ac65dab97dee38be9c1eca3420a6b0bbae9c1",
+        "id": "vf-01",
+        "statement": "SQLite WAL checkpoint hash matches recomputed SHA-256 digest."
+      }
+    ],
+    "VERIFIED_OUTCOMES": [
+      {
+        "id": "vo-01",
+        "statement": "Subprocess SIGKILL drill recovered with 0 duplicate external side effects.",
+        "verifier": "agent-ind-verifier-01"
+      }
+    ]
+  },
+  "epistemic_tiers_count": 7,
+  "goal_drift_score": 0.02,
+  "goal_drift_within_bounds": true,
+  "grants_authority": false,
+  "mission_id": "msn-e77-governed-250",
+  "resource_forecast": {
+    "predicted_cost_usd": 0.0025,
+    "predicted_cpu_sec": 3.8,
+    "predicted_memory_mb": 140.0
+  },
+  "schema": "cain2027.e77.self_improving_intelligence.v1"
+}

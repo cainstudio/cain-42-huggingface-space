@@ -1,0 +1,4 @@
+python3 verify_e79_offline.py .
+python3 scripts/evolution79/build_e79_all.py --reuse --skip-e78-tests --skip-memoryagent
+sha256sum evidence.json
+# expected bundle sha256: 44c49ea809a537cda566d3560a86e657adea0a3bda8b78004a55467ad5561539

@@ -1,0 +1,47 @@
+{
+  "1": {
+    "batch_size": 1,
+    "elapsed_sec": 48.254,
+    "execution_class": "BATCHED_LOCAL_MODEL_INFERENCE",
+    "os_agent_processes": 0,
+    "output_tokens": 44,
+    "prompts": 16,
+    "throughput_prompts_per_sec": 0.33
+  },
+  "16": {
+    "batch_size": 16,
+    "elapsed_sec": 8.501,
+    "execution_class": "BATCHED_LOCAL_MODEL_INFERENCE",
+    "os_agent_processes": 0,
+    "output_tokens": 64,
+    "prompts": 16,
+    "throughput_prompts_per_sec": 1.88
+  },
+  "2": {
+    "batch_size": 2,
+    "elapsed_sec": 15.832,
+    "execution_class": "BATCHED_LOCAL_MODEL_INFERENCE",
+    "os_agent_processes": 0,
+    "output_tokens": 48,
+    "prompts": 16,
+    "throughput_prompts_per_sec": 1.01
+  },
+  "4": {
+    "batch_size": 4,
+    "elapsed_sec": 10.64,
+    "execution_class": "BATCHED_LOCAL_MODEL_INFERENCE",
+    "os_agent_processes": 0,
+    "output_tokens": 56,
+    "prompts": 16,
+    "throughput_prompts_per_sec": 1.5
+  },
+  "8": {
+    "batch_size": 8,
+    "elapsed_sec": 14.618,
+    "execution_class": "BATCHED_LOCAL_MODEL_INFERENCE",
+    "os_agent_processes": 0,
+    "output_tokens": 56,
+    "prompts": 16,
+    "throughput_prompts_per_sec": 1.09
+  }
+}

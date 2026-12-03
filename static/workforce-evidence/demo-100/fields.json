@@ -1,0 +1,957 @@
+{
+ "cross_field_edges": [
+  {
+   "cross_field": true,
+   "passed": true,
+   "producer": "w-8699713818",
+   "producer_field": "linguistics",
+   "task_id": "t00006",
+   "verifier": "w-c2b196fbd3",
+   "verifier_field": "materials"
+  },
+  {
+   "cross_field": true,
+   "passed": true,
+   "producer": "w-b43745e14f",
+   "producer_field": "linguistics",
+   "task_id": "t00004",
+   "verifier": "w-8c77411416",
+   "verifier_field": "materials"
+  },
+  {
+   "cross_field": true,
+   "passed": true,
+   "producer": "w-16ec78e0a7",
+   "producer_field": "linguistics",
+   "task_id": "t00002",
+   "verifier": "w-97252bffdd",
+   "verifier_field": "materials"
+  },
+  {
+   "cross_field": true,
+   "passed": true,
+   "producer": "w-d791ee9044",
+   "producer_field": "linguistics",
+   "task_id": "t00001",
+   "verifier": "w-80642369cb",
+   "verifier_field": "climate"
+  },
+  {
+   "cross_field": true,
+   "passed": true,
+   "producer": "w-bcaa138ea8",
+   "producer_field": "security",
+   "task_id": "t00022",
+   "verifier": "w-795e41f656",
+   "verifier_field": "climate"
+  },
+  {
+   "cross_field": true,
+   "passed": true,
+   "producer": "w-a24a928723",
+   "producer_field": "linguistics",
+   "task_id": "t00009",
+   "verifier": "w-1fe70bb7c3",
+   "verifier_field": "climate"
+  },
+  {
+   "cross_field": true,
+   "passed": true,
+   "producer": "w-8699713818",
+   "producer_field": "linguistics",
+   "task_id": "t00000",
+   "verifier": "w-099d43a0ed",
+   "verifier_field": "materials"
+  },
+  {
+   "cross_field": true,
+   "passed": true,
+   "producer": "w-666d4a6b81",
+   "producer_field": "linguistics",
+   "task_id": "t00026",
+   "verifier": "w-837474c5ea",
+   "verifier_field": "climate"
+  },
+  {
+   "cross_field": true,
+   "passed": true,
+   "producer": "w-c8045a44bf",
+   "producer_field": "security",
+   "task_id": "t00016",
+   "verifier": "w-95ccb6b1d9",
+   "verifier_field": "climate"
+  },
+  {
+   "cross_field": true,
+   "passed": true,
+   "producer": "w-87d26e37d6",
+   "producer_field": "biology",
+   "task_id": "t00021",
+   "verifier": "w-df8867db6d",
+   "verifier_field": "climate"
+  },
+  {
+   "cross_field": true,
+   "passed": true,
+   "producer": "w-a1570238ca",
+   "producer_field": "security",
+   "task_id": "t00019",
+   "verifier": "w-70924e5a65",
+   "verifier_field": "climate"
+  },
+  {
+   "cross_field": true,
+   "passed": true,
+   "producer": "w-666d4a6b81",
+   "producer_field": "linguistics",
+   "task_id": "t00005",
+   "verifier": "w-11db1392b0",
+   "verifier_field": "materials"
+  },
+  {
+   "cross_field": true,
+   "passed": true,
+   "producer": "w-ea511b09c8",
+   "producer_field": "security",
+   "task_id": "t00018",
+   "verifier": "w-ee127f213b",
+   "verifier_field": "education"
+  },
+  {
+   "cross_field": true,
+   "passed": true,
+   "producer": "w-91aab6e711",
+   "producer_field": "linguistics",
+   "task_id": "t00007",
+   "verifier": "w-552d659ba1",
+   "verifier_field": "climate"
+  },
+  {
+   "cross_field": true,
+   "passed": true,
+   "producer": "w-8d3f831450",
+   "producer_field": "linguistics",
+   "task_id": "t00008",
+   "verifier": "w-13f91ea584",
+   "verifier_field": "climate"
+  },
+  {
+   "cross_field": true,
+   "passed": true,
+   "producer": "w-2914fda259",
+   "producer_field": "biology",
+   "task_id": "t00025",
+   "verifier": "w-1ad91904fb",
+   "verifier_field": "climate"
+  },
+  {
+   "cross_field": true,
+   "passed": true,
+   "producer": "w-373f9af1c7",
+   "producer_field": "linguistics",
+   "task_id": "t00003",
+   "verifier": "w-dee77a5150",
+   "verifier_field": "materials"
+  },
+  {
+   "cross_field": true,
+   "passed": true,
+   "producer": "w-a206d2538f",
+   "producer_field": "biology",
+   "task_id": "t00029",
+   "verifier": "w-0fd369e11d",
+   "verifier_field": "education"
+  },
+  {
+   "cross_field": true,
+   "passed": true,
+   "producer": "w-9d09170b36",
+   "producer_field": "biology",
+   "task_id": "t00023",
+   "verifier": "w-a348c97a84",
+   "verifier_field": "education"
+  },
+  {
+   "cross_field": true,
+   "passed": true,
+   "producer": "w-ff80605e5a",
+   "producer_field": "biology",
+   "task_id": "t00024",
+   "verifier": "w-4043a631a5",
+   "verifier_field": "education"
+  },
+  {
+   "cross_field": true,
+   "passed": true,
+   "producer": "w-82f4002fa4",
+   "producer_field": "security",
+   "task_id": "t00011",
+   "verifier": "w-bccfe614cd",
+   "verifier_field": "education"
+  },
+  {
+   "cross_field": true,
+   "passed": true,
+   "producer": "w-91aab6e711",
+   "producer_field": "linguistics",
+   "task_id": "t00034",
+   "verifier": "w-a1783cec60",
+   "verifier_field": "education"
+  },
+  {
+   "cross_field": true,
+   "passed": true,
+   "producer": "w-7b8922f3fc",
+   "producer_field": "biology",
+   "task_id": "t00027",
+   "verifier": "w-07a87def8a",
+   "verifier_field": "education"
+  },
+  {
+   "cross_field": true,
+   "passed": true,
+   "producer": "w-16ec78e0a7",
+   "producer_field": "linguistics",
+   "task_id": "t00030",
+   "verifier": "w-9fd5402935",
+   "verifier_field": "law"
+  },
+  {
+   "cross_field": true,
+   "passed": true,
+   "producer": "w-ee46d2cc89",
+   "producer_field": "security",
+   "task_id": "t00012",
+   "verifier": "w-8a144e2877",
+   "verifier_field": "law"
+  },
+  {
+   "cross_field": true,
+   "passed": true,
+   "producer": "w-b43745e14f",
+   "producer_field": "linguistics",
+   "task_id": "t00028",
+   "verifier": "w-939e62592e",
+   "verifier_field": "law"
+  },
+  {
+   "cross_field": true,
+   "passed": true,
+   "producer": "w-d791ee9044",
+   "producer_field": "linguistics",
+   "task_id": "t00032",
+   "verifier": "w-a1570238ca",
+   "verifier_field": "security"
+  },
+  {
+   "cross_field": true,
+   "passed": true,
+   "producer": "w-373f9af1c7",
+   "producer_field": "linguistics",
+   "task_id": "t00033",
+   "verifier": "w-18df9e062c",
+   "verifier_field": "law"
+  },
+  {
+   "cross_field": true,
+   "passed": true,
+   "producer": "w-6be29d2ebd",
+   "producer_field": "security",
+   "task_id": "t00017",
+   "verifier": "w-87d26e37d6",
+   "verifier_field": "biology"
+  },
+  {
+   "cross_field": true,
+   "passed": true,
+   "producer": "w-8bca5cd133",
+   "producer_field": "linguistics",
+   "task_id": "t00010",
+   "verifier": "w-c9a70129f9",
+   "verifier_field": "law"
+  },
+  {
+   "cross_field": true,
+   "passed": true,
+   "producer": "w-00b49dbfa6",
+   "producer_field": "security",
+   "task_id": "t00014",
+   "verifier": "w-d85e14f3a5",
+   "verifier_field": "biology"
+  },
+  {
+   "cross_field": true,
+   "passed": true,
+   "producer": "w-9fd5402935",
+   "producer_field": "law",
+   "task_id": "t00038",
+   "verifier": "w-a24a928723",
+   "verifier_field": "linguistics"
+  },
+  {
+   "cross_field": true,
+   "passed": true,
+   "producer": "w-8a144e2877",
+   "producer_field": "law",
+   "task_id": "t00036",
+   "verifier": "w-bcaa138ea8",
+   "verifier_field": "security"
+  },
+  {
+   "cross_field": true,
+   "passed": true,
+   "producer": "w-4cf5fed48e",
+   "producer_field": "biology",
+   "task_id": "t00041",
+   "verifier": "w-c17fc41343",
+   "verifier_field": "law"
+  },
+  {
+   "cross_field": true,
+   "passed": true,
+   "producer": "w-b023e94f3e",
+   "producer_field": "security",
+   "task_id": "t00013",
+   "verifier": "w-63f88f6bca",
+   "verifier_field": "law"
+  },
+  {
+   "cross_field": true,
+   "passed": true,
+   "producer": "w-939e62592e",
+   "producer_field": "law",
+   "task_id": "t00042",
+   "verifier": "w-dbf0199907",
+   "verifier_field": "medicine"
+  },
+  {
+   "cross_field": true,
+   "passed": true,
+   "producer": "w-8699713818",
+   "producer_field": "linguistics",
+   "task_id": "t00031",
+   "verifier": "w-4cf5fed48e",
+   "verifier_field": "biology"
+  },
+  {
+   "cross_field": true,
+   "passed": true,
+   "producer": "w-b62e1178d8",
+   "producer_field": "biology",
+   "task_id": "t00035",
+   "verifier": "w-ea511b09c8",
+   "verifier_field": "security"
+  },
+  {
+   "cross_field": true,
+   "passed": true,
+   "producer": "w-4ba4c0a98b",
+   "producer_field": "security",
+   "task_id": "t00015",
+   "verifier": "w-a6a259ece6",
+   "verifier_field": "law"
+  },
+  {
+   "cross_field": true,
+   "passed": true,
+   "producer": "w-8d3f831450",
+   "producer_field": "linguistics",
+   "task_id": "t00053",
+   "verifier": "w-f40c345190",
+   "verifier_field": "medicine"
+  },
+  {
+   "cross_field": true,
+   "passed": true,
+   "producer": "w-34ece3451c",
+   "producer_field": "biology",
+   "task_id": "t00020",
+   "verifier": "w-bdaf9419f3",
+   "verifier_field": "education"
+  },
+  {
+   "cross_field": true,
+   "passed": true,
+   "producer": "w-87d26e37d6",
+   "producer_field": "biology",
+   "task_id": "t00057",
+   "verifier": "w-45e0f83cf8",
+   "verifier_field": "medicine"
+  },
+  {
+   "cross_field": true,
+   "passed": true,
+   "producer": "w-c8045a44bf",
+   "producer_field": "security",
+   "task_id": "t00058",
+   "verifier": "w-ec626ff3e1",
+   "verifier_field": "ethics"
+  },
+  {
+   "cross_field": true,
+   "passed": true,
+   "producer": "w-c9a70129f9",
+   "producer_field": "law",
+   "task_id": "t00045",
+   "verifier": "w-f6907f17fc",
+   "verifier_field": "education"
+  },
+  {
+   "cross_field": true,
+   "passed": true,
+   "producer": "w-a1570238ca",
+   "producer_field": "security",
+   "task_id": "t00060",
+   "verifier": "w-0818a760a3",
+   "verifier_field": "education"
+  },
+  {
+   "cross_field": true,
+   "passed": true,
+   "producer": "w-18df9e062c",
+   "producer_field": "law",
+   "task_id": "t00044",
+   "verifier": "w-75cbe6a5e8",
+   "verifier_field": "medicine"
+  },
+  {
+   "cross_field": true,
+   "passed": true,
+   "producer": "w-666d4a6b81",
+   "producer_field": "linguistics",
+   "task_id": "t00054",
+   "verifier": "w-56bd819dcd",
+   "verifier_field": "law"
+  },
+  {
+   "cross_field": true,
+   "passed": true,
+   "producer": "w-d85e14f3a5",
+   "producer_field": "biology",
+   "task_id": "t00037",
+   "verifier": "w-e601592846",
+   "verifier_field": "medicine"
+  },
+  {
+   "cross_field": true,
+   "passed": true,
+   "producer": "w-63f88f6bca",
+   "producer_field": "law",
+   "task_id": "t00040",
+   "verifier": "w-d006191995",
+   "verifier_field": "ethics"
+  },
+  {
+   "cross_field": true,
+   "passed": true,
+   "producer": "w-e601592846",
+   "producer_field": "medicine",
+   "task_id": "t00047",
+   "verifier": "w-82f4002fa4",
+   "verifier_field": "security"
+  },
+  {
+   "cross_field": true,
+   "passed": true,
+   "producer": "w-7e33d15b79",
+   "producer_field": "law",
+   "task_id": "t00039",
+   "verifier": "w-7b8922f3fc",
+   "verifier_field": "biology"
+  },
+  {
+   "cross_field": true,
+   "passed": true,
+   "producer": "w-a24a928723",
+   "producer_field": "linguistics",
+   "task_id": "t00056",
+   "verifier": "w-9e5efa520c",
+   "verifier_field": "ethics"
+  },
+  {
+   "cross_field": true,
+   "passed": true,
+   "producer": "w-75cbe6a5e8",
+   "producer_field": "medicine",
+   "task_id": "t00049",
+   "verifier": "w-9d09170b36",
+   "verifier_field": "biology"
+  },
+  {
+   "cross_field": true,
+   "passed": true,
+   "producer": "w-a6a259ece6",
+   "producer_field": "law",
+   "task_id": "t00046",
+   "verifier": "w-8d84ca9ea2",
+   "verifier_field": "ethics"
+  },
+  {
+   "cross_field": true,
+   "passed": true,
+   "producer": "w-7b8922f3fc",
+   "producer_field": "biology",
+   "task_id": "t00065",
+   "verifier": "w-ee46d2cc89",
+   "verifier_field": "security"
+  },
+  {
+   "cross_field": true,
+   "passed": true,
+   "producer": "w-f40c345190",
+   "producer_field": "medicine",
+   "task_id": "t00052",
+   "verifier": "w-962e83be46",
+   "verifier_field": "ethics"
+  },
+  {
+   "cross_field": true,
+   "passed": true,
+   "producer": "w-56bd819dcd",
+   "producer_field": "law",
+   "task_id": "t00048",
+   "verifier": "w-3b76afab88",
+   "verifier_field": "ethics"
+  },
+  {
+   "cross_field": true,
+   "passed": true,
+   "producer": "w-dbf0199907",
+   "producer_field": "medicine",
+   "task_id": "t00050",
+   "verifier": "w-2914fda259",
+   "verifier_field": "biology"
+  },
+  {
+   "cross_field": true,
+   "passed": true,
+   "producer": "w-a206d2538f",
+   "producer_field": "biology",
+   "task_id": "t00062",
+   "verifier": "w-b43745e14f",
+   "verifier_field": "linguistics"
+  },
+  {
+   "cross_field": true,
+   "passed": true,
+   "producer": "w-9d09170b36",
+   "producer_field": "biology",
+   "task_id": "t00066",
+   "verifier": "w-1e43fa9cc2",
+   "verifier_field": "medicine"
+  },
+  {
+   "cross_field": true,
+   "passed": true,
+   "producer": "w-c17fc41343",
+   "producer_field": "law",
+   "task_id": "t00043",
+   "verifier": "w-328d651118",
+   "verifier_field": "ethics"
+  },
+  {
+   "cross_field": true,
+   "passed": true,
+   "producer": "w-2914fda259",
+   "producer_field": "biology",
+   "task_id": "t00061",
+   "verifier": "w-91aab6e711",
+   "verifier_field": "linguistics"
+  },
+  {
+   "cross_field": true,
+   "passed": true,
+   "producer": "w-ee46d2cc89",
+   "producer_field": "security",
+   "task_id": "t00068",
+   "verifier": "w-a206d2538f",
+   "verifier_field": "biology"
+  },
+  {
+   "cross_field": true,
+   "passed": true,
+   "producer": "w-bcaa138ea8",
+   "producer_field": "security",
+   "task_id": "t00055",
+   "verifier": "w-64ae46971b",
+   "verifier_field": "ethics"
+  },
+  {
+   "cross_field": true,
+   "passed": true,
+   "producer": "w-82f4002fa4",
+   "producer_field": "security",
+   "task_id": "t00063",
+   "verifier": "w-ff80605e5a",
+   "verifier_field": "biology"
+  },
+  {
+   "cross_field": true,
+   "passed": true,
+   "producer": "w-ff80605e5a",
+   "producer_field": "biology",
+   "task_id": "t00064",
+   "verifier": "w-7e33d15b79",
+   "verifier_field": "law"
+  },
+  {
+   "cross_field": true,
+   "passed": true,
+   "producer": "w-ea511b09c8",
+   "producer_field": "security",
+   "task_id": "t00059",
+   "verifier": "w-b3b1a67b01",
+   "verifier_field": "ethics"
+  },
+  {
+   "cross_field": true,
+   "passed": true,
+   "producer": "w-91aab6e711",
+   "producer_field": "linguistics",
+   "task_id": "t00067",
+   "verifier": "w-c8045a44bf",
+   "verifier_field": "security"
+  },
+  {
+   "cross_field": true,
+   "passed": true,
+   "producer": "w-1e43fa9cc2",
+   "producer_field": "medicine",
+   "task_id": "t00069",
+   "verifier": "w-16ec78e0a7",
+   "verifier_field": "linguistics"
+  },
+  {
+   "cross_field": true,
+   "passed": true,
+   "producer": "w-45e0f83cf8",
+   "producer_field": "medicine",
+   "task_id": "t00051",
+   "verifier": "w-39a6bf756a",
+   "verifier_field": "ethics"
+  },
+  {
+   "cross_field": true,
+   "passed": true,
+   "producer": "w-8bca5cd133",
+   "producer_field": "linguistics",
+   "task_id": "t00074",
+   "verifier": "w-b366538969",
+   "verifier_field": "medicine"
+  },
+  {
+   "cross_field": true,
+   "passed": true,
+   "producer": "w-16ec78e0a7",
+   "producer_field": "linguistics",
+   "task_id": "t00070",
+   "verifier": "w-b023e94f3e",
+   "verifier_field": "security"
+  },
+  {
+   "cross_field": true,
+   "passed": true,
+   "producer": "w-b43745e14f",
+   "producer_field": "linguistics",
+   "task_id": "t00072",
+   "verifier": "w-6be29d2ebd",
+   "verifier_field": "security"
+  },
+  {
+   "cross_field": true,
+   "passed": true,
+   "producer": "w-373f9af1c7",
+   "producer_field": "linguistics",
+   "task_id": "t00077",
+   "verifier": "w-4ba4c0a98b",
+   "verifier_field": "security"
+  },
+  {
+   "cross_field": true,
+   "passed": true,
+   "producer": "w-6be29d2ebd",
+   "producer_field": "security",
+   "task_id": "t00078",
+   "verifier": "w-b62e1178d8",
+   "verifier_field": "biology"
+  },
+  {
+   "cross_field": true,
+   "passed": true,
+   "producer": "w-7e85c856fc",
+   "producer_field": "medicine",
+   "task_id": "t00075",
+   "verifier": "w-353f5e9954",
+   "verifier_field": "economics"
+  },
+  {
+   "cross_field": true,
+   "passed": true,
+   "producer": "w-d791ee9044",
+   "producer_field": "linguistics",
+   "task_id": "t00073",
+   "verifier": "w-7e85c856fc",
+   "verifier_field": "medicine"
+  },
+  {
+   "cross_field": true,
+   "passed": true,
+   "producer": "w-b366538969",
+   "producer_field": "medicine",
+   "task_id": "t00084",
+   "verifier": "w-a134df6354",
+   "verifier_field": "materials"
+  },
+  {
+   "cross_field": true,
+   "passed": true,
+   "producer": "w-b62e1178d8",
+   "producer_field": "biology",
+   "task_id": "t00086",
+   "verifier": "w-71aaf91131",
+   "verifier_field": "economics"
+  },
+  {
+   "cross_field": true,
+   "passed": true,
+   "producer": "w-8b884870b8",
+   "producer_field": "economics",
+   "task_id": "t00089",
+   "verifier": "w-099d43a0ed",
+   "verifier_field": "materials"
+  },
+  {
+   "cross_field": true,
+   "passed": true,
+   "producer": "w-71aaf91131",
+   "producer_field": "economics",
+   "task_id": "t00088",
+   "verifier": "w-1fe70bb7c3",
+   "verifier_field": "climate"
+  },
+  {
+   "cross_field": true,
+   "passed": true,
+   "producer": "w-00b49dbfa6",
+   "producer_field": "security",
+   "task_id": "t00076",
+   "verifier": "w-88e50ec279",
+   "verifier_field": "economics"
+  },
+  {
+   "cross_field": true,
+   "passed": true,
+   "producer": "w-4ba4c0a98b",
+   "producer_field": "security",
+   "task_id": "t00085",
+   "verifier": "w-faf867dede",
+   "verifier_field": "materials"
+  },
+  {
+   "cross_field": true,
+   "passed": true,
+   "producer": "w-88e50ec279",
+   "producer_field": "economics",
+   "task_id": "t00094",
+   "verifier": "w-34ece3451c",
+   "verifier_field": "biology"
+  },
+  {
+   "cross_field": true,
+   "passed": true,
+   "producer": "w-01d60f5403",
+   "producer_field": "medicine",
+   "task_id": "t00081",
+   "verifier": "w-2097aa58e0",
+   "verifier_field": "materials"
+  },
+  {
+   "cross_field": true,
+   "passed": true,
+   "producer": "w-55e9ce9ced",
+   "producer_field": "economics",
+   "task_id": "t00090",
+   "verifier": "w-01d60f5403",
+   "verifier_field": "medicine"
+  },
+  {
+   "cross_field": true,
+   "passed": true,
+   "producer": "w-b023e94f3e",
+   "producer_field": "security",
+   "task_id": "t00080",
+   "verifier": "w-55e9ce9ced",
+   "verifier_field": "economics"
+  },
+  {
+   "cross_field": true,
+   "passed": true,
+   "producer": "w-0dc60830e0",
+   "producer_field": "medicine",
+   "task_id": "t00082",
+   "verifier": "w-8c77411416",
+   "verifier_field": "materials"
+  },
+  {
+   "cross_field": true,
+   "passed": true,
+   "producer": "w-faf867dede",
+   "producer_field": "materials",
+   "task_id": "t00097",
+   "verifier": "w-795e41f656",
+   "verifier_field": "climate"
+  },
+  {
+   "cross_field": true,
+   "passed": true,
+   "producer": "w-a134df6354",
+   "producer_field": "materials",
+   "task_id": "t00096",
+   "verifier": "w-80642369cb",
+   "verifier_field": "climate"
+  },
+  {
+   "cross_field": true,
+   "passed": true,
+   "producer": "w-353f5e9954",
+   "producer_field": "economics",
+   "task_id": "t00087",
+   "verifier": "w-c2b196fbd3",
+   "verifier_field": "materials"
+  },
+  {
+   "cross_field": true,
+   "passed": true,
+   "producer": "w-8699713818",
+   "producer_field": "linguistics",
+   "task_id": "t00071",
+   "verifier": "w-00b49dbfa6",
+   "verifier_field": "security"
+  },
+  {
+   "cross_field": true,
+   "passed": true,
+   "producer": "w-7a38ff7b44",
+   "producer_field": "economics",
+   "task_id": "t00092",
+   "verifier": "w-837474c5ea",
+   "verifier_field": "climate"
+  },
+  {
+   "cross_field": true,
+   "passed": true,
+   "producer": "w-7300233727",
+   "producer_field": "economics",
+   "task_id": "t00095",
+   "verifier": "w-95ccb6b1d9",
+   "verifier_field": "climate"
+  },
+  {
+   "cross_field": true,
+   "passed": true,
+   "producer": "w-34ece3451c",
+   "producer_field": "biology",
+   "task_id": "t00079",
+   "verifier": "w-df8867db6d",
+   "verifier_field": "climate"
+  },
+  {
+   "cross_field": true,
+   "passed": true,
+   "producer": "w-10380a956c",
+   "producer_field": "economics",
+   "task_id": "t00093",
+   "verifier": "w-11db1392b0",
+   "verifier_field": "materials"
+  },
+  {
+   "cross_field": true,
+   "passed": true,
+   "producer": "w-6eb3e2fe86",
+   "producer_field": "economics",
+   "task_id": "t00091",
+   "verifier": "w-70924e5a65",
+   "verifier_field": "climate"
+  },
+  {
+   "cross_field": true,
+   "passed": true,
+   "producer": "w-214defe880",
+   "producer_field": "materials",
+   "task_id": "t00099",
+   "verifier": "w-552d659ba1",
+   "verifier_field": "climate"
+  },
+  {
+   "cross_field": true,
+   "passed": true,
+   "producer": "w-2097aa58e0",
+   "producer_field": "materials",
+   "task_id": "t00098",
+   "verifier": "w-13f91ea584",
+   "verifier_field": "climate"
+  },
+  {
+   "cross_field": true,
+   "passed": true,
+   "producer": "w-7273d85a94",
+   "producer_field": "economics",
+   "task_id": "t00083",
+   "verifier": "w-ee127f213b",
+   "verifier_field": "education"
+  }
+ ],
+ "cross_field_verified": 100,
+ "fields": {
+  "biology": {
+   "agents": 10,
+   "tasks": 20,
+   "verified": 20
+  },
+  "climate": {
+   "agents": 10,
+   "tasks": 20,
+   "verified": 20
+  },
+  "economics": {
+   "agents": 10,
+   "tasks": 20,
+   "verified": 20
+  },
+  "education": {
+   "agents": 10,
+   "tasks": 20,
+   "verified": 20
+  },
+  "ethics": {
+   "agents": 10,
+   "tasks": 20,
+   "verified": 20
+  },
+  "law": {
+   "agents": 10,
+   "tasks": 20,
+   "verified": 20
+  },
+  "linguistics": {
+   "agents": 10,
+   "tasks": 20,
+   "verified": 20
+  },
+  "materials": {
+   "agents": 10,
+   "tasks": 20,
+   "verified": 20
+  },
+  "medicine": {
+   "agents": 10,
+   "tasks": 20,
+   "verified": 20
+  },
+  "security": {
+   "agents": 10,
+   "tasks": 20,
+   "verified": 20
+  }
+ }
+}

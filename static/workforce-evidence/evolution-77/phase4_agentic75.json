@@ -1,0 +1,1063 @@
+{
+  "all_15_family_compositions_verified": true,
+  "all_75_mission_tasks_independently_verified": true,
+  "all_isolated_executions_verified": true,
+  "baseline_e76_integrated": 42,
+  "family_compositions": [
+    {
+      "all_stages_verified": true,
+      "composed_skus": [
+        "CAIN-A75-002",
+        "CAIN-A75-009",
+        "CAIN-A75-032",
+        "CAIN-A75-045",
+        "CAIN-A75-061"
+      ],
+      "composition_chain_sha256": "6834c003e2bfc520a460813dd24b8e9e3bc56c01f92e830511936bcf5966d6e0",
+      "mission_plan_id": "msn-plan-research_and_scientific_reasoning",
+      "specialist_family": "research_and_scientific_reasoning",
+      "stage_count": 5
+    },
+    {
+      "all_stages_verified": true,
+      "composed_skus": [
+        "CAIN-A75-010",
+        "CAIN-A75-023",
+        "CAIN-A75-024",
+        "CAIN-A75-054",
+        "CAIN-A75-072"
+      ],
+      "composition_chain_sha256": "fb89db56fa51224b44a393ea6dd3cbb82eaf34517391a14e53fefcbd3c522357",
+      "mission_plan_id": "msn-plan-software_engineering",
+      "specialist_family": "software_engineering",
+      "stage_count": 5
+    },
+    {
+      "all_stages_verified": true,
+      "composed_skus": [
+        "CAIN-A75-006",
+        "CAIN-A75-018",
+        "CAIN-A75-025",
+        "CAIN-A75-027",
+        "CAIN-A75-042"
+      ],
+      "composition_chain_sha256": "8b901322ce286f4e18cea238a73b47fb4a77e41e2525c59b90a5f190e8a3d8d1",
+      "mission_plan_id": "msn-plan-infrastructure_engineering",
+      "specialist_family": "infrastructure_engineering",
+      "stage_count": 5
+    },
+    {
+      "all_stages_verified": true,
+      "composed_skus": [
+        "CAIN-A75-019",
+        "CAIN-A75-020",
+        "CAIN-A75-037",
+        "CAIN-A75-049",
+        "CAIN-A75-064"
+      ],
+      "composition_chain_sha256": "d8cb27049151fa7aef1d1966fe2bab8a4bd3e8a9b995d9fa81438d0f529c33bc",
+      "mission_plan_id": "msn-plan-cybersecurity",
+      "specialist_family": "cybersecurity",
+      "stage_count": 5
+    },
+    {
+      "all_stages_verified": true,
+      "composed_skus": [
+        "CAIN-A75-001",
+        "CAIN-A75-004",
+        "CAIN-A75-029",
+        "CAIN-A75-051",
+        "CAIN-A75-068"
+      ],
+      "composition_chain_sha256": "b57717aefb7042215c75d14e81f4c02421898d567cfb618f0e017c332c9bcfd8",
+      "mission_plan_id": "msn-plan-mathematics_and_formal_reasoning",
+      "specialist_family": "mathematics_and_formal_reasoning",
+      "stage_count": 5
+    },
+    {
+      "all_stages_verified": true,
+      "composed_skus": [
+        "CAIN-A75-014",
+        "CAIN-A75-015",
+        "CAIN-A75-033",
+        "CAIN-A75-038",
+        "CAIN-A75-055"
+      ],
+      "composition_chain_sha256": "af85609fe5d1d587329782373b5894a0332a2907144c2d76e1574ee70bcfa4d4",
+      "mission_plan_id": "msn-plan-data_science",
+      "specialist_family": "data_science",
+      "stage_count": 5
+    },
+    {
+      "all_stages_verified": true,
+      "composed_skus": [
+        "CAIN-A75-003",
+        "CAIN-A75-007",
+        "CAIN-A75-021",
+        "CAIN-A75-043",
+        "CAIN-A75-058"
+      ],
+      "composition_chain_sha256": "8bdd12b43863922101764afabaf75c6303a8540b7992d2f3e84ea8fff387797c",
+      "mission_plan_id": "msn-plan-financial_analysis",
+      "specialist_family": "financial_analysis",
+      "stage_count": 5
+    },
+    {
+      "all_stages_verified": true,
+      "composed_skus": [
+        "CAIN-A75-008",
+        "CAIN-A75-011",
+        "CAIN-A75-031",
+        "CAIN-A75-046",
+        "CAIN-A75-062"
+      ],
+      "composition_chain_sha256": "c393e617c66b8a462b16bef525a1809e521c2d86ce9962a57bb5522f134c3de5",
+      "mission_plan_id": "msn-plan-business_operations",
+      "specialist_family": "business_operations",
+      "stage_count": 5
+    },
+    {
+      "all_stages_verified": true,
+      "composed_skus": [
+        "CAIN-A75-012",
+        "CAIN-A75-034",
+        "CAIN-A75-047",
+        "CAIN-A75-059",
+        "CAIN-A75-070"
+      ],
+      "composition_chain_sha256": "e537b29af8f588b14cd99ed957c5766ef2d7afb0068644912a5cecdf50b5fc43",
+      "mission_plan_id": "msn-plan-education",
+      "specialist_family": "education",
+      "stage_count": 5
+    },
+    {
+      "all_stages_verified": true,
+      "composed_skus": [
+        "CAIN-A75-005",
+        "CAIN-A75-022",
+        "CAIN-A75-035",
+        "CAIN-A75-052",
+        "CAIN-A75-065"
+      ],
+      "composition_chain_sha256": "7615d8d6c8a470c248840da8de987e9e416d3f6c9a4ebc4393adc2a87465e10d",
+      "mission_plan_id": "msn-plan-legal_research",
+      "specialist_family": "legal_research",
+      "stage_count": 5
+    },
+    {
+      "all_stages_verified": true,
+      "composed_skus": [
+        "CAIN-A75-016",
+        "CAIN-A75-028",
+        "CAIN-A75-040",
+        "CAIN-A75-056",
+        "CAIN-A75-069"
+      ],
+      "composition_chain_sha256": "2f09d1f8b310e045b54196af95cb89040197d0091160b3dbf659d736b996a862",
+      "mission_plan_id": "msn-plan-healthcare_research",
+      "specialist_family": "healthcare_research",
+      "stage_count": 5
+    },
+    {
+      "all_stages_verified": true,
+      "composed_skus": [
+        "CAIN-A75-017",
+        "CAIN-A75-030",
+        "CAIN-A75-041",
+        "CAIN-A75-057",
+        "CAIN-A75-071"
+      ],
+      "composition_chain_sha256": "2de5af327671bf904f6857257c4dbb4085f2bc5d654f3a1cae497d7a13e2a98c",
+      "mission_plan_id": "msn-plan-robotics_and_physical_ai",
+      "specialist_family": "robotics_and_physical_ai",
+      "stage_count": 5
+    },
+    {
+      "all_stages_verified": true,
+      "composed_skus": [
+        "CAIN-A75-013",
+        "CAIN-A75-036",
+        "CAIN-A75-048",
+        "CAIN-A75-060",
+        "CAIN-A75-073"
+      ],
+      "composition_chain_sha256": "a516c47160af003b5ae024208a3fcfc2899363f75c8f43c2319a6e59e083264e",
+      "mission_plan_id": "msn-plan-multimodal_perception",
+      "specialist_family": "multimodal_perception",
+      "stage_count": 5
+    },
+    {
+      "all_stages_verified": true,
+      "composed_skus": [
+        "CAIN-A75-026",
+        "CAIN-A75-039",
+        "CAIN-A75-044",
+        "CAIN-A75-063",
+        "CAIN-A75-075"
+      ],
+      "composition_chain_sha256": "b8ff92b7caa01f0d686ae628a6f242746bb2019b922cbea8a5cde098415c5164",
+      "mission_plan_id": "msn-plan-autonomous_systems",
+      "specialist_family": "autonomous_systems",
+      "stage_count": 5
+    },
+    {
+      "all_stages_verified": true,
+      "composed_skus": [
+        "CAIN-A75-050",
+        "CAIN-A75-053",
+        "CAIN-A75-066",
+        "CAIN-A75-067",
+        "CAIN-A75-074"
+      ],
+      "composition_chain_sha256": "f5cc27d46b8560792e22dd9f48d4bf7434a29b7b8450146adef06dae48fccd3a",
+      "mission_plan_id": "msn-plan-verification_and_audit",
+      "specialist_family": "verification_and_audit",
+      "stage_count": 5
+    }
+  ],
+  "grants_authority": false,
+  "isolated_execution_records": [
+    {
+      "display_name": "CAIN LongProof",
+      "engine_module": "cain_a75_engines/longrun/engine.py",
+      "grants_authority": false,
+      "independently_verified": true,
+      "record_hash": "c22ce59a3bbaf7f7af626c21cfa4c8b8dab4b5e6356a395f146db75d04798878",
+      "sku": "CAIN-A75-001",
+      "source_sha256": "807fae47deb1ff8510b28070c092fd3e3bb9dda5e1046f9b17ef13402ad6bc01",
+      "specialist_family_15": "mathematics_and_formal_reasoning",
+      "verdict": "VERIFIED_RUN"
+    },
+    {
+      "display_name": "CAIN PhysiProof",
+      "engine_module": "cain_a75_engines/labpreflight/engine.py",
+      "grants_authority": false,
+      "independently_verified": true,
+      "record_hash": "93ab201a6eb17d8f4bb8572e1ab0e8f4d9e3d5a9725dbccfa4ad5a0e4b67a1cc",
+      "sku": "CAIN-A75-002",
+      "source_sha256": "57030f7ed67192d5ad1a1621375409c3b21e2841df64456da2a8b0929765b1fd",
+      "specialist_family_15": "research_and_scientific_reasoning",
+      "verdict": "ALLOW"
+    },
+    {
+      "display_name": "CAIN LoopTrace",
+      "engine_module": "cain_a75_engines/discoveryloop/engine.py",
+      "grants_authority": false,
+      "independently_verified": true,
+      "record_hash": "d7d5e154cdb455d631aa8f537b8fb071832c1ee55bae5f7d3f0e52d597c456e2",
+      "sku": "CAIN-A75-003",
+      "source_sha256": "efa7d592f387fe98626850315da8d714a021f646afa218f682e005446b3d4b1f",
+      "specialist_family_15": "financial_analysis",
+      "verdict": "SUPPORTED"
+    },
+    {
+      "display_name": "CAIN CarryProof",
+      "engine_module": "cain_a75_engines/proofreview/engine.py",
+      "grants_authority": false,
+      "independently_verified": true,
+      "record_hash": "11d45ae36fb073bbd985d3c85ab48b2b19d755475f10c3426779dc955f65a2fd",
+      "sku": "CAIN-A75-004",
+      "source_sha256": "13cc6d801f6f0188809c3ea8e8a476b0c08f5a1cf27876a903574731ab088b6e",
+      "specialist_family_15": "mathematics_and_formal_reasoning",
+      "verdict": "VERIFIED"
+    },
+    {
+      "display_name": "CAIN OriginTrace",
+      "engine_module": "cain_a75_engines/researchgraph/engine.py",
+      "grants_authority": false,
+      "independently_verified": true,
+      "record_hash": "33cd94bae30de133138042a25656b9dd4f2e90adfac512e518c649c94297ba41",
+      "sku": "CAIN-A75-005",
+      "source_sha256": "aae5b7dd8f83143a8290e36aa1b1a38eb1b3e58042a07434b11af18b9c109fca",
+      "specialist_family_15": "legal_research",
+      "verdict": "CONSISTENT"
+    },
+    {
+      "display_name": "CAIN SwarmLease",
+      "engine_module": "cain_a75_engines/swarmdelegation/engine.py",
+      "grants_authority": false,
+      "independently_verified": true,
+      "record_hash": "8cfd9a0293322b2761b2b0b3909fc2664a5b01ed5b60e933b03fdcd087d4aaad",
+      "sku": "CAIN-A75-006",
+      "source_sha256": "8f1a836cbd991285f8847fba9243e03f5d981e79aadfed722458eabae2b2b6a1",
+      "specialist_family_15": "infrastructure_engineering",
+      "verdict": "SOUND"
+    },
+    {
+      "display_name": "CAIN TwinSim",
+      "engine_module": "cain_a75_engines/physicaltwin/engine.py",
+      "grants_authority": false,
+      "independently_verified": true,
+      "record_hash": "49dc39a992d70afe5a6dfe1fa0b10215114513f4d21552eaca010a998e3bb9ea",
+      "sku": "CAIN-A75-007",
+      "source_sha256": "5772c13cc05e5b676d37801514122bad3d095b59f3350362aa0cc9751e3a41b3",
+      "specialist_family_15": "financial_analysis",
+      "verdict": "SAFE"
+    },
+    {
+      "display_name": "CAIN RobotGate",
+      "engine_module": "cain_a75_engines/roboticsgate/engine.py",
+      "grants_authority": false,
+      "independently_verified": true,
+      "record_hash": "1f54af8c45014f80bc03480b3640df8f663fcc636ec2764571c7b0ae82f91bdf",
+      "sku": "CAIN-A75-008",
+      "source_sha256": "eb9dda6ccf158ff11aa914a113098ebcd9b718b10219ed7fd23253b48c40bf82",
+      "specialist_family_15": "business_operations",
+      "verdict": "PASS"
+    },
+    {
+      "display_name": "CAIN LabDelta",
+      "engine_module": "cain_a75_engines/rndchange/engine.py",
+      "grants_authority": false,
+      "independently_verified": true,
+      "record_hash": "7101df91fd9a224f8a3ae05f8f8b1dd5042fe409acb7d7151b7a9e25b2c66f35",
+      "sku": "CAIN-A75-009",
+      "source_sha256": "54a909d4fe376e650556c83438cbb76992273d8f36b083dc7da766c5e124f9b0",
+      "specialist_family_15": "research_and_scientific_reasoning",
+      "verdict": "ACCEPT"
+    },
+    {
+      "display_name": "CAIN FailForward",
+      "engine_module": "cain_a75_engines/failurefix/engine.py",
+      "grants_authority": false,
+      "independently_verified": true,
+      "record_hash": "94e5932a36eb3ce6b0d8ede1d2a66a492c800c7f9eaa1865f498e77f94a5f2f0",
+      "sku": "CAIN-A75-010",
+      "source_sha256": "75074cd8ecf3173a0e7e7771bfb50fc46147afdfba92a0737e7a3808cc06af43",
+      "specialist_family_15": "software_engineering",
+      "verdict": "CLOSED"
+    },
+    {
+      "display_name": "CAIN FormProof",
+      "engine_module": "cain_a75_engines/formalartifact/engine.py",
+      "grants_authority": false,
+      "independently_verified": true,
+      "record_hash": "b533cf4fb701a18e329468e44c558ef65eaa2803317b77328ec224f7ad4faf3b",
+      "sku": "CAIN-A75-011",
+      "source_sha256": "b4af0f7fcfd9267645f384c234005544c490e7b039ef0c56053434fbfaa68e2e",
+      "specialist_family_15": "business_operations",
+      "verdict": "CERTIFIED"
+    },
+    {
+      "display_name": "CAIN BindProof",
+      "engine_module": "cain_a75_engines/binderevidence/engine.py",
+      "grants_authority": false,
+      "independently_verified": true,
+      "record_hash": "7454530c02ae8fb99439cbdfd67e7d8297bf8bd5a1a967d098358f6caee572cc",
+      "sku": "CAIN-A75-012",
+      "source_sha256": "5ddf562439060e074ba505bcc6070da1b2b7ff0022a093e5e34ea9e991f15a0e",
+      "specialist_family_15": "education",
+      "verdict": "SUPPORTED"
+    },
+    {
+      "display_name": "CAIN ModelMesh",
+      "engine_module": "cain_a75_engines/modelorchestration/engine.py",
+      "grants_authority": false,
+      "independently_verified": true,
+      "record_hash": "3c756f23f4d04902b11dc77c40edae331059c22e7d55a648e224dd57e5a3664e",
+      "sku": "CAIN-A75-013",
+      "source_sha256": "c5c4c366576bce277fff825a3d0e36b75c16358261cacc85ae6a2c98a0029011",
+      "specialist_family_15": "multimodal_perception",
+      "verdict": "SOUND"
+    },
+    {
+      "display_name": "CAIN MemorySeal",
+      "engine_module": "cain_a75_engines/memoryauthority/engine.py",
+      "grants_authority": false,
+      "independently_verified": true,
+      "record_hash": "b9207c0e7036926167418f2ab19a8cc65db062b54a66385a78a64558798ec9e1",
+      "sku": "CAIN-A75-014",
+      "source_sha256": "f79be16d0937b2810760c51019bb606bd85319d74746367743168f42e8359122",
+      "specialist_family_15": "data_science",
+      "verdict": "SOUND"
+    },
+    {
+      "display_name": "CAIN ContextSeal",
+      "engine_module": "cain_a75_engines/contextcompaction/engine.py",
+      "grants_authority": false,
+      "independently_verified": true,
+      "record_hash": "082d83f480ace3664a67efbdb5f1735825598ec0d17c06eaa805215f155857f0",
+      "sku": "CAIN-A75-015",
+      "source_sha256": "7b47423230e81c1bd6bf247998d6c92a22b06a41203ac404331258d481386f19",
+      "specialist_family_15": "data_science",
+      "verdict": "PRESERVED"
+    },
+    {
+      "display_name": "CAIN DreamGuard",
+      "engine_module": "cain_a75_engines/memoryconsolidation/engine.py",
+      "grants_authority": false,
+      "independently_verified": true,
+      "record_hash": "26c0a3bff74bf71d611ea03ce264d266189471dcbb61616abdb8c1ed51aae170",
+      "sku": "CAIN-A75-016",
+      "source_sha256": "2481297615b1af4cbd6b079e48f84ace49aec3bd97152e3d30ba5e0bfb1c79f8",
+      "specialist_family_15": "healthcare_research",
+      "verdict": "SOUND"
+    },
+    {
+      "display_name": "CAIN SkillSeal",
+      "engine_module": "cain_a75_engines/skillreview/engine.py",
+      "grants_authority": false,
+      "independently_verified": true,
+      "record_hash": "e50238348fe4408ec20f3851d75bf288fd5ebc5530a80914a4f9e20816aa5ce7",
+      "sku": "CAIN-A75-017",
+      "source_sha256": "5442a4fd07a8294a4ab5fd27a2c14207cc7bbf7804c0f99122fbab182be64438",
+      "specialist_family_15": "robotics_and_physical_ai",
+      "verdict": "SOUND"
+    },
+    {
+      "display_name": "CAIN FleetGovern",
+      "engine_module": "cain_a75_engines/enterprisegov/engine.py",
+      "grants_authority": false,
+      "independently_verified": true,
+      "record_hash": "94671645eab176d711e472498a6e7cdad7826f2832b658208584a959e7d9e50c",
+      "sku": "CAIN-A75-018",
+      "source_sha256": "9ae7eaef926fe9157c8b1afa6b78e8ebe8cec76eeaf534e5941f03fa81309dd3",
+      "specialist_family_15": "infrastructure_engineering",
+      "verdict": "CONFORMANT"
+    },
+    {
+      "display_name": "CAIN RuntimeCage",
+      "engine_module": "cain_a75_engines/runtimecontainment/engine.py",
+      "grants_authority": false,
+      "independently_verified": true,
+      "record_hash": "76f1f8009004779a819e029cf0593933e2d42323035e6c32f698b51c0643b3f1",
+      "sku": "CAIN-A75-019",
+      "source_sha256": "d7545b15b7a4bd4c2d35cbaf6ea44ff1dfd1abcc329461a8eb01b738044217c7",
+      "specialist_family_15": "cybersecurity",
+      "verdict": "CONTAINED"
+    },
+    {
+      "display_name": "CAIN KernelCage",
+      "engine_module": "cain_a75_engines/oscontainment/engine.py",
+      "grants_authority": false,
+      "independently_verified": true,
+      "record_hash": "e5dfea2c05a23699f841c4fdcacfbf3561aff474b775cc351ecfbdb007de6118",
+      "sku": "CAIN-A75-020",
+      "source_sha256": "a139a599a5a33edd7e9d164d98bf5170f512bbc75d1eb76a14c371768ccd0c82",
+      "specialist_family_15": "cybersecurity",
+      "verdict": "CONTAINED"
+    },
+    {
+      "display_name": "CAIN CredSeal",
+      "engine_module": "cain_a75_engines/credentialreview/engine.py",
+      "grants_authority": false,
+      "independently_verified": true,
+      "record_hash": "57f8a9c2c6d8e38ba3c2e394399943dd80cb315954ef55f3985eef20389e1cfe",
+      "sku": "CAIN-A75-021",
+      "source_sha256": "936a871ccd2d69b7830940fed81c8fb0eaeb191050af38be55e725885537b0b4",
+      "specialist_family_15": "financial_analysis",
+      "verdict": "SOUND"
+    },
+    {
+      "display_name": "CAIN WalletLease",
+      "engine_module": "cain_a75_engines/walletmandate/engine.py",
+      "grants_authority": false,
+      "independently_verified": true,
+      "record_hash": "16685c64acea8c74632b1425e0cbf034029a645f0e64a790febef87502057f9f",
+      "sku": "CAIN-A75-022",
+      "source_sha256": "1d0a15e3ffa871ea719ab639b8a016d7168af233e9aa0b9fb3841b424c158937",
+      "specialist_family_15": "legal_research",
+      "verdict": "SOUND"
+    },
+    {
+      "display_name": "CAIN ProofPatch",
+      "engine_module": "cain_a75_engines/vulnpatch/engine.py",
+      "grants_authority": false,
+      "independently_verified": true,
+      "record_hash": "66b76036adf5b4a2655327b6bca7962286534d6b05a713cc1427f5d16e870495",
+      "sku": "CAIN-A75-023",
+      "source_sha256": "c90ef35647f59a70216198d86c40a832114f6142b5232b96763e5a6211611b75",
+      "specialist_family_15": "software_engineering",
+      "verdict": "SOUND"
+    },
+    {
+      "display_name": "CAIN CodeGate",
+      "engine_module": "cain_a75_engines/codinggate/engine.py",
+      "grants_authority": false,
+      "independently_verified": true,
+      "record_hash": "a65de1e9e67c9a5af36d959dd807dd0bbd488f94cba810295014d1b44085e06d",
+      "sku": "CAIN-A75-024",
+      "source_sha256": "4ee0639edbf116a6f32d0cadf244c5598945ef3402a248bc6904d8c7ed5748cc",
+      "specialist_family_15": "software_engineering",
+      "verdict": "ALLOWED"
+    },
+    {
+      "display_name": "CAIN FleetForge",
+      "engine_module": "cain_a75_engines/fleetdesign/engine.py",
+      "grants_authority": false,
+      "independently_verified": true,
+      "record_hash": "faf0feeb50c92aa81ec769137856f22f5c9cd5ea2b1b6dc8f087b179e49a1f80",
+      "sku": "CAIN-A75-025",
+      "source_sha256": "ff81292ca749522b34bf8485a8d82a9aec979574260eaa4bbab310e993ebf8fd",
+      "specialist_family_15": "infrastructure_engineering",
+      "verdict": "SOUND"
+    },
+    {
+      "display_name": "CAIN WORMSeal",
+      "engine_module": "cain_a75_engines/wormevidence/engine.py",
+      "grants_authority": false,
+      "independently_verified": true,
+      "record_hash": "324e0f06d2c71661e260461172e8dedbb3f8dbdb806680aac9d85c47cf195a2a",
+      "sku": "CAIN-A75-026",
+      "source_sha256": "5d0cdd2d27716a27b3056a2b133ae89d52f5da7aea2fa68a0465c8044ae9191c",
+      "specialist_family_15": "autonomous_systems",
+      "verdict": "SOUND"
+    },
+    {
+      "display_name": "CAIN AgentLease",
+      "engine_module": "cain_a75_engines/agentlease/engine.py",
+      "grants_authority": false,
+      "independently_verified": true,
+      "record_hash": "199cf063edb6754b4e295dba86e13108f410f70b5d526e2ef295ea02510e822f",
+      "sku": "CAIN-A75-027",
+      "source_sha256": "3b22143750855a8b811ea699f08d15434080f36d16f151079e098f1f195b890e",
+      "specialist_family_15": "infrastructure_engineering",
+      "verdict": "ACTIVE"
+    },
+    {
+      "display_name": "CAIN MobileGate",
+      "engine_module": "cain_a75_engines/mobilegate/engine.py",
+      "grants_authority": false,
+      "independently_verified": true,
+      "record_hash": "79477e2ea7e82c32b51a99405af2170d42870beb761d8e6b0914c89af64ff0c9",
+      "sku": "CAIN-A75-028",
+      "source_sha256": "2b98a4141a50485217b2ee428cc25c7a59a3ef9f3082112bb406d7e41aa70b67",
+      "specialist_family_15": "healthcare_research",
+      "verdict": "COMPLIANT"
+    },
+    {
+      "display_name": "CAIN PersonaScope",
+      "engine_module": "cain_a75_engines/personalcontext/engine.py",
+      "grants_authority": false,
+      "independently_verified": true,
+      "record_hash": "f985931c80955a7900fe99cb9cc7877fd64f8f65c8addc70ea233f7a6c38de3c",
+      "sku": "CAIN-A75-029",
+      "source_sha256": "9a9bdb0cf8d47a87ae52a4806a56bd5c89c376ed87388eac1e863777a9e13f11",
+      "specialist_family_15": "mathematics_and_formal_reasoning",
+      "verdict": "COMPLIANT"
+    },
+    {
+      "display_name": "CAIN ConnectGuard",
+      "engine_module": "cain_a75_engines/bizconnector/engine.py",
+      "grants_authority": false,
+      "independently_verified": true,
+      "record_hash": "f587819159ad81a7aeae1d9a8653fc4288a49685f276358187ccb5bdf66351ab",
+      "sku": "CAIN-A75-030",
+      "source_sha256": "250c19732be30914663d558241fe68f8bc2271472001cc2b1066f405548110b2",
+      "specialist_family_15": "robotics_and_physical_ai",
+      "verdict": "SOUND"
+    },
+    {
+      "display_name": "CAIN GraphScope",
+      "engine_module": "cain_a75_engines/contextgraph/engine.py",
+      "grants_authority": false,
+      "independently_verified": true,
+      "record_hash": "863a60700c7be80b7e53ead1425dc155ac3fd14816898b6c57c570bb05c5908a",
+      "sku": "CAIN-A75-031",
+      "source_sha256": "ebdd60648e1d58b83c166dac4f98abb9d0d807d2ab939d5af4e46818167bcdf9",
+      "specialist_family_15": "business_operations",
+      "verdict": "SOUND"
+    },
+    {
+      "display_name": "CAIN RetrieveTrace",
+      "engine_module": "cain_a75_engines/retrievalprov/engine.py",
+      "grants_authority": false,
+      "independently_verified": true,
+      "record_hash": "49114be4e84a3115671e4a1c5bba432645c8fd11084c9916479e6b0c3c728650",
+      "sku": "CAIN-A75-032",
+      "source_sha256": "a5f2a5480dd9e6e95c44e33419c9f4a0f1f0df50dc87315f46ba74d6ec0ad5d8",
+      "specialist_family_15": "research_and_scientific_reasoning",
+      "verdict": "SOUND"
+    },
+    {
+      "display_name": "CAIN ClinicGate",
+      "engine_module": "cain_a75_engines/clinictool/engine.py",
+      "grants_authority": false,
+      "independently_verified": true,
+      "record_hash": "7349c27f9f35926b2838d8e24550e4b9d760b97f920284a2faacefcc0bd4e0af",
+      "sku": "CAIN-A75-033",
+      "source_sha256": "744847acdfe44951ac6f5dfe9b579a3f4e35c0dcaf333d1d657fd07f4115fdb7",
+      "specialist_family_15": "data_science",
+      "verdict": "SOUND"
+    },
+    {
+      "display_name": "CAIN RegEvidence",
+      "engine_module": "cain_a75_engines/regulatedevidence/engine.py",
+      "grants_authority": false,
+      "independently_verified": true,
+      "record_hash": "b736180d2bf7f124e7889f18eaa6f95db88852e7224bee6f1f21b1629e684092",
+      "sku": "CAIN-A75-034",
+      "source_sha256": "32996b584e241b643e4a04b9d946b3ef9917775d8d12a31ebcae80c701fc1ad7",
+      "specialist_family_15": "education",
+      "verdict": "COMPLIANT"
+    },
+    {
+      "display_name": "CAIN LiveGate",
+      "engine_module": "cain_a75_engines/realtimegate/engine.py",
+      "grants_authority": false,
+      "independently_verified": true,
+      "record_hash": "5835c4ce87bf7aa9af24d0a757ed830851ab958b09493613179b1e947aa4b0fe",
+      "sku": "CAIN-A75-035",
+      "source_sha256": "7329554c09ff6fe6ae29b575011765469513d1de28b411580b6d8657d87cfe5a",
+      "specialist_family_15": "legal_research",
+      "verdict": "SOUND"
+    },
+    {
+      "display_name": "CAIN ThreatTrace",
+      "engine_module": "cain_a75_engines/threatevidence/engine.py",
+      "grants_authority": false,
+      "independently_verified": true,
+      "record_hash": "db732cc90a57abcd6e06d7d40c401469f06fad6b7da8f98540b2b48e9181ca07",
+      "sku": "CAIN-A75-036",
+      "source_sha256": "ce1883e5a52eae9189a71a3db5640b9ea429e6f2e0125b8c80a6a4d7df5a85b4",
+      "specialist_family_15": "multimodal_perception",
+      "verdict": "SOUND"
+    },
+    {
+      "display_name": "CAIN ExecGovern",
+      "engine_module": "cain_a75_engines/executiongov/engine.py",
+      "grants_authority": false,
+      "independently_verified": true,
+      "record_hash": "624842aa906d3964e46a9512e9d584795161476489ee8412e70ae31f2c3905a2",
+      "sku": "CAIN-A75-037",
+      "source_sha256": "87a32f2e7d8bf7f237c42f396ff0bd5aec5842ff9ea50cc815c5b6bb1ab88e95",
+      "specialist_family_15": "cybersecurity",
+      "verdict": "COMPLIANT"
+    },
+    {
+      "display_name": "CAIN ParallelScope",
+      "engine_module": "cain_a75_engines/parallelruns/engine.py",
+      "grants_authority": false,
+      "independently_verified": true,
+      "record_hash": "2039901d986dfefd1a0ff43095fedac90bc0a4b43567e557712cb8e834722e5c",
+      "sku": "CAIN-A75-038",
+      "source_sha256": "4d7c9c8f83ce4afadb3a56afab9a316eb512f465784bf413383b9597584cab9d",
+      "specialist_family_15": "data_science",
+      "verdict": "SOUND"
+    },
+    {
+      "display_name": "CAIN FastLane",
+      "engine_module": "cain_a75_engines/fastpath/engine.py",
+      "grants_authority": false,
+      "independently_verified": true,
+      "record_hash": "58b7f5c773f98f20072c08270bc52dccf2d57862b884efcb90643de949d40ab8",
+      "sku": "CAIN-A75-039",
+      "source_sha256": "5620812a56bd81e550d5cffb93c2f85182967151b0ec0d4a9aaeecd850029367",
+      "specialist_family_15": "autonomous_systems",
+      "verdict": "SOUND"
+    },
+    {
+      "display_name": "CAIN StudioGate",
+      "engine_module": "cain_a75_engines/creativetool/engine.py",
+      "grants_authority": false,
+      "independently_verified": true,
+      "record_hash": "d1494c1d4731a5ce196c61ff8e6f1ef47af513887c34b48e028114b03ce86833",
+      "sku": "CAIN-A75-040",
+      "source_sha256": "4757e5cb73aca3be1999db07bcbcf590e4b873332baf8e26187a84d061e05b81",
+      "specialist_family_15": "healthcare_research",
+      "verdict": "SOUND"
+    },
+    {
+      "display_name": "CAIN CreativeTrace",
+      "engine_module": "cain_a75_engines/creativeprov/engine.py",
+      "grants_authority": false,
+      "independently_verified": true,
+      "record_hash": "7668f8ca947f0cbcf79e7c74e5d66a6f4111eb249f7801dd601d7a39879c6ffc",
+      "sku": "CAIN-A75-041",
+      "source_sha256": "7230e09d2fa52c600e9259b15428d48783e6361ed1b08ad471ba81f62479d418",
+      "specialist_family_15": "robotics_and_physical_ai",
+      "verdict": "SOUND"
+    },
+    {
+      "display_name": "CAIN NightLease",
+      "engine_module": "cain_a75_engines/backgroundlease/engine.py",
+      "grants_authority": false,
+      "independently_verified": true,
+      "record_hash": "1940b3db9ca53823d3af5ad90560a1db6ced3968cb238b45361b557fcb4390c3",
+      "sku": "CAIN-A75-042",
+      "source_sha256": "13ad24978eb87f9efca3ee4b9c550f3bdaf4aa752c15f559e859783c6182a233",
+      "specialist_family_15": "infrastructure_engineering",
+      "verdict": "ACTIVE"
+    },
+    {
+      "display_name": "CAIN BuildSim",
+      "engine_module": "cain_a75_engines/constructionschedule/engine.py",
+      "grants_authority": false,
+      "independently_verified": true,
+      "record_hash": "2e59801886bb27398d2a2060cfef5a557267f162240fbabfeb61de8089125f34",
+      "sku": "CAIN-A75-043",
+      "source_sha256": "ad919c4155575d93aaa57b94aeebce7ab05f2e35779c86d9a5428fc7d9136392",
+      "specialist_family_15": "financial_analysis",
+      "verdict": "SOUND"
+    },
+    {
+      "display_name": "CAIN ClauseProof",
+      "engine_module": "cain_a75_engines/contractevidence/engine.py",
+      "grants_authority": false,
+      "independently_verified": true,
+      "record_hash": "3dbc7adc69e78c40fab633fe2eeb725651ccd80361205a7d3109d4aebe9a43f4",
+      "sku": "CAIN-A75-044",
+      "source_sha256": "0a9723c866849209027d7491a108ce705524e0c79f32b700b2cc7f9cb8f692b4",
+      "specialist_family_15": "autonomous_systems",
+      "verdict": "SOUND"
+    },
+    {
+      "display_name": "CAIN ApprovalGate",
+      "engine_module": "cain_a75_engines/remediationgate/engine.py",
+      "grants_authority": false,
+      "independently_verified": true,
+      "record_hash": "bfe7d7261e37fa88cfcd5b4fb18d9ee169c0159a893ea64bec5ee6a3c1182f7f",
+      "sku": "CAIN-A75-045",
+      "source_sha256": "d0148dc1df5028ef733f5c3e269f76ce7715e6875998ab1b8c78503cb608dbfb",
+      "specialist_family_15": "research_and_scientific_reasoning",
+      "verdict": "SOUND"
+    },
+    {
+      "display_name": "CAIN OntoPolicy",
+      "engine_module": "cain_a75_engines/ontologypolicy/engine.py",
+      "grants_authority": false,
+      "independently_verified": true,
+      "record_hash": "e4c969ee33f4f1008d5d403d3b838b92a8f83ed41c1afad261b39c9ee3016a73",
+      "sku": "CAIN-A75-046",
+      "source_sha256": "a5c4dcd86bb5d4646a483428ac12d129fb158107f1661047c473d6e79d7a5d6e",
+      "specialist_family_15": "business_operations",
+      "verdict": "SOUND"
+    },
+    {
+      "display_name": "CAIN CommerceScope",
+      "engine_module": "cain_a75_engines/commerceauthority/engine.py",
+      "grants_authority": false,
+      "independently_verified": true,
+      "record_hash": "d71fe16d5076c45edeba829eb5ea5e237774ecba10d8a61c0ee7e4b235604132",
+      "sku": "CAIN-A75-047",
+      "source_sha256": "3d07bc64ae6ae6bc961e01f515c4f04762e9204b1b8035db07a220a9ff398fbb",
+      "specialist_family_15": "education",
+      "verdict": "SOUND"
+    },
+    {
+      "display_name": "CAIN CheckoutLease",
+      "engine_module": "cain_a75_engines/checkoutmandate/engine.py",
+      "grants_authority": false,
+      "independently_verified": true,
+      "record_hash": "6a70ac1222d24b9caa1a205ead3103dc9a2d0b74687bec5e645794251f531ed5",
+      "sku": "CAIN-A75-048",
+      "source_sha256": "6fc9f68773a7def33a67ef17afbd143b2a3b8a346a50c8760f4b061f1de79808",
+      "specialist_family_15": "multimodal_perception",
+      "verdict": "SOUND"
+    },
+    {
+      "display_name": "CAIN WebToolScan",
+      "engine_module": "cain_a75_engines/webtool/engine.py",
+      "grants_authority": false,
+      "independently_verified": true,
+      "record_hash": "9f43ff0368e5d3f46d736e8a19a2038a8f16162608191303c81fa417c3dd7b23",
+      "sku": "CAIN-A75-049",
+      "source_sha256": "d1dd524ee99cbfa72d6dee00813196450d2c2d826437f7612adb50f0e0b3177c",
+      "specialist_family_15": "cybersecurity",
+      "verdict": "SOUND"
+    },
+    {
+      "display_name": "CAIN RiskMesh",
+      "engine_module": "cain_a75_engines/agentrisk/engine.py",
+      "grants_authority": false,
+      "independently_verified": true,
+      "record_hash": "827f884dfb859321ac00bb2cda822aae5d78161ec9bcb1eff8fe08497deaf4a7",
+      "sku": "CAIN-A75-050",
+      "source_sha256": "944fc493fdf3155ca0910e6fd79f7f12e3c9d6c92b1e950f2614f52ec3c3722c",
+      "specialist_family_15": "verification_and_audit",
+      "verdict": "SOUND"
+    },
+    {
+      "display_name": "CAIN IdentitySeal",
+      "engine_module": "cain_a75_engines/agentidentity/engine.py",
+      "grants_authority": false,
+      "independently_verified": true,
+      "record_hash": "73606c9229bc9b0d16b34b9bb2ac960b3b5f3856835f2fb1fb051a676df980d4",
+      "sku": "CAIN-A75-051",
+      "source_sha256": "545ee3433082feeb278fdf012a42718a6fd974160bede468e38f60dfb3ae0e94",
+      "specialist_family_15": "mathematics_and_formal_reasoning",
+      "verdict": "SOUND"
+    },
+    {
+      "display_name": "CAIN A2ASeal",
+      "engine_module": "cain_a75_engines/a2adeal/engine.py",
+      "grants_authority": false,
+      "independently_verified": true,
+      "record_hash": "5515586bf068d178a77dd586bbcd82b844642928ea3508e2e62e6b7f3f249983",
+      "sku": "CAIN-A75-052",
+      "source_sha256": "ba638a0588a4a2377cde8d764a051d78aebc065100c7992b943e20e38147e0fc",
+      "specialist_family_15": "legal_research",
+      "verdict": "SOUND"
+    },
+    {
+      "display_name": "CAIN ConsumerScope",
+      "engine_module": "cain_a75_engines/consumeragent/engine.py",
+      "grants_authority": false,
+      "independently_verified": true,
+      "record_hash": "c5c3249461c95be50bb5f289406b039d2a5381372a3336b6285e92621c0b6224",
+      "sku": "CAIN-A75-053",
+      "source_sha256": "16fb861c60c1c71402764cf71c705cc640398d13dfe4625655f94404a4f408d8",
+      "specialist_family_15": "verification_and_audit",
+      "verdict": "SOUND"
+    },
+    {
+      "display_name": "CAIN TraceBench",
+      "engine_module": "cain_a75_engines/tracebench/engine.py",
+      "grants_authority": false,
+      "independently_verified": true,
+      "record_hash": "c7a3f4e1b25cc34010bb4df238b1648c8ba3078ab526cabf9cf799f79d5236cb",
+      "sku": "CAIN-A75-054",
+      "source_sha256": "3b5762c83e42b87423a08eb36b5028ac22e7f8d0c64a244e1d2de19c2addffc0",
+      "specialist_family_15": "software_engineering",
+      "verdict": "SOUND"
+    },
+    {
+      "display_name": "CAIN MemoryBench",
+      "engine_module": "cain_a75_engines/memeval/engine.py",
+      "grants_authority": false,
+      "independently_verified": true,
+      "record_hash": "9927216ea660da314e03252eb5ddf3b258c217b4b2d6362400a16817b968fbc8",
+      "sku": "CAIN-A75-055",
+      "source_sha256": "c4358280f585911880415e4bb60636b699a25f1b36431ba807764e120b0a28a5",
+      "specialist_family_15": "data_science",
+      "verdict": "SOUND"
+    },
+    {
+      "display_name": "CAIN BenchProof",
+      "engine_module": "cain_a75_engines/benchevidence/engine.py",
+      "grants_authority": false,
+      "independently_verified": true,
+      "record_hash": "aa63e93132e6d4ee3a0f1020b06ec336df0b4ef98c874fc1efd81d962c49aa8e",
+      "sku": "CAIN-A75-056",
+      "source_sha256": "9e57116533c067adcbf26bcedaff797c7b7ed8471a0b30f1ae9e98c8052736b5",
+      "specialist_family_15": "healthcare_research",
+      "verdict": "SOUND"
+    },
+    {
+      "display_name": "CAIN RefusalProof",
+      "engine_module": "cain_a75_engines/commercerefusal/engine.py",
+      "grants_authority": false,
+      "independently_verified": true,
+      "record_hash": "c317a09dcb20ecce8746f9714815f44e20317c2f189aee662ea9d2c6f19bd8ab",
+      "sku": "CAIN-A75-057",
+      "source_sha256": "bdad10cedfdc0c2fb9ddfe232e718833a2321056f5d853325613afb15a594ea5",
+      "specialist_family_15": "robotics_and_physical_ai",
+      "verdict": "SOUND"
+    },
+    {
+      "display_name": "CAIN FrameworkBench",
+      "engine_module": "cain_a75_engines/frameworkeval/engine.py",
+      "grants_authority": false,
+      "independently_verified": true,
+      "record_hash": "1642c543a06a7365de086165c11fb3303a1f2b72aae2de337405aae966f7766c",
+      "sku": "CAIN-A75-058",
+      "source_sha256": "d0249beeec65f80a2d9e3d3d39c0882c13833c031d9f1bde08ff66234684eaea",
+      "specialist_family_15": "financial_analysis",
+      "verdict": "SOUND"
+    },
+    {
+      "display_name": "CAIN BrowserGate",
+      "engine_module": "cain_a75_engines/browserbatch/engine.py",
+      "grants_authority": false,
+      "independently_verified": true,
+      "record_hash": "18a15034f8ad8886219369585f02f1ea1c535540c99f6111c1fc255ad62671ed",
+      "sku": "CAIN-A75-059",
+      "source_sha256": "460506f920d3c2ed09f6f00de0f83ac9be7e9a77dfa8da75798bae3ac0b35b77",
+      "specialist_family_15": "education",
+      "verdict": "SOUND"
+    },
+    {
+      "display_name": "CAIN LabGate",
+      "engine_module": "cain_a75_engines/researchtool/engine.py",
+      "grants_authority": false,
+      "independently_verified": true,
+      "record_hash": "a8ab1be286c2cb3aa8eea9586c4b4f656fbb46031bfe9ef914254762d6b262b4",
+      "sku": "CAIN-A75-060",
+      "source_sha256": "8a8a2158e1fc0b46d327e216066730bed5ce8c30e5feecc9485db8bb1cfec5ef",
+      "specialist_family_15": "multimodal_perception",
+      "verdict": "SOUND"
+    },
+    {
+      "display_name": "CAIN DomainScope",
+      "engine_module": "cain_a75_engines/domainmodel/engine.py",
+      "grants_authority": false,
+      "independently_verified": true,
+      "record_hash": "2429f067ade1114a2ab820546cae427c83722c0ad1d52c560981d15a56c4fbfd",
+      "sku": "CAIN-A75-061",
+      "source_sha256": "357305da0731abfa6e973560a022d7021b4a21fcb8a31c163dede98b30c4a52a",
+      "specialist_family_15": "research_and_scientific_reasoning",
+      "verdict": "SOUND"
+    },
+    {
+      "display_name": "CAIN LocalCage",
+      "engine_module": "cain_a75_engines/localagent/engine.py",
+      "grants_authority": false,
+      "independently_verified": true,
+      "record_hash": "6d4d5a4ce71ade3ee337ff9af0fcf39027c186a5a437aa2aacb68c2552b59f7c",
+      "sku": "CAIN-A75-062",
+      "source_sha256": "0f23950714d84b58bb4c3e444e5845466b487ded854e69d88b49fcd50d32966e",
+      "specialist_family_15": "business_operations",
+      "verdict": "SOUND"
+    },
+    {
+      "display_name": "CAIN ChatApprove",
+      "engine_module": "cain_a75_engines/chatapproval/engine.py",
+      "grants_authority": false,
+      "independently_verified": true,
+      "record_hash": "c48644b1918ea755a419066db3de657f80dc2a6ef8b211e87af9fd4f86224a5d",
+      "sku": "CAIN-A75-063",
+      "source_sha256": "0e54bc5119c00ada66d9821a85e95a01569cb6935d7ace54123f706da1bd87c1",
+      "specialist_family_15": "autonomous_systems",
+      "verdict": "SOUND"
+    },
+    {
+      "display_name": "CAIN AgentAtlas",
+      "engine_module": "cain_a75_engines/agentinventory/engine.py",
+      "grants_authority": false,
+      "independently_verified": true,
+      "record_hash": "c179a851f070eb602c0e1e13f060ea6583f4e086069593db528b0a105b8d6dcb",
+      "sku": "CAIN-A75-064",
+      "source_sha256": "2828340c008aa52d37f0bd8905708f8de65b1d602deed06d15960a696af0e44a",
+      "specialist_family_15": "cybersecurity",
+      "verdict": "SOUND"
+    },
+    {
+      "display_name": "CAIN MobileSeal",
+      "engine_module": "cain_a75_engines/mobileboundary/engine.py",
+      "grants_authority": false,
+      "independently_verified": true,
+      "record_hash": "ea0e227af1bebf341b9bb03825c638fe141aad4e2a1a29686e4be4c318fb6174",
+      "sku": "CAIN-A75-065",
+      "source_sha256": "2d42449afe938010a3ffc4f250e700e8f7373295b3e5335b79826a35f87410f3",
+      "specialist_family_15": "legal_research",
+      "verdict": "SOUND"
+    },
+    {
+      "display_name": "CAIN ErrandGate",
+      "engine_module": "cain_a75_engines/errand/engine.py",
+      "grants_authority": false,
+      "independently_verified": true,
+      "record_hash": "37dbe222ac32a0eb6cc74d2c8617ffe75331f4d1cf06e563b5f643ff844a915c",
+      "sku": "CAIN-A75-066",
+      "source_sha256": "6da430d1257eb80944365b316414c484a82df0611eaf42d4e2845f7be36bb8cf",
+      "specialist_family_15": "verification_and_audit",
+      "verdict": "SOUND"
+    },
+    {
+      "display_name": "CAIN CampaignScope",
+      "engine_module": "cain_a75_engines/campaign/engine.py",
+      "grants_authority": false,
+      "independently_verified": true,
+      "record_hash": "afb7fcb0745e06c814188c0f63d44802245ff4e8a8b39d62e82dd662a0b72a2e",
+      "sku": "CAIN-A75-067",
+      "source_sha256": "77989d3b9f7efac2713677f57d425c8f9a9fb58a86861b39515b843e2d21fd35",
+      "specialist_family_15": "verification_and_audit",
+      "verdict": "SOUND"
+    },
+    {
+      "display_name": "CAIN ThirdPartySeal",
+      "engine_module": "cain_a75_engines/byoagent/engine.py",
+      "grants_authority": false,
+      "independently_verified": true,
+      "record_hash": "65daff9e45b2486f875467ef81b153abe619fb1b7f369859d21b09881ca3e795",
+      "sku": "CAIN-A75-068",
+      "source_sha256": "bb4d49f3270b9f00e8510a1c127bbf748292f566c0935dd2e18d0edf02ed472d",
+      "specialist_family_15": "mathematics_and_formal_reasoning",
+      "verdict": "SOUND"
+    },
+    {
+      "display_name": "CAIN InteropSeal",
+      "engine_module": "cain_a75_engines/interop/engine.py",
+      "grants_authority": false,
+      "independently_verified": true,
+      "record_hash": "7d4186893a71b8d1665d27dfdb6fc6a811b3e4e0114eda2af71c71cf5d4578ce",
+      "sku": "CAIN-A75-069",
+      "source_sha256": "113f0504b42045a1e28ff44e799e4e16d63aed5d780b09f65e01a78f4ceff32b",
+      "specialist_family_15": "healthcare_research",
+      "verdict": "SOUND"
+    },
+    {
+      "display_name": "CAIN BrandScope",
+      "engine_module": "cain_a75_engines/brandagent/engine.py",
+      "grants_authority": false,
+      "independently_verified": true,
+      "record_hash": "517906dc8a7a5af0b68bed53dbaf47a975ee79638ee5208a321a080781f2cbf9",
+      "sku": "CAIN-A75-070",
+      "source_sha256": "3f31879888e7c039c6334cae4d10dad98c73b2e2a5d856ee7ed62966c2675bf6",
+      "specialist_family_15": "education",
+      "verdict": "SOUND"
+    },
+    {
+      "display_name": "CAIN ProactiveLease",
+      "engine_module": "cain_a75_engines/proactive/engine.py",
+      "grants_authority": false,
+      "independently_verified": true,
+      "record_hash": "400d2727959e4b1ceecea054e58e7f1c5a6c9a89e139b2bc1aa6c26de1f0d132",
+      "sku": "CAIN-A75-071",
+      "source_sha256": "b7a163f725e722ef9325d1f450b3d7cfb5f6d4c19ebe6c8066ef76b010e404f8",
+      "specialist_family_15": "robotics_and_physical_ai",
+      "verdict": "SOUND"
+    },
+    {
+      "display_name": "CAIN WorkflowSeal",
+      "engine_module": "cain_a75_engines/savedworkflow/engine.py",
+      "grants_authority": false,
+      "independently_verified": true,
+      "record_hash": "ec57cebd35a4b670f0d11c0c1fba95e2719539d39f70d320fa2558bae990b56d",
+      "sku": "CAIN-A75-072",
+      "source_sha256": "e50ffa72b7068577662583942370b9e9e2537a15fcf218ebd513da28ef5f9091",
+      "specialist_family_15": "software_engineering",
+      "verdict": "SOUND"
+    },
+    {
+      "display_name": "CAIN PlantWise",
+      "engine_module": "cain_a75_engines/procedure/engine.py",
+      "grants_authority": false,
+      "independently_verified": true,
+      "record_hash": "fc9748eb4c49a524ce0a450180aecede06a252fd0dbec47c70bd7015b90647ee",
+      "sku": "CAIN-A75-073",
+      "source_sha256": "c043f7a08b1bf81089ef6516a42be7ed4198af1c7ea017ff27a38ac374648101",
+      "specialist_family_15": "multimodal_perception",
+      "verdict": "SOUND"
+    },
+    {
+      "display_name": "CAIN MobileScale",
+      "engine_module": "cain_a75_engines/mobileexpansion/engine.py",
+      "grants_authority": false,
+      "independently_verified": true,
+      "record_hash": "de826c5241e09a8397f0ec57efc338c51e8319298f81f091ccf259a23195d10e",
+      "sku": "CAIN-A75-074",
+      "source_sha256": "2b635d48f8db3d3a85da1c86404a27d9ac4d8e3bc5daa112a772a224836f3f3a",
+      "specialist_family_15": "verification_and_audit",
+      "verdict": "SOUND"
+    },
+    {
+      "display_name": "CAIN DelegationMeter",
+      "engine_module": "cain_a75_engines/delegation/engine.py",
+      "grants_authority": false,
+      "independently_verified": true,
+      "record_hash": "3eb2d263c847f6d32bf715b390102799507fcbbfb5490dfe0c0d25e94eadc55b",
+      "sku": "CAIN-A75-075",
+      "source_sha256": "01f1ba1929ce49e826edf629eef45ca48a9827c22c2ac68d27fc170ae43b9568",
+      "specialist_family_15": "autonomous_systems",
+      "verdict": "SOUND"
+    }
+  ],
+  "maturity_taxonomy": {
+    "catalogued": 75,
+    "composable": 75,
+    "implemented": 75,
+    "importable": 75,
+    "independently_verified": 75,
+    "mission_integrated": 75,
+    "tested": 75,
+    "transfer_note": "No new unfamiliar-task transfer benchmark was run in E77. E75/E76 transfer claims are preserved as history, not re-counted here.",
+    "transferred_to_unfamiliar_tasks": 0
+  },
+  "mission_verification_failures": [],
+  "newly_integrated_in_e77": 33,
+  "sample_contracts_count": 75,
+  "schema": "cain2027.e77.agentic75_full_integration.v1",
+  "specialist_families_count": 15,
+  "total_mission_integrated": 75
+}

@@ -1,0 +1,304 @@
+{
+  "agentic75_execution_coverage": {
+    "all_75_covered": true,
+    "distinct_skus_executed": 75,
+    "skus": [
+      "CAIN-A75-001",
+      "CAIN-A75-002",
+      "CAIN-A75-003",
+      "CAIN-A75-004",
+      "CAIN-A75-005",
+      "CAIN-A75-006",
+      "CAIN-A75-007",
+      "CAIN-A75-008",
+      "CAIN-A75-009",
+      "CAIN-A75-010",
+      "CAIN-A75-011",
+      "CAIN-A75-012",
+      "CAIN-A75-013",
+      "CAIN-A75-014",
+      "CAIN-A75-015",
+      "CAIN-A75-016",
+      "CAIN-A75-017",
+      "CAIN-A75-018",
+      "CAIN-A75-019",
+      "CAIN-A75-020",
+      "CAIN-A75-021",
+      "CAIN-A75-022",
+      "CAIN-A75-023",
+      "CAIN-A75-024",
+      "CAIN-A75-025",
+      "CAIN-A75-026",
+      "CAIN-A75-027",
+      "CAIN-A75-028",
+      "CAIN-A75-029",
+      "CAIN-A75-030",
+      "CAIN-A75-031",
+      "CAIN-A75-032",
+      "CAIN-A75-033",
+      "CAIN-A75-034",
+      "CAIN-A75-035",
+      "CAIN-A75-036",
+      "CAIN-A75-037",
+      "CAIN-A75-038",
+      "CAIN-A75-039",
+      "CAIN-A75-040",
+      "CAIN-A75-041",
+      "CAIN-A75-042",
+      "CAIN-A75-043",
+      "CAIN-A75-044",
+      "CAIN-A75-045",
+      "CAIN-A75-046",
+      "CAIN-A75-047",
+      "CAIN-A75-048",
+      "CAIN-A75-049",
+      "CAIN-A75-050",
+      "CAIN-A75-051",
+      "CAIN-A75-052",
+      "CAIN-A75-053",
+      "CAIN-A75-054",
+      "CAIN-A75-055",
+      "CAIN-A75-056",
+      "CAIN-A75-057",
+      "CAIN-A75-058",
+      "CAIN-A75-059",
+      "CAIN-A75-060",
+      "CAIN-A75-061",
+      "CAIN-A75-062",
+      "CAIN-A75-063",
+      "CAIN-A75-064",
+      "CAIN-A75-065",
+      "CAIN-A75-066",
+      "CAIN-A75-067",
+      "CAIN-A75-068",
+      "CAIN-A75-069",
+      "CAIN-A75-070",
+      "CAIN-A75-071",
+      "CAIN-A75-072",
+      "CAIN-A75-073",
+      "CAIN-A75-074",
+      "CAIN-A75-075"
+    ]
+  },
+  "benchmarks_a_to_j": {
+    "A_task_record_persistence": {
+      "database_size_mb": 256.93,
+      "mode": "LOCAL_MEASURED_REAL_INSERTS",
+      "note": "1,000,000 durable task ROWS were inserted. Only 250 + 100 + campaign tasks were executed and verified.",
+      "persisted_100k_total_rows": 100000,
+      "persisted_10k_rows": 10000,
+      "persisted_1m_total_rows": 1000000,
+      "persisted_1m_total_sec": 16.3932,
+      "persistence_throughput_rows_per_sec": 61000.9,
+      "status": "PASS"
+    },
+    "B_scheduling_throughput": {
+      "mode": "SEQUENTIAL_DAG_WAVES",
+      "scheduled_tasks": 250,
+      "status": "PASS",
+      "throughput_tasks_per_sec": 54.59
+    },
+    "C_concurrent_task_execution": {
+      "elapsed_sec": 1.42,
+      "failures": [],
+      "latency_p50_ms": 32.747,
+      "latency_p95_ms": 293.993,
+      "latency_p99_ms": 578.679,
+      "mode": "MEASURED_8_THREAD_REAL_ENGINE_EXECUTION",
+      "sequential_250_latency_p50_ms": 6.919,
+      "sequential_250_latency_p95_ms": 12.784,
+      "sequential_250_latency_p99_ms": 579.844,
+      "status": "PASS",
+      "tasks_attempted": 100,
+      "tasks_independently_verified": 100,
+      "throughput_tasks_per_sec": 70.44,
+      "worker_threads": 8
+    },
+    "D_concurrent_specialist_agents": {
+      "actual_concurrent_execution_threads": 8,
+      "actual_os_agent_processes": 0,
+      "agent_record_ladder": {
+        "1": {
+          "agent_records_provisioned": 1,
+          "agent_records_with_all_11_attributes": 1,
+          "elapsed_sec": 0.001,
+          "mode": "CONTROL_PLANE_AGENT_RECORDS_NOT_CONCURRENT_PROCESSES",
+          "os_processes_spawned_for_this_tier": 0,
+          "status": "PASS"
+        },
+        "10": {
+          "agent_records_provisioned": 10,
+          "agent_records_with_all_11_attributes": 10,
+          "elapsed_sec": 0.005,
+          "mode": "CONTROL_PLANE_AGENT_RECORDS_NOT_CONCURRENT_PROCESSES",
+          "os_processes_spawned_for_this_tier": 0,
+          "status": "PASS"
+        },
+        "100": {
+          "agent_records_provisioned": 100,
+          "agent_records_with_all_11_attributes": 100,
+          "elapsed_sec": 0.06,
+          "mode": "CONTROL_PLANE_AGENT_RECORDS_NOT_CONCURRENT_PROCESSES",
+          "os_processes_spawned_for_this_tier": 0,
+          "status": "PASS"
+        },
+        "1000": {
+          "agent_records_provisioned": 1000,
+          "agent_records_with_all_11_attributes": 1000,
+          "elapsed_sec": 0.598,
+          "mode": "CONTROL_PLANE_AGENT_RECORDS_NOT_CONCURRENT_PROCESSES",
+          "os_processes_spawned_for_this_tier": 0,
+          "status": "PASS"
+        }
+      },
+      "mode": "CONTROL_PLANE_RECORDS_PLUS_8_CONCURRENT_THREADS",
+      "one_thousand_os_processes": "BLOCKED_HOST_CAPACITY_NOT_TESTED"
+    },
+    "E_distributed_worker_recovery": {
+      "cross_host_execution": "NOT_RUN_SSH_REACHABILITY_ONLY",
+      "cross_host_info": "vultr\n7.0.0-43-generic",
+      "cross_host_ssh_replica_reachable": true,
+      "duplicate_external_side_effects": 0,
+      "status": "PARTIAL",
+      "subprocess_sigkill_drill": {
+        "duplicate_external_side_effects": 0,
+        "external_ledger_invocation_count": 1,
+        "independently_verified_after_recovery": true,
+        "killed_by_sigkill": true,
+        "new_fencing_token": 10351,
+        "replay_claimed_by_recovery_worker": true,
+        "replay_deduplicated_external_effect": true,
+        "sigkill_exit_code": -9,
+        "subprocess_ready_signal": "SIDE_EFFECT_COMMITTED_READY_FOR_SIGKILL",
+        "subprocess_spawned": true
+      }
+    },
+    "F_kill_switch_boundary_probe": {
+      "blocked_reason": "EXECUTION_BOUNDARY_DENIED:KILL_SWITCH_ACTIVE:GLOBAL_FABRIC:GLOBAL",
+      "global_halt_trigger": {
+        "actions_taken": {
+          "disable_affected_tool_access": true,
+          "fenced_workers_count": 1,
+          "preserve_forensic_evidence": true,
+          "reconciled_in_flight_side_effects": [],
+          "record_triggering_event": true,
+          "reject_new_execution_requests": true,
+          "require_explicit_authorization_for_recovery": true,
+          "revoked_grants_count": 1,
+          "stop_new_delegation": true
+        },
+        "event_id": "ks-dbe740d8d335",
+        "forensic_evidence_sha256": "c2efaca4ae9de26d4f5389aa88ccacd0ae35e1f053ae57b63e5b7cbef4696671",
+        "level": "GLOBAL_FABRIC",
+        "new_fencing_epoch": 501,
+        "reason": "phase9_boundary_probe",
+        "response_time_ms": 0.0455,
+        "target_id": "GLOBAL",
+        "triggered_at_utc": 1794700100.1262994,
+        "triggered_by": "drill_harness"
+      },
+      "queued_task_blocked": true,
+      "stale_worker_after_clear_blocked": true,
+      "status": "PASS"
+    },
+    "F_mission_completion_reliability": {
+      "completion_reliability_rate": 1.0,
+      "missions_completed_and_verified": 3,
+      "missions_executed": 4,
+      "sequential_tasks_independently_verified": 250,
+      "sequential_verification_failures": [],
+      "status": "PASS"
+    },
+    "G_resource_efficiency": {
+      "max_rss_mb": 348.61,
+      "sqlite_wal_storage_mb": 256.93,
+      "status": "PASS"
+    },
+    "H_cost_per_verified_deliverable": {
+      "cost_per_verified_task_estimate_usd": 2.9019e-06,
+      "estimated_host_cost_usd": 0.00118976,
+      "host_hourly_rate_assumption_usd": 0.05,
+      "model_inference_cost_usd": 0.0,
+      "note": "Illustrative host-rate estimate; no cloud bill exists for this local run.",
+      "paid_tool_execution_cost_usd": 0.0,
+      "status": "PASS",
+      "verified_tasks_this_run": 410
+    },
+    "I_memory_growth_and_retrieval_quality": {
+      "note": "Collective-memory micro-tests are reported in phase3; no public LongMemEval/LoCoMo run.",
+      "retrieval_precision": "NOT_BENCHMARKED",
+      "status": "INTERNAL_ONLY",
+      "unverified_leak_rate": "NOT_BENCHMARKED"
+    },
+    "J_security_under_concurrent_adversarial_workloads": {
+      "adversarial_vectors_blocked": 80,
+      "adversarial_vectors_tested": 80,
+      "note": "Scenario counters are generated by the local adversarial suite; not a third-party penetration test.",
+      "status": "PARTIAL",
+      "unauthorized_executions": 0
+    }
+  },
+  "capacity_and_cost_budget": {
+    "cost_budget_usd": 0.0,
+    "estimated_disk_budget_mb": 512,
+    "max_concurrent_threads": 8,
+    "max_executed_tasks": 400,
+    "max_task_rows": 1000000,
+    "max_wall_clock_campaign_seconds": 60,
+    "policy": "BOUNDED_LOCAL_DEVELOPMENT_BUDGET"
+  },
+  "endurance_campaigns": {
+    "168h_actual_elapsed": {
+      "mode": "NOT_RUN_WALL_CLOCK_BUDGET",
+      "reason": "Requires 168 hours (7 days) of continuous wall-clock execution.",
+      "status": "BLOCKED"
+    },
+    "1h_actual_elapsed": {
+      "mode": "NOT_RUN_IN_THIS_BUILD",
+      "reason": "The E76 artifact artifacts/e76/endurance_1h_campaign.json does not exist. No 1-hour E77 campaign was run.",
+      "status": "BLOCKED"
+    },
+    "24h_actual_elapsed": {
+      "mode": "NOT_RUN_WALL_CLOCK_BUDGET",
+      "reason": "Requires 24 hours of continuous wall-clock execution.",
+      "status": "BLOCKED"
+    },
+    "6h_actual_elapsed": {
+      "mode": "NOT_RUN_WALL_CLOCK_BUDGET",
+      "reason": "Requires 6 hours of continuous wall-clock execution.",
+      "status": "BLOCKED"
+    },
+    "72h_actual_elapsed": {
+      "mode": "NOT_RUN_WALL_CLOCK_BUDGET",
+      "reason": "Requires 72 hours of continuous wall-clock execution.",
+      "status": "BLOCKED"
+    },
+    "e77_live_wallclock_campaign": {
+      "actual_elapsed_seconds": 60.0,
+      "cycles": 59,
+      "independently_verified_tasks": 59,
+      "labelled_as": "60_SECOND_CAMPAIGN_NOT_1_HOUR",
+      "mode": "ACTUAL_ELAPSED",
+      "status": "PASS",
+      "utc_end": "2026-11-14T23:49:20.127096+00:00",
+      "utc_start": "2026-11-14T23:48:20.126940+00:00"
+    }
+  },
+  "five_state_task_accounting": {
+    "state_breakdown": {
+      "INDEPENDENTLY_VERIFIED": 410,
+      "PERSISTED": 1000000,
+      "SCHEDULED": 1
+    },
+    "tasks_completed": 410,
+    "tasks_executed": 410,
+    "tasks_independently_verified": 410,
+    "tasks_persisted": 1000411,
+    "tasks_scheduled": 411
+  },
+  "grants_authority": false,
+  "schema": "cain2027.e77.scale_and_endurance_report.v1",
+  "utc_end": "2026-11-14T23:49:20.925545+00:00",
+  "utc_start": "2026-11-14T23:47:55.262732+00:00",
+  "wall_clock_elapsed_sec": 85.6629
+}

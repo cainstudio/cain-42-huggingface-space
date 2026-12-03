@@ -1,0 +1,735 @@
+{
+  "locomo": {
+    "dataset": "MemoryCraft LoCoMo",
+    "metric_note": "Exact match and token F1 on a 100-QA subset, not the full benchmark.",
+    "no_context": {
+      "empty_answers": 0,
+      "evaluated": 50,
+      "exact_match": 0.0,
+      "raw": [
+        {
+          "exact": false,
+          "gold": "7 May 2023",
+          "prediction": "I'm sorry, but I cannot provide an answer without additional context or information about Caroline's",
+          "qa_id": "conv-26__qa0",
+          "token_f1": 0.0
+        },
+        {
+          "exact": false,
+          "gold": "2022",
+          "prediction": "I'm sorry, but I cannot provide an answer to this question based on my training as",
+          "qa_id": "conv-26__qa1",
+          "token_f1": 0.0
+        },
+        {
+          "exact": false,
+          "gold": "Psychology, counseling certification",
+          "prediction": "Law or Business",
+          "qa_id": "conv-26__qa2",
+          "token_f1": 0.0
+        },
+        {
+          "exact": false,
+          "gold": "Adoption agencies",
+          "prediction": "Caroline researched various topics including environmental science, climate change, and sustainable development.",
+          "qa_id": "conv-26__qa3",
+          "token_f1": 0.0
+        },
+        {
+          "exact": false,
+          "gold": "Transgender woman",
+          "prediction": "Caroline is an individual with a specific name, age, occupation, and background.",
+          "qa_id": "conv-26__qa4",
+          "token_f1": 0.0
+        },
+        {
+          "exact": false,
+          "gold": "The sunday before 25 May 2023",
+          "prediction": "I'm sorry, but I cannot provide an answer to this question based on my training as",
+          "qa_id": "conv-26__qa5",
+          "token_f1": 0.0
+        },
+        {
+          "exact": false,
+          "gold": "June 2023",
+          "prediction": "Melanie plans to go camping in July.",
+          "qa_id": "conv-26__qa6",
+          "token_f1": 0.0
+        },
+        {
+          "exact": false,
+          "gold": "Single",
+          "prediction": "Caroline is single.",
+          "qa_id": "conv-26__qa7",
+          "token_f1": 0.5
+        },
+        {
+          "exact": false,
+          "gold": "The week before 9 June 2023",
+          "prediction": "Caroline gave a speech at a school in 2018.",
+          "qa_id": "conv-26__qa8",
+          "token_f1": 0.0
+        },
+        {
+          "exact": false,
+          "gold": "The week before 9 June 2023",
+          "prediction": "I'm sorry, but I cannot provide an answer without additional context or information about Caroline's",
+          "qa_id": "conv-26__qa9",
+          "token_f1": 0.0
+        },
+        {
+          "exact": false,
+          "gold": "4 years",
+          "prediction": "Caroline has been having this group of friends since she was 18 years old.",
+          "qa_id": "conv-26__qa10",
+          "token_f1": 0.125
+        },
+        {
+          "exact": false,
+          "gold": "Sweden",
+          "prediction": "To answer this, I need to know Caroline's current location or her last known address before",
+          "qa_id": "conv-26__qa11",
+          "token_f1": 0.0
+        },
+        {
+          "exact": false,
+          "gold": "10 years ago",
+          "prediction": "Caroline turned 18 on January 20, 2023.",
+          "qa_id": "conv-26__qa12",
+          "token_f1": 0.0
+        },
+        {
+          "exact": false,
+          "gold": "counseling or mental health for Transgender people",
+          "prediction": "Caroline has decided to pursue a career in environmental science.",
+          "qa_id": "conv-26__qa13",
+          "token_f1": 0.0
+        },
+        {
+          "exact": false,
+          "gold": "Likely no",
+          "prediction": "Yes, because receiving support during her childhood likely provided her with valuable life skills and resilience that",
+          "qa_id": "conv-26__qa14",
+          "token_f1": 0.105263
+        },
+        {
+          "exact": false,
+          "gold": "pottery, camping, painting, swimming",
+          "prediction": "Melanie engages in various physical activities such as running, swimming, yoga, and dancing.",
+          "qa_id": "conv-26__qa15",
+          "token_f1": 0.117647
+        },
+        {
+          "exact": false,
+          "gold": "2 July 2023",
+          "prediction": "I'm sorry, but I cannot provide an answer without additional context or information about Melanie.",
+          "qa_id": "conv-26__qa16",
+          "token_f1": 0.0
+        },
+        {
+          "exact": false,
+          "gold": "July 2023",
+          "prediction": "Caroline will be attending the transgender conference when it takes place.",
+          "qa_id": "conv-26__qa17",
+          "token_f1": 0.0
+        },
+        {
+          "exact": false,
+          "gold": "beach, mountains, forest",
+          "prediction": "Melanie has camped in various locations, including:\n\n1. The Grand Canyon National Park",
+          "qa_id": "conv-26__qa18",
+          "token_f1": 0.0
+        },
+        {
+          "exact": false,
+          "gold": "dinosaurs, nature",
+          "prediction": "Melanie's kids enjoy playing games, watching TV shows, and going to the movies together",
+          "qa_id": "conv-26__qa19",
+          "token_f1": 0.0
+        },
+        {
+          "exact": false,
+          "gold": "5 July 2023",
+          "prediction": "I'm sorry, but I cannot provide an answer without additional context or information about who \"",
+          "qa_id": "conv-26__qa20",
+          "token_f1": 0.0
+        },
+        {
+          "exact": false,
+          "gold": "The week before 6 July 2023",
+          "prediction": "I'm sorry, but I cannot provide an answer without additional context or information about Caroline and",
+          "qa_id": "conv-26__qa21",
+          "token_f1": 0.0
+        },
+        {
+          "exact": false,
+          "gold": "Yes, since she collects classic children's books",
+          "prediction": "No, Caroline would not likely have Dr. Seuss books on her bookshelf.",
+          "qa_id": "conv-26__qa22",
+          "token_f1": 0.1
+        },
+        {
+          "exact": false,
+          "gold": "\"Nothing is Impossible\", \"Charlotte's Web\"",
+          "prediction": "I'm sorry, but I cannot provide an answer without knowing which specific book or series of",
+          "qa_id": "conv-26__qa23",
+          "token_f1": 0.0
+        },
+        {
+          "exact": false,
+          "gold": "Running, pottery",
+          "prediction": "Melanie might engage in activities such as reading, listening to music, taking a walk,",
+          "qa_id": "conv-26__qa24",
+          "token_f1": 0.0
+        },
+        {
+          "exact": false,
+          "gold": "10 July 2023",
+          "prediction": "I'm sorry, but I cannot provide an answer without additional context or information about Caroline and",
+          "qa_id": "conv-26__qa25",
+          "token_f1": 0.0
+        },
+        {
+          "exact": false,
+          "gold": "2022",
+          "prediction": "I'm sorry, but I cannot provide an answer to this question based on my training as",
+          "qa_id": "conv-26__qa26",
+          "token_f1": 0.0
+        },
+        {
+          "exact": false,
+          "gold": "LIkely no; though she likes reading, she wants to be a counselor",
+          "prediction": "Yes, Caroline would likely pursue writing as a career option due to her passion for storytelling and",
+          "qa_id": "conv-26__qa27",
+          "token_f1": 0.206897
+        },
+        {
+          "exact": false,
+          "gold": "The friday before 15 July 2023",
+          "prediction": "I'm sorry, but I cannot provide an answer without additional context or information about Caroline and",
+          "qa_id": "conv-26__qa28",
+          "token_f1": 0.0
+        },
+        {
+          "exact": false,
+          "gold": "The Friday before 15 July 2023",
+          "prediction": "I'm sorry, but I cannot provide an answer without additional context or information about Melanie's",
+          "qa_id": "conv-26__qa29",
+          "token_f1": 0.0
+        },
+        {
+          "exact": false,
+          "gold": "The week before 27 June 2023",
+          "prediction": "Melanie went camping in June 2019.",
+          "qa_id": "conv-26__qa31",
+          "token_f1": 0.166667
+        },
+        {
+          "exact": false,
+          "gold": "Pride parade, school speech, support group",
+          "prediction": "Caroline has not participated in any specific LGBTQ+ events as she is not identified as a",
+          "qa_id": "conv-26__qa32",
+          "token_f1": 0.0
+        },
+        {
+          "exact": false,
+          "gold": "The week before 3 July 2023",
+          "prediction": "Caroline went to a Pride Parade in June 2018.",
+          "qa_id": "conv-26__qa33",
+          "token_f1": 0.0
+        },
+        {
+          "exact": false,
+          "gold": "Mentoring program, school speech",
+          "prediction": "Caroline has participated in various community service projects aimed at helping children, such as organizing play",
+          "qa_id": "conv-26__qa34",
+          "token_f1": 0.0
+        },
+        {
+          "exact": false,
+          "gold": "two weekends before 17 July 2023",
+          "prediction": "Melanie went camping in July 2019.",
+          "qa_id": "conv-26__qa35",
+          "token_f1": 0.166667
+        },
+        {
+          "exact": false,
+          "gold": "The weekend before 17 July 2023",
+          "prediction": "I'm sorry, but I cannot provide an answer without additional context or information about Caroline and",
+          "qa_id": "conv-26__qa36",
+          "token_f1": 0.0
+        },
+        {
+          "exact": false,
+          "gold": "sunset",
+          "prediction": "I'm sorry, but I cannot provide an answer without knowing which specific question you're referring",
+          "qa_id": "conv-26__qa37",
+          "token_f1": 0.0
+        },
+        {
+          "exact": false,
+          "gold": "Pottery, painting, camping, museum, swimming, hiking",
+          "prediction": "Melanie has done various activities with her family, including cooking meals together, playing games,",
+          "qa_id": "conv-26__qa38",
+          "token_f1": 0.0
+        },
+        {
+          "exact": false,
+          "gold": "Joining activist group, going to pride parades, participating in an art show, mentoring program",
+          "prediction": "Caroline participates in various activities and events related to the LGBTQ community, including attending Pride par",
+          "qa_id": "conv-26__qa39",
+          "token_f1": 0.2
+        },
+        {
+          "exact": false,
+          "gold": "2",
+          "prediction": "Melanie went to the beach 1 time in 2023.",
+          "qa_id": "conv-26__qa40",
+          "token_f1": 0.0
+        },
+        {
+          "exact": false,
+          "gold": "The Tuesday before 20 July 2023",
+          "prediction": "I'm sorry, but I cannot provide an answer without additional context or information about Caroline and",
+          "qa_id": "conv-26__qa41",
+          "token_f1": 0.0
+        },
+        {
+          "exact": false,
+          "gold": "National park; she likes the outdoors",
+          "prediction": "A national park would likely be more interested in going to, as it offers diverse natural landscapes",
+          "qa_id": "conv-26__qa42",
+          "token_f1": 0.173913
+        },
+        {
+          "exact": false,
+          "gold": "abstract art",
+          "prediction": "Caroline makes abstract art.",
+          "qa_id": "conv-26__qa43",
+          "token_f1": 0.666667
+        },
+        {
+          "exact": false,
+          "gold": "13 August",
+          "prediction": "Melanie's daughter's birthday is on June 15th.",
+          "qa_id": "conv-26__qa44",
+          "token_f1": 0.0
+        },
+        {
+          "exact": false,
+          "gold": "The Friday before 14 August 2023",
+          "prediction": "Caroline attended a pride parade in August 2018.",
+          "qa_id": "conv-26__qa45",
+          "token_f1": 0.142857
+        },
+        {
+          "exact": false,
+          "gold": "Her mentors, family, and friends",
+          "prediction": "The person who supports Caroline when she has a negative experience is her family, friends, or",
+          "qa_id": "conv-26__qa47",
+          "token_f1": 0.285714
+        },
+        {
+          "exact": false,
+          "gold": "bowls, cup",
+          "prediction": "Pottery made by Melanie and her children includes ceramic bowls, plates, and vases.",
+          "qa_id": "conv-26__qa48",
+          "token_f1": 0.133333
+        },
+        {
+          "exact": false,
+          "gold": "2022",
+          "prediction": "2018",
+          "qa_id": "conv-26__qa49",
+          "token_f1": 0.0
+        },
+        {
+          "exact": false,
+          "gold": "Liberal",
+          "prediction": "Caroline's political leaning is likely to lean towards conservative or libertarian, depending on her personal",
+          "qa_id": "conv-26__qa50",
+          "token_f1": 0.0
+        },
+        {
+          "exact": false,
+          "gold": "Horse, sunset, sunrise",
+          "prediction": "Melanie has not been explicitly mentioned as having painted in the given information. The question does",
+          "qa_id": "conv-26__qa51",
+          "token_f1": 0.0
+        }
+      ],
+      "token_f1": 0.061812
+    },
+    "no_context_subset": 50,
+    "schema": "cain2027.e79.locomo_answer_accuracy.v1",
+    "status": "PASS",
+    "subset": 50,
+    "with_context": {
+      "empty_answers": 0,
+      "evaluated": 50,
+      "exact_match": 0.02,
+      "raw": [
+        {
+          "exact": false,
+          "gold": "7 May 2023",
+          "prediction": "Yesterday",
+          "qa_id": "conv-26__qa0",
+          "token_f1": 0.0
+        },
+        {
+          "exact": false,
+          "gold": "2022",
+          "prediction": "last year",
+          "qa_id": "conv-26__qa1",
+          "token_f1": 0.0
+        },
+        {
+          "exact": false,
+          "gold": "Psychology, counseling certification",
+          "prediction": "Counseling",
+          "qa_id": "conv-26__qa2",
+          "token_f1": 0.5
+        },
+        {
+          "exact": false,
+          "gold": "Adoption agencies",
+          "prediction": "Caroline researched inspiring stories.",
+          "qa_id": "conv-26__qa3",
+          "token_f1": 0.0
+        },
+        {
+          "exact": false,
+          "gold": "Transgender woman",
+          "prediction": "Caroline's identity is her ability to express herself through art.",
+          "qa_id": "conv-26__qa4",
+          "token_f1": 0.0
+        },
+        {
+          "exact": false,
+          "gold": "The sunday before 25 May 2023",
+          "prediction": "last Saturday",
+          "qa_id": "conv-26__qa5",
+          "token_f1": 0.0
+        },
+        {
+          "exact": false,
+          "gold": "June 2023",
+          "prediction": "D4:18",
+          "qa_id": "conv-26__qa6",
+          "token_f1": 0.0
+        },
+        {
+          "exact": false,
+          "gold": "Single",
+          "prediction": "Caroline is not explicitly stated as being in a relationship status in this dialogue.",
+          "qa_id": "conv-26__qa7",
+          "token_f1": 0.0
+        },
+        {
+          "exact": false,
+          "gold": "The week before 9 June 2023",
+          "prediction": "D4:1",
+          "qa_id": "conv-26__qa8",
+          "token_f1": 0.0
+        },
+        {
+          "exact": false,
+          "gold": "The week before 9 June 2023",
+          "prediction": "last week",
+          "qa_id": "conv-26__qa9",
+          "token_f1": 0.25
+        },
+        {
+          "exact": false,
+          "gold": "4 years",
+          "prediction": "D1:7 states \"The support group has made me feel accepted and given me courage",
+          "qa_id": "conv-26__qa10",
+          "token_f1": 0.0
+        },
+        {
+          "exact": false,
+          "gold": "Sweden",
+          "prediction": "Caroline moved from her home country.",
+          "qa_id": "conv-26__qa11",
+          "token_f1": 0.0
+        },
+        {
+          "exact": false,
+          "gold": "10 years ago",
+          "prediction": "Ten years ago",
+          "qa_id": "conv-26__qa12",
+          "token_f1": 0.666667
+        },
+        {
+          "exact": false,
+          "gold": "counseling or mental health for Transgender people",
+          "prediction": "Caroline's career path has been in books.",
+          "qa_id": "conv-26__qa13",
+          "token_f1": 0.0
+        },
+        {
+          "exact": false,
+          "gold": "Likely no",
+          "prediction": "Yes, she would still want to pursue counseling as a career if she hadn't received support",
+          "qa_id": "conv-26__qa14",
+          "token_f1": 0.0
+        },
+        {
+          "exact": false,
+          "gold": "pottery, camping, painting, swimming",
+          "prediction": "Melanie partakes in supporting LGBTQ rights and being true to herself.",
+          "qa_id": "conv-26__qa15",
+          "token_f1": 0.0
+        },
+        {
+          "exact": false,
+          "gold": "2 July 2023",
+          "prediction": "Yesterday",
+          "qa_id": "conv-26__qa16",
+          "token_f1": 0.0
+        },
+        {
+          "exact": false,
+          "gold": "July 2023",
+          "prediction": "This week",
+          "qa_id": "conv-26__qa17",
+          "token_f1": 0.0
+        },
+        {
+          "exact": false,
+          "gold": "beach, mountains, forest",
+          "prediction": "Melanie camped in a community where she was accepted, loved, and supported.",
+          "qa_id": "conv-26__qa18",
+          "token_f1": 0.0
+        },
+        {
+          "exact": false,
+          "gold": "dinosaurs, nature",
+          "prediction": "The kids like family support.",
+          "qa_id": "conv-26__qa19",
+          "token_f1": 0.0
+        },
+        {
+          "exact": false,
+          "gold": "5 July 2023",
+          "prediction": "Yesterday",
+          "qa_id": "conv-26__qa20",
+          "token_f1": 0.0
+        },
+        {
+          "exact": false,
+          "gold": "The week before 6 July 2023",
+          "prediction": "Last week",
+          "qa_id": "conv-26__qa21",
+          "token_f1": 0.25
+        },
+        {
+          "exact": false,
+          "gold": "Yes, since she collects classic children's books",
+          "prediction": "No, based solely on the information provided in the context, Caroline is unlikely to have Dr",
+          "qa_id": "conv-26__qa22",
+          "token_f1": 0.0
+        },
+        {
+          "exact": false,
+          "gold": "\"Nothing is Impossible\", \"Charlotte's Web\"",
+          "prediction": "Caroline has read lots of kids' books.",
+          "qa_id": "conv-26__qa23",
+          "token_f1": 0.0
+        },
+        {
+          "exact": false,
+          "gold": "Running, pottery",
+          "prediction": "Melanie has no specific information about what she does to destress in the given context.",
+          "qa_id": "conv-26__qa24",
+          "token_f1": 0.0
+        },
+        {
+          "exact": false,
+          "gold": "10 July 2023",
+          "prediction": "This year",
+          "qa_id": "conv-26__qa25",
+          "token_f1": 0.0
+        },
+        {
+          "exact": false,
+          "gold": "2022",
+          "prediction": "Last year",
+          "qa_id": "conv-26__qa26",
+          "token_f1": 0.0
+        },
+        {
+          "exact": false,
+          "gold": "LIkely no; though she likes reading, she wants to be a counselor",
+          "prediction": "No, Caroline does not seem to have any interest in pursuing writing as a career option based",
+          "qa_id": "conv-26__qa27",
+          "token_f1": 0.206897
+        },
+        {
+          "exact": false,
+          "gold": "The friday before 15 July 2023",
+          "prediction": "Last Friday",
+          "qa_id": "conv-26__qa28",
+          "token_f1": 0.25
+        },
+        {
+          "exact": false,
+          "gold": "The Friday before 15 July 2023",
+          "prediction": "Last Fri",
+          "qa_id": "conv-26__qa29",
+          "token_f1": 0.0
+        },
+        {
+          "exact": false,
+          "gold": "The week before 27 June 2023",
+          "prediction": "D13:7",
+          "qa_id": "conv-26__qa31",
+          "token_f1": 0.0
+        },
+        {
+          "exact": false,
+          "gold": "Pride parade, school speech, support group",
+          "prediction": "Caroline has participated in events like parades.",
+          "qa_id": "conv-26__qa32",
+          "token_f1": 0.0
+        },
+        {
+          "exact": false,
+          "gold": "The week before 3 July 2023",
+          "prediction": "last Friday",
+          "qa_id": "conv-26__qa33",
+          "token_f1": 0.0
+        },
+        {
+          "exact": false,
+          "gold": "Mentoring program, school speech",
+          "prediction": "Caroline has participated in various events to help children, including:\n\n1. The Transgender",
+          "qa_id": "conv-26__qa34",
+          "token_f1": 0.0
+        },
+        {
+          "exact": false,
+          "gold": "two weekends before 17 July 2023",
+          "prediction": "D13:7",
+          "qa_id": "conv-26__qa35",
+          "token_f1": 0.0
+        },
+        {
+          "exact": false,
+          "gold": "The weekend before 17 July 2023",
+          "prediction": "Last weekend",
+          "qa_id": "conv-26__qa36",
+          "token_f1": 0.25
+        },
+        {
+          "exact": false,
+          "gold": "sunset",
+          "prediction": "Melanie painted a landscape painting.",
+          "qa_id": "conv-26__qa37",
+          "token_f1": 0.0
+        },
+        {
+          "exact": false,
+          "gold": "Pottery, painting, camping, museum, swimming, hiking",
+          "prediction": "Melanie has done various activities with her family including going out for dinner together, playing games",
+          "qa_id": "conv-26__qa38",
+          "token_f1": 0.0
+        },
+        {
+          "exact": false,
+          "gold": "Joining activist group, going to pride parades, participating in an art show, mentoring program",
+          "prediction": "Caroline is actively involved in the LGBTQ community by joining a new LGBTQ activist group and being",
+          "qa_id": "conv-26__qa39",
+          "token_f1": 0.258065
+        },
+        {
+          "exact": false,
+          "gold": "2",
+          "prediction": "twice",
+          "qa_id": "conv-26__qa40",
+          "token_f1": 0.0
+        },
+        {
+          "exact": false,
+          "gold": "The Tuesday before 20 July 2023",
+          "prediction": "last Tues.",
+          "qa_id": "conv-26__qa41",
+          "token_f1": 0.0
+        },
+        {
+          "exact": false,
+          "gold": "National park; she likes the outdoors",
+          "prediction": "A national park would likely be more interested in going to a national park.",
+          "qa_id": "conv-26__qa42",
+          "token_f1": 0.2
+        },
+        {
+          "exact": false,
+          "gold": "abstract art",
+          "prediction": "Caroline makes paintings.",
+          "qa_id": "conv-26__qa43",
+          "token_f1": 0.0
+        },
+        {
+          "exact": false,
+          "gold": "13 August",
+          "prediction": "Last night",
+          "qa_id": "conv-26__qa44",
+          "token_f1": 0.0
+        },
+        {
+          "exact": false,
+          "gold": "The Friday before 14 August 2023",
+          "prediction": "Last weekend",
+          "qa_id": "conv-26__qa45",
+          "token_f1": 0.0
+        },
+        {
+          "exact": false,
+          "gold": "Her mentors, family, and friends",
+          "prediction": "Melanie supports Caroline when she has a negative experience.",
+          "qa_id": "conv-26__qa47",
+          "token_f1": 0.0
+        },
+        {
+          "exact": false,
+          "gold": "bowls, cup",
+          "prediction": "Pottery",
+          "qa_id": "conv-26__qa48",
+          "token_f1": 0.0
+        },
+        {
+          "exact": false,
+          "gold": "2022",
+          "prediction": "D8:10",
+          "qa_id": "conv-26__qa49",
+          "token_f1": 0.0
+        },
+        {
+          "exact": true,
+          "gold": "Liberal",
+          "prediction": "Liberal",
+          "qa_id": "conv-26__qa50",
+          "token_f1": 1.0
+        },
+        {
+          "exact": false,
+          "gold": "Horse, sunset, sunrise",
+          "prediction": "Melanie has painted two paintings.",
+          "qa_id": "conv-26__qa51",
+          "token_f1": 0.0
+        }
+      ],
+      "token_f1": 0.076633
+    }
+  },
+  "memoryagentbench": {
+    "reason": "MEMORYCRAFT_SAMPLE_141MB_FULL_LOAD_EXCEEDED_HOST_MEMORY_BUDGET",
+    "status": "BLOCKED",
+    "with_context": {
+      "evaluated": 0,
+      "exact_match": null,
+      "token_f1": null
+    }
+  }
+}

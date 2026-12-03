@@ -1,0 +1,941 @@
+{
+ "aggregate_worker_hours": 1018.2932,
+ "milestone_1000": true,
+ "milestone_10000": false,
+ "mode": "ACTUAL",
+ "note": "sum of real process-alive hours across listed ACTUAL runs; no virtual clock; not model inference",
+ "runs": [
+  {
+   "aggregate_worker_hours": 995.3081,
+   "aggregate_worker_seconds": 3583109.1,
+   "complete": true,
+   "decisions": {
+    "ALLOW": 1000
+   },
+   "elapsed_s": 3601.568,
+   "host": {
+    "cpus": 8,
+    "hostname": "vultr",
+    "platform": "Linux-7.0.0-42-generic-x86_64-with-glibc2.43"
+   },
+   "latency_p50_ms": 10125.17,
+   "latency_p95_ms": 14193.84,
+   "memory": {
+    "available": false,
+    "engine": "AETHER-33",
+    "events": 0
+   },
+   "mode": "ACTUAL",
+   "note": "aggregate worker-hours are measured process-alive time, not model inference; no virtual clock",
+   "resources": {
+    "pss_bytes": 3359191040,
+    "rss_bytes": 16217567232,
+    "workers_measured": 1000
+   },
+   "run_id": "run-1794603545-1000",
+   "samples": [
+    {
+     "alive": 1000,
+     "at": "2026-11-13T21:00:53Z",
+     "decisions": {
+      "ALLOW": 1000
+     },
+     "pss_mb": 3872.0,
+     "tasks": {
+      "VERIFIED": 1000
+     },
+     "worker_hours_so_far": 25.0475
+    },
+    {
+     "alive": 1000,
+     "at": "2026-11-13T21:01:54Z",
+     "decisions": {
+      "ALLOW": 1000
+     },
+     "pss_mb": 3872.0,
+     "tasks": {
+      "VERIFIED": 1000
+     },
+     "worker_hours_so_far": 42.0189
+    },
+    {
+     "alive": 1000,
+     "at": "2026-11-13T21:02:55Z",
+     "decisions": {
+      "ALLOW": 1000
+     },
+     "pss_mb": 3871.3,
+     "tasks": {
+      "VERIFIED": 1000
+     },
+     "worker_hours_so_far": 58.9945
+    },
+    {
+     "alive": 1000,
+     "at": "2026-11-13T21:03:56Z",
+     "decisions": {
+      "ALLOW": 1000
+     },
+     "pss_mb": 3869.4,
+     "tasks": {
+      "VERIFIED": 1000
+     },
+     "worker_hours_so_far": 75.9733
+    },
+    {
+     "alive": 1000,
+     "at": "2026-11-13T21:04:58Z",
+     "decisions": {
+      "ALLOW": 1000
+     },
+     "pss_mb": 3869.4,
+     "tasks": {
+      "VERIFIED": 1000
+     },
+     "worker_hours_so_far": 92.9249
+    },
+    {
+     "alive": 1000,
+     "at": "2026-11-13T21:05:59Z",
+     "decisions": {
+      "ALLOW": 1000
+     },
+     "pss_mb": 3869.0,
+     "tasks": {
+      "BLOCKED": 10,
+      "VERIFIED": 1000
+     },
+     "worker_hours_so_far": 109.8822
+    },
+    {
+     "alive": 1000,
+     "at": "2026-11-13T21:07:00Z",
+     "decisions": {
+      "ALLOW": 1000
+     },
+     "pss_mb": 3869.4,
+     "tasks": {
+      "BLOCKED": 10,
+      "VERIFIED": 1000
+     },
+     "worker_hours_so_far": 126.8713
+    },
+    {
+     "alive": 1000,
+     "at": "2026-11-13T21:08:01Z",
+     "decisions": {
+      "ALLOW": 1000
+     },
+     "pss_mb": 3869.4,
+     "tasks": {
+      "BLOCKED": 10,
+      "VERIFIED": 1000
+     },
+     "worker_hours_so_far": 143.8586
+    },
+    {
+     "alive": 1000,
+     "at": "2026-11-13T21:09:02Z",
+     "decisions": {
+      "ALLOW": 1000
+     },
+     "pss_mb": 3869.3,
+     "tasks": {
+      "BLOCKED": 10,
+      "VERIFIED": 1000
+     },
+     "worker_hours_so_far": 160.8515
+    },
+    {
+     "alive": 1000,
+     "at": "2026-11-13T21:10:03Z",
+     "decisions": {
+      "ALLOW": 1000
+     },
+     "pss_mb": 3869.4,
+     "tasks": {
+      "BLOCKED": 10,
+      "VERIFIED": 1000
+     },
+     "worker_hours_so_far": 177.8313
+    },
+    {
+     "alive": 1000,
+     "at": "2026-11-13T21:11:04Z",
+     "decisions": {
+      "ALLOW": 1000
+     },
+     "pss_mb": 3869.3,
+     "tasks": {
+      "BLOCKED": 10,
+      "VERIFIED": 1000
+     },
+     "worker_hours_so_far": 194.7814
+    },
+    {
+     "alive": 1000,
+     "at": "2026-11-13T21:12:06Z",
+     "decisions": {
+      "ALLOW": 1000
+     },
+     "pss_mb": 3869.3,
+     "tasks": {
+      "BLOCKED": 10,
+      "VERIFIED": 1000
+     },
+     "worker_hours_so_far": 211.8468
+    },
+    {
+     "alive": 1000,
+     "at": "2026-11-13T21:13:07Z",
+     "decisions": {
+      "ALLOW": 1000
+     },
+     "pss_mb": 3869.3,
+     "tasks": {
+      "BLOCKED": 10,
+      "VERIFIED": 1000
+     },
+     "worker_hours_so_far": 228.7795
+    },
+    {
+     "alive": 1000,
+     "at": "2026-11-13T21:14:08Z",
+     "decisions": {
+      "ALLOW": 1000
+     },
+     "pss_mb": 3869.3,
+     "tasks": {
+      "BLOCKED": 10,
+      "VERIFIED": 1000
+     },
+     "worker_hours_so_far": 245.7773
+    },
+    {
+     "alive": 1000,
+     "at": "2026-11-13T21:15:09Z",
+     "decisions": {
+      "ALLOW": 1000
+     },
+     "pss_mb": 3869.3,
+     "tasks": {
+      "BLOCKED": 10,
+      "VERIFIED": 1000
+     },
+     "worker_hours_so_far": 262.8257
+    },
+    {
+     "alive": 1000,
+     "at": "2026-11-13T21:16:10Z",
+     "decisions": {
+      "ALLOW": 1000
+     },
+     "pss_mb": 3869.3,
+     "tasks": {
+      "BLOCKED": 10,
+      "VERIFIED": 1000
+     },
+     "worker_hours_so_far": 279.8219
+    },
+    {
+     "alive": 1000,
+     "at": "2026-11-13T21:17:11Z",
+     "decisions": {
+      "ALLOW": 1000
+     },
+     "pss_mb": 3869.3,
+     "tasks": {
+      "BLOCKED": 10,
+      "VERIFIED": 1000
+     },
+     "worker_hours_so_far": 296.7642
+    },
+    {
+     "alive": 1000,
+     "at": "2026-11-13T21:18:13Z",
+     "decisions": {
+      "ALLOW": 1000
+     },
+     "pss_mb": 3869.3,
+     "tasks": {
+      "BLOCKED": 10,
+      "VERIFIED": 1000
+     },
+     "worker_hours_so_far": 313.7557
+    },
+    {
+     "alive": 1000,
+     "at": "2026-11-13T21:19:15Z",
+     "decisions": {
+      "ALLOW": 1000
+     },
+     "pss_mb": 3567.3,
+     "tasks": {
+      "BLOCKED": 10,
+      "VERIFIED": 1000
+     },
+     "worker_hours_so_far": 331.1611
+    },
+    {
+     "alive": 1000,
+     "at": "2026-11-13T21:20:18Z",
+     "decisions": {
+      "ALLOW": 1000
+     },
+     "pss_mb": 3356.3,
+     "tasks": {
+      "BLOCKED": 10,
+      "VERIFIED": 1000
+     },
+     "worker_hours_so_far": 348.5826
+    },
+    {
+     "alive": 1000,
+     "at": "2026-11-13T21:21:20Z",
+     "decisions": {
+      "ALLOW": 1000
+     },
+     "pss_mb": 3353.1,
+     "tasks": {
+      "BLOCKED": 10,
+      "VERIFIED": 1000
+     },
+     "worker_hours_so_far": 365.9091
+    },
+    {
+     "alive": 1000,
+     "at": "2026-11-13T21:22:22Z",
+     "decisions": {
+      "ALLOW": 1000
+     },
+     "pss_mb": 3234.1,
+     "tasks": {
+      "BLOCKED": 10,
+      "VERIFIED": 1000
+     },
+     "worker_hours_so_far": 382.9942
+    },
+    {
+     "alive": 1000,
+     "at": "2026-11-13T21:23:24Z",
+     "decisions": {
+      "ALLOW": 1000
+     },
+     "pss_mb": 3203.5,
+     "tasks": {
+      "BLOCKED": 10,
+      "VERIFIED": 1000
+     },
+     "worker_hours_so_far": 400.181
+    },
+    {
+     "alive": 1000,
+     "at": "2026-11-13T21:24:26Z",
+     "decisions": {
+      "ALLOW": 1000
+     },
+     "pss_mb": 3203.6,
+     "tasks": {
+      "BLOCKED": 10,
+      "VERIFIED": 1000
+     },
+     "worker_hours_so_far": 417.3988
+    },
+    {
+     "alive": 1000,
+     "at": "2026-11-13T21:25:27Z",
+     "decisions": {
+      "ALLOW": 1000
+     },
+     "pss_mb": 3201.1,
+     "tasks": {
+      "BLOCKED": 10,
+      "VERIFIED": 1000
+     },
+     "worker_hours_so_far": 434.3749
+    },
+    {
+     "alive": 1000,
+     "at": "2026-11-13T21:26:28Z",
+     "decisions": {
+      "ALLOW": 1000
+     },
+     "pss_mb": 3203.6,
+     "tasks": {
+      "BLOCKED": 10,
+      "VERIFIED": 1000
+     },
+     "worker_hours_so_far": 451.3261
+    },
+    {
+     "alive": 1000,
+     "at": "2026-11-13T21:27:29Z",
+     "decisions": {
+      "ALLOW": 1000
+     },
+     "pss_mb": 3203.6,
+     "tasks": {
+      "BLOCKED": 10,
+      "VERIFIED": 1000
+     },
+     "worker_hours_so_far": 468.289
+    },
+    {
+     "alive": 1000,
+     "at": "2026-11-13T21:28:30Z",
+     "decisions": {
+      "ALLOW": 1000
+     },
+     "pss_mb": 3203.6,
+     "tasks": {
+      "BLOCKED": 10,
+      "VERIFIED": 1000
+     },
+     "worker_hours_so_far": 485.3346
+    },
+    {
+     "alive": 1000,
+     "at": "2026-11-13T21:29:31Z",
+     "decisions": {
+      "ALLOW": 1000
+     },
+     "pss_mb": 3203.6,
+     "tasks": {
+      "BLOCKED": 10,
+      "VERIFIED": 1000
+     },
+     "worker_hours_so_far": 502.2984
+    },
+    {
+     "alive": 1000,
+     "at": "2026-11-13T21:30:33Z",
+     "decisions": {
+      "ALLOW": 1000
+     },
+     "pss_mb": 3203.6,
+     "tasks": {
+      "BLOCKED": 10,
+      "VERIFIED": 1000
+     },
+     "worker_hours_so_far": 519.4054
+    },
+    {
+     "alive": 1000,
+     "at": "2026-11-13T21:31:34Z",
+     "decisions": {
+      "ALLOW": 1000
+     },
+     "pss_mb": 3203.6,
+     "tasks": {
+      "BLOCKED": 10,
+      "VERIFIED": 1000
+     },
+     "worker_hours_so_far": 536.4713
+    },
+    {
+     "alive": 1000,
+     "at": "2026-11-13T21:32:36Z",
+     "decisions": {
+      "ALLOW": 1000
+     },
+     "pss_mb": 3203.6,
+     "tasks": {
+      "BLOCKED": 10,
+      "VERIFIED": 1000
+     },
+     "worker_hours_so_far": 553.5044
+    },
+    {
+     "alive": 1000,
+     "at": "2026-11-13T21:33:37Z",
+     "decisions": {
+      "ALLOW": 1000
+     },
+     "pss_mb": 3203.6,
+     "tasks": {
+      "BLOCKED": 10,
+      "VERIFIED": 1000
+     },
+     "worker_hours_so_far": 570.5561
+    },
+    {
+     "alive": 1000,
+     "at": "2026-11-13T21:34:39Z",
+     "decisions": {
+      "ALLOW": 1000
+     },
+     "pss_mb": 3203.5,
+     "tasks": {
+      "BLOCKED": 10,
+      "VERIFIED": 1000
+     },
+     "worker_hours_so_far": 587.692
+    },
+    {
+     "alive": 1000,
+     "at": "2026-11-13T21:35:40Z",
+     "decisions": {
+      "ALLOW": 1000
+     },
+     "pss_mb": 3203.6,
+     "tasks": {
+      "BLOCKED": 10,
+      "VERIFIED": 1000
+     },
+     "worker_hours_so_far": 604.7028
+    },
+    {
+     "alive": 1000,
+     "at": "2026-11-13T21:36:41Z",
+     "decisions": {
+      "ALLOW": 1000
+     },
+     "pss_mb": 3203.5,
+     "tasks": {
+      "BLOCKED": 10,
+      "VERIFIED": 1000
+     },
+     "worker_hours_so_far": 621.6946
+    },
+    {
+     "alive": 1000,
+     "at": "2026-11-13T21:37:42Z",
+     "decisions": {
+      "ALLOW": 1000
+     },
+     "pss_mb": 3203.5,
+     "tasks": {
+      "BLOCKED": 10,
+      "VERIFIED": 1000
+     },
+     "worker_hours_so_far": 638.7175
+    },
+    {
+     "alive": 1000,
+     "at": "2026-11-13T21:38:44Z",
+     "decisions": {
+      "ALLOW": 1000
+     },
+     "pss_mb": 3203.6,
+     "tasks": {
+      "BLOCKED": 10,
+      "VERIFIED": 1000
+     },
+     "worker_hours_so_far": 655.7153
+    },
+    {
+     "alive": 1000,
+     "at": "2026-11-13T21:39:45Z",
+     "decisions": {
+      "ALLOW": 1000
+     },
+     "pss_mb": 3203.6,
+     "tasks": {
+      "BLOCKED": 10,
+      "VERIFIED": 1000
+     },
+     "worker_hours_so_far": 672.7531
+    },
+    {
+     "alive": 1000,
+     "at": "2026-11-13T21:40:46Z",
+     "decisions": {
+      "ALLOW": 1000
+     },
+     "pss_mb": 3203.6,
+     "tasks": {
+      "BLOCKED": 10,
+      "VERIFIED": 1000
+     },
+     "worker_hours_so_far": 689.7539
+    },
+    {
+     "alive": 1000,
+     "at": "2026-11-13T21:41:48Z",
+     "decisions": {
+      "ALLOW": 1000
+     },
+     "pss_mb": 3203.5,
+     "tasks": {
+      "BLOCKED": 10,
+      "VERIFIED": 1000
+     },
+     "worker_hours_so_far": 706.8111
+    },
+    {
+     "alive": 1000,
+     "at": "2026-11-13T21:42:49Z",
+     "decisions": {
+      "ALLOW": 1000
+     },
+     "pss_mb": 3203.5,
+     "tasks": {
+      "BLOCKED": 10,
+      "VERIFIED": 1000
+     },
+     "worker_hours_so_far": 723.8111
+    },
+    {
+     "alive": 1000,
+     "at": "2026-11-13T21:43:50Z",
+     "decisions": {
+      "ALLOW": 1000
+     },
+     "pss_mb": 3203.6,
+     "tasks": {
+      "BLOCKED": 10,
+      "VERIFIED": 1000
+     },
+     "worker_hours_so_far": 740.8457
+    },
+    {
+     "alive": 1000,
+     "at": "2026-11-13T21:44:51Z",
+     "decisions": {
+      "ALLOW": 1000
+     },
+     "pss_mb": 3203.5,
+     "tasks": {
+      "BLOCKED": 10,
+      "VERIFIED": 1000
+     },
+     "worker_hours_so_far": 757.8403
+    },
+    {
+     "alive": 1000,
+     "at": "2026-11-13T21:45:52Z",
+     "decisions": {
+      "ALLOW": 1000
+     },
+     "pss_mb": 3203.5,
+     "tasks": {
+      "BLOCKED": 10,
+      "VERIFIED": 1000
+     },
+     "worker_hours_so_far": 774.7863
+    },
+    {
+     "alive": 1000,
+     "at": "2026-11-13T21:46:53Z",
+     "decisions": {
+      "ALLOW": 1000
+     },
+     "pss_mb": 3203.6,
+     "tasks": {
+      "BLOCKED": 10,
+      "VERIFIED": 1000
+     },
+     "worker_hours_so_far": 791.7399
+    },
+    {
+     "alive": 1000,
+     "at": "2026-11-13T21:47:54Z",
+     "decisions": {
+      "ALLOW": 1000
+     },
+     "pss_mb": 3203.6,
+     "tasks": {
+      "BLOCKED": 10,
+      "VERIFIED": 1000
+     },
+     "worker_hours_so_far": 808.7091
+    },
+    {
+     "alive": 1000,
+     "at": "2026-11-13T21:48:56Z",
+     "decisions": {
+      "ALLOW": 1000
+     },
+     "pss_mb": 3203.6,
+     "tasks": {
+      "BLOCKED": 10,
+      "VERIFIED": 1000
+     },
+     "worker_hours_so_far": 825.6991
+    },
+    {
+     "alive": 1000,
+     "at": "2026-11-13T21:49:57Z",
+     "decisions": {
+      "ALLOW": 1000
+     },
+     "pss_mb": 3203.6,
+     "tasks": {
+      "BLOCKED": 10,
+      "VERIFIED": 1000
+     },
+     "worker_hours_so_far": 842.6641
+    },
+    {
+     "alive": 1000,
+     "at": "2026-11-13T21:50:58Z",
+     "decisions": {
+      "ALLOW": 1000
+     },
+     "pss_mb": 3203.6,
+     "tasks": {
+      "BLOCKED": 10,
+      "VERIFIED": 1000
+     },
+     "worker_hours_so_far": 859.682
+    },
+    {
+     "alive": 1000,
+     "at": "2026-11-13T21:51:59Z",
+     "decisions": {
+      "ALLOW": 1000
+     },
+     "pss_mb": 3203.6,
+     "tasks": {
+      "BLOCKED": 10,
+      "VERIFIED": 1000
+     },
+     "worker_hours_so_far": 876.6791
+    },
+    {
+     "alive": 1000,
+     "at": "2026-11-13T21:53:00Z",
+     "decisions": {
+      "ALLOW": 1000
+     },
+     "pss_mb": 3203.6,
+     "tasks": {
+      "BLOCKED": 10,
+      "VERIFIED": 1000
+     },
+     "worker_hours_so_far": 893.6781
+    },
+    {
+     "alive": 1000,
+     "at": "2026-11-13T21:54:02Z",
+     "decisions": {
+      "ALLOW": 1000
+     },
+     "pss_mb": 3203.6,
+     "tasks": {
+      "BLOCKED": 10,
+      "VERIFIED": 1000
+     },
+     "worker_hours_so_far": 910.7119
+    },
+    {
+     "alive": 1000,
+     "at": "2026-11-13T21:55:03Z",
+     "decisions": {
+      "ALLOW": 1000
+     },
+     "pss_mb": 3203.6,
+     "tasks": {
+      "BLOCKED": 10,
+      "VERIFIED": 1000
+     },
+     "worker_hours_so_far": 927.7654
+    },
+    {
+     "alive": 1000,
+     "at": "2026-11-13T21:56:04Z",
+     "decisions": {
+      "ALLOW": 1000
+     },
+     "pss_mb": 3203.6,
+     "tasks": {
+      "BLOCKED": 10,
+      "VERIFIED": 1000
+     },
+     "worker_hours_so_far": 944.7551
+    },
+    {
+     "alive": 1000,
+     "at": "2026-11-13T21:57:05Z",
+     "decisions": {
+      "ALLOW": 1000
+     },
+     "pss_mb": 3203.6,
+     "tasks": {
+      "BLOCKED": 10,
+      "VERIFIED": 1000
+     },
+     "worker_hours_so_far": 961.7431
+    },
+    {
+     "alive": 1000,
+     "at": "2026-11-13T21:58:06Z",
+     "decisions": {
+      "ALLOW": 1000
+     },
+     "pss_mb": 3203.6,
+     "tasks": {
+      "BLOCKED": 10,
+      "VERIFIED": 1000
+     },
+     "worker_hours_so_far": 978.6999
+    },
+    {
+     "alive": 1000,
+     "at": "2026-11-13T21:59:06Z",
+     "decisions": {
+      "ALLOW": 1000
+     },
+     "pss_mb": 3203.6,
+     "tasks": {
+      "BLOCKED": 10,
+      "VERIFIED": 1000
+     },
+     "worker_hours_so_far": 995.3004
+    }
+   ],
+   "schema": "cain68.endurance.campaign.v1",
+   "spawn_s": 47.483,
+   "started_at": "2026-11-13T20:59:05Z",
+   "stopped_at": "2026-11-13T21:59:06Z",
+   "task_states": {
+    "BLOCKED": 10,
+    "VERIFIED": 1000
+   },
+   "worker_states": {
+    "alive": 1000,
+    "busy": 0,
+    "fields": {
+     "biology": 84,
+     "chemistry": 83,
+     "climate": 83,
+     "economics": 83,
+     "education": 83,
+     "ethics": 83,
+     "law": 84,
+     "linguistics": 84,
+     "materials": 83,
+     "medicine": 83,
+     "physics": 83,
+     "security": 84
+    },
+    "idle": 1000,
+    "states": {
+     "IDLE": 1000
+    }
+   },
+   "workers_registered": 1000,
+   "workers_requested": 1000
+  },
+  {
+   "aggregate_worker_hours": 16.227,
+   "aggregate_worker_seconds": 58417.13,
+   "complete": true,
+   "decisions": {
+    "ALLOW": 500
+   },
+   "elapsed_s": 120.594,
+   "host": {
+    "cpus": 8,
+    "hostname": "vultr",
+    "platform": "Linux-7.0.0-42-generic-x86_64-with-glibc2.43"
+   },
+   "latency_p50_ms": 1384.52,
+   "latency_p95_ms": 1990.63,
+   "memory": {
+    "available": false,
+    "engine": "AETHER-33",
+    "events": 0
+   },
+   "mode": "ACTUAL",
+   "note": "aggregate worker-hours are measured process-alive time, not model inference; no virtual clock",
+   "resources": {
+    "pss_bytes": 2066604032,
+    "rss_bytes": 13815283712,
+    "workers_measured": 500
+   },
+   "run_id": "run-1794607173-500",
+   "samples": [
+    {
+     "alive": 500,
+     "at": "2026-11-13T22:00:16Z",
+     "decisions": {
+      "ALLOW": 500
+     },
+     "pss_mb": 1970.8,
+     "tasks": {
+      "VERIFIED": 500
+     },
+     "worker_hours_so_far": 5.3714
+    },
+    {
+     "alive": 500,
+     "at": "2026-11-13T22:00:46Z",
+     "decisions": {
+      "ALLOW": 500
+     },
+     "pss_mb": 1970.9,
+     "tasks": {
+      "VERIFIED": 500
+     },
+     "worker_hours_so_far": 9.6167
+    },
+    {
+     "alive": 500,
+     "at": "2026-11-13T22:01:17Z",
+     "decisions": {
+      "ALLOW": 500
+     },
+     "pss_mb": 1970.9,
+     "tasks": {
+      "VERIFIED": 500
+     },
+     "worker_hours_so_far": 13.8582
+    },
+    {
+     "alive": 500,
+     "at": "2026-11-13T22:01:34Z",
+     "decisions": {
+      "ALLOW": 500
+     },
+     "pss_mb": 1970.9,
+     "tasks": {
+      "VERIFIED": 500
+     },
+     "worker_hours_so_far": 16.226
+    }
+   ],
+   "schema": "cain68.endurance.campaign.v1",
+   "spawn_s": 11.827,
+   "started_at": "2026-11-13T21:59:33Z",
+   "stopped_at": "2026-11-13T22:01:34Z",
+   "task_states": {
+    "VERIFIED": 500
+   },
+   "worker_states": {
+    "alive": 500,
+    "busy": 0,
+    "fields": {
+     "biology": 42,
+     "chemistry": 41,
+     "climate": 42,
+     "economics": 42,
+     "education": 41,
+     "ethics": 41,
+     "law": 42,
+     "linguistics": 42,
+     "materials": 42,
+     "medicine": 42,
+     "physics": 41,
+     "security": 42
+    },
+    "idle": 500,
+    "states": {
+     "IDLE": 500
+    }
+   },
+   "workers_registered": 500,
+   "workers_requested": 500
+  },
+  {
+   "aggregate_worker_hours": 6.7581,
+   "elapsed_s": 44.039,
+   "mode": "ACTUAL",
+   "note": "E67 pre-fork fleet path; separate from the fabric campaign",
+   "run_id": "e67-fleet-endurance",
+   "tasks_failed": 0,
+   "tasks_ok": 1000,
+   "workers_registered": 1000
+  }
+ ]
+}

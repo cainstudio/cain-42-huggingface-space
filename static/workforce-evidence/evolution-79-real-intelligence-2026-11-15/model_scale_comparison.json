@@ -1,0 +1,81 @@
+{
+  "accuracy": 0.5,
+  "correct": 5,
+  "execution_class": "LOCAL_MODEL_INFERENCE",
+  "model": "Qwen/Qwen2.5-1.5B-Instruct",
+  "note": "Model-scale comparison; not a fair compute-matched comparison to the 0.5B ensemble.",
+  "rows": [
+    {
+      "correct": true,
+      "output": "16 * 7 - 39",
+      "task_id": "e79-0000",
+      "truth": 73,
+      "value": 73.0
+    },
+    {
+      "correct": false,
+      "output": "90",
+      "task_id": "e79-0001",
+      "truth": 13,
+      "value": 90.0
+    },
+    {
+      "correct": false,
+      "output": "4 - 2",
+      "task_id": "e79-0002",
+      "truth": 26,
+      "value": 2.0
+    },
+    {
+      "correct": false,
+      "output": "41",
+      "task_id": "e79-0003",
+      "truth": 25,
+      "value": 41.0
+    },
+    {
+      "correct": true,
+      "output": "15 * 9 - 24",
+      "task_id": "e79-0004",
+      "truth": 111,
+      "value": 111.0
+    },
+    {
+      "correct": true,
+      "output": "4 + 8 - 7",
+      "task_id": "e79-0005",
+      "truth": 5,
+      "value": 5.0
+    },
+    {
+      "correct": true,
+      "output": "17 * 2 - 22",
+      "task_id": "e79-0006",
+      "truth": 12,
+      "value": 12.0
+    },
+    {
+      "correct": false,
+      "output": "25 - (9 - 6)",
+      "task_id": "e79-0007",
+      "truth": 219,
+      "value": 22.0
+    },
+    {
+      "correct": false,
+      "output": "16 - 8",
+      "task_id": "e79-0008",
+      "truth": 40,
+      "value": 8.0
+    },
+    {
+      "correct": true,
+      "output": "7 * 8 - 18",
+      "task_id": "e79-0009",
+      "truth": 38,
+      "value": 38.0
+    }
+  ],
+  "schema": "cain2027.e79.model_scale_comparison.v1",
+  "tasks": 10
+}

@@ -1,0 +1,872 @@
+{
+  "arms": {
+    "four_expression_consensus": {
+      "accuracy": 0.4,
+      "completed": 20,
+      "completion_rate": 1.0,
+      "correct": 8,
+      "execution_class": "LOCAL_MODEL_INFERENCE + CONSENSUS + DETERMINISTIC_CALCULATOR",
+      "model_calls": 80,
+      "predictions": [
+        {
+          "arm": "four_expression_consensus",
+          "correct": false,
+          "evaluated": [
+            {
+              "agent": "agent-mathematics",
+              "reason": "VALID",
+              "value": -121.0
+            },
+            {
+              "agent": "agent-data",
+              "reason": "EVAL_FAILED:SyntaxError",
+              "value": null
+            },
+            {
+              "agent": "agent-software",
+              "reason": "EVAL_FAILED:SyntaxError",
+              "value": null
+            },
+            {
+              "agent": "agent-cyber",
+              "reason": "VALID",
+              "value": 121.0
+            }
+          ],
+          "prediction": -121.0,
+          "samples": [
+            "(29 - (25 * 6))",
+            "(25 * (1 - 0.4)",
+            "(6 * (29 - 25)) /",
+            "(25 * 6) - 29"
+          ],
+          "task_id": "e79-repl-0000"
+        },
+        {
+          "arm": "four_expression_consensus",
+          "correct": true,
+          "evaluated": [
+            {
+              "agent": "agent-mathematics",
+              "reason": "VALID",
+              "value": 328.0
+            },
+            {
+              "agent": "agent-data",
+              "reason": "EVAL_FAILED:SyntaxError",
+              "value": null
+            },
+            {
+              "agent": "agent-software",
+              "reason": "VALID",
+              "value": 468.0
+            },
+            {
+              "agent": "agent-cyber",
+              "reason": "VALID",
+              "value": 328.0
+            }
+          ],
+          "prediction": 328.0,
+          "samples": [
+            "(4 + (9 * 36))",
+            "(4 + (4 * 9) * 3",
+            "(4 + 9) * 36",
+            "(9*36+4)"
+          ],
+          "task_id": "e79-repl-0001"
+        },
+        {
+          "arm": "four_expression_consensus",
+          "correct": false,
+          "evaluated": [
+            {
+              "agent": "agent-mathematics",
+              "reason": "EVAL_FAILED:SyntaxError",
+              "value": null
+            },
+            {
+              "agent": "agent-data",
+              "reason": "VALID",
+              "value": -186.0
+            },
+            {
+              "agent": "agent-software",
+              "reason": "VALID",
+              "value": -1.0
+            },
+            {
+              "agent": "agent-cyber",
+              "reason": "EVAL_FAILED:SyntaxError",
+              "value": null
+            }
+          ],
+          "prediction": -186.0,
+          "samples": [
+            "(plates * colonies) - colonies",
+            "6 * (6-37) / 1",
+            "(6*6-37)",
+            "(6 * 6 - 37) * "
+          ],
+          "task_id": "e79-repl-0002"
+        },
+        {
+          "arm": "four_expression_consensus",
+          "correct": false,
+          "evaluated": [
+            {
+              "agent": "agent-mathematics",
+              "reason": "EVAL_FAILED:SyntaxError",
+              "value": null
+            },
+            {
+              "agent": "agent-data",
+              "reason": "VALID",
+              "value": 9.0
+            },
+            {
+              "agent": "agent-software",
+              "reason": "VALID",
+              "value": 57.0
+            },
+            {
+              "agent": "agent-cyber",
+              "reason": "VALID",
+              "value": 5.0
+            }
+          ],
+          "prediction": 9.0,
+          "samples": [
+            "(10 * 6) - (3 * ",
+            "9",
+            "(10 * 6) - 3",
+            "5"
+          ],
+          "task_id": "e79-repl-0003"
+        },
+        {
+          "arm": "four_expression_consensus",
+          "correct": false,
+          "evaluated": [
+            {
+              "agent": "agent-mathematics",
+              "reason": "VALID",
+              "value": 135.0
+            },
+            {
+              "agent": "agent-data",
+              "reason": "VALID",
+              "value": 135.0
+            },
+            {
+              "agent": "agent-software",
+              "reason": "EVAL_FAILED:SyntaxError",
+              "value": null
+            },
+            {
+              "agent": "agent-cyber",
+              "reason": "EVAL_FAILED:SyntaxError",
+              "value": null
+            }
+          ],
+          "prediction": 135.0,
+          "samples": [
+            "(12 + 33) * 3",
+            "(12 + 33) * 3",
+            "(12 * 3 + 33) *",
+            "(12 * 3 + 33) *"
+          ],
+          "task_id": "e79-repl-0004"
+        },
+        {
+          "arm": "four_expression_consensus",
+          "correct": false,
+          "evaluated": [
+            {
+              "agent": "agent-mathematics",
+              "reason": "EVAL_FAILED:SyntaxError",
+              "value": null
+            },
+            {
+              "agent": "agent-data",
+              "reason": "VALID",
+              "value": 40.0
+            },
+            {
+              "agent": "agent-software",
+              "reason": "VALID",
+              "value": 168.0
+            },
+            {
+              "agent": "agent-cyber",
+              "reason": "EVAL_FAILED:SyntaxError",
+              "value": null
+            }
+          ],
+          "prediction": 40.0,
+          "samples": [
+            "(3 * (12 + 11) +",
+            "40",
+            "(3 + 11) * 12",
+            "(3 * 12) + (3 + "
+          ],
+          "task_id": "e79-repl-0005"
+        },
+        {
+          "arm": "four_expression_consensus",
+          "correct": true,
+          "evaluated": [
+            {
+              "agent": "agent-mathematics",
+              "reason": "VALID",
+              "value": 176.0
+            },
+            {
+              "agent": "agent-data",
+              "reason": "VALID",
+              "value": 176.0
+            },
+            {
+              "agent": "agent-software",
+              "reason": "VALID",
+              "value": 159.0
+            },
+            {
+              "agent": "agent-cyber",
+              "reason": "VALID",
+              "value": 396.0
+            }
+          ],
+          "prediction": 176.0,
+          "samples": [
+            "(12 * 13) + 20",
+            "(12 * 13) + 20",
+            "159",
+            "(20 + 13) * 12"
+          ],
+          "task_id": "e79-repl-0006"
+        },
+        {
+          "arm": "four_expression_consensus",
+          "correct": true,
+          "evaluated": [
+            {
+              "agent": "agent-mathematics",
+              "reason": "VALID",
+              "value": 14.0
+            },
+            {
+              "agent": "agent-data",
+              "reason": "VALID",
+              "value": 53.0
+            },
+            {
+              "agent": "agent-software",
+              "reason": "EVAL_FAILED:SyntaxError",
+              "value": null
+            },
+            {
+              "agent": "agent-cyber",
+              "reason": "VALID",
+              "value": 53.0
+            }
+          ],
+          "prediction": 53.0,
+          "samples": [
+            "14",
+            "(5 * 17 - 32)",
+            "(17 * 5 - 32) /",
+            "(17 * 5 - 32)"
+          ],
+          "task_id": "e79-repl-0007"
+        },
+        {
+          "arm": "four_expression_consensus",
+          "correct": true,
+          "evaluated": [
+            {
+              "agent": "agent-mathematics",
+              "reason": "VALID",
+              "value": 39.0
+            },
+            {
+              "agent": "agent-data",
+              "reason": "EVAL_FAILED:SyntaxError",
+              "value": null
+            },
+            {
+              "agent": "agent-software",
+              "reason": "VALID",
+              "value": 82.0
+            },
+            {
+              "agent": "agent-cyber",
+              "reason": "VALID",
+              "value": 46.5
+            }
+          ],
+          "prediction": 39.0,
+          "samples": [
+            "6 * 11 - 27",
+            "(6 * (11 + 27)) /",
+            "(11*5) + 27",
+            "(11*6+27)/2"
+          ],
+          "task_id": "e79-repl-0008"
+        },
+        {
+          "arm": "four_expression_consensus",
+          "correct": false,
+          "evaluated": [
+            {
+              "agent": "agent-mathematics",
+              "reason": "VALID",
+              "value": 7.0
+            },
+            {
+              "agent": "agent-data",
+              "reason": "VALID",
+              "value": 56.0
+            },
+            {
+              "agent": "agent-software",
+              "reason": "VALID",
+              "value": 7.0
+            },
+            {
+              "agent": "agent-cyber",
+              "reason": "VALID",
+              "value": 8.0
+            }
+          ],
+          "prediction": 7.0,
+          "samples": [
+            "7",
+            "(8-1)*8",
+            "7",
+            "8"
+          ],
+          "task_id": "e79-repl-0009"
+        },
+        {
+          "arm": "four_expression_consensus",
+          "correct": true,
+          "evaluated": [
+            {
+              "agent": "agent-mathematics",
+              "reason": "VALID",
+              "value": 21.0
+            },
+            {
+              "agent": "agent-data",
+              "reason": "EVAL_FAILED:SyntaxError",
+              "value": null
+            },
+            {
+              "agent": "agent-software",
+              "reason": "EVAL_FAILED:SyntaxError",
+              "value": null
+            },
+            {
+              "agent": "agent-cyber",
+              "reason": "VALID",
+              "value": 21.0
+            }
+          ],
+          "prediction": 21.0,
+          "samples": [
+            "(6 * 10 - 39)",
+            "(6 * (10 - 39)) /",
+            "(6 * (10 - 3) + ",
+            "(6 * 10 - 39)"
+          ],
+          "task_id": "e79-repl-0010"
+        },
+        {
+          "arm": "four_expression_consensus",
+          "correct": false,
+          "evaluated": [
+            {
+              "agent": "agent-mathematics",
+              "reason": "VALID",
+              "value": 4.0
+            },
+            {
+              "agent": "agent-data",
+              "reason": "VALID",
+              "value": 4.0
+            },
+            {
+              "agent": "agent-software",
+              "reason": "VALID",
+              "value": 6.0
+            },
+            {
+              "agent": "agent-cyber",
+              "reason": "VALID",
+              "value": 5.0
+            }
+          ],
+          "prediction": 4.0,
+          "samples": [
+            "4",
+            "4",
+            "6",
+            "(2*3-1)"
+          ],
+          "task_id": "e79-repl-0011"
+        },
+        {
+          "arm": "four_expression_consensus",
+          "correct": false,
+          "evaluated": [
+            {
+              "agent": "agent-mathematics",
+              "reason": "VALID",
+              "value": -2.0
+            },
+            {
+              "agent": "agent-data",
+              "reason": "VALID",
+              "value": -5.0
+            },
+            {
+              "agent": "agent-software",
+              "reason": "VALID",
+              "value": 8.0
+            },
+            {
+              "agent": "agent-cyber",
+              "reason": "VALID",
+              "value": 10.0
+            }
+          ],
+          "prediction": -2.0,
+          "samples": [
+            "(6 - 7) * 2",
+            "(7 - (6 * 2)) * 1",
+            "8",
+            "(2*6 - 7) * 2"
+          ],
+          "task_id": "e79-repl-0012"
+        },
+        {
+          "arm": "four_expression_consensus",
+          "correct": false,
+          "evaluated": [
+            {
+              "agent": "agent-mathematics",
+              "reason": "EVAL_FAILED:SyntaxError",
+              "value": null
+            },
+            {
+              "agent": "agent-data",
+              "reason": "VALID",
+              "value": 45.0
+            },
+            {
+              "agent": "agent-software",
+              "reason": "VALID",
+              "value": 197.0
+            },
+            {
+              "agent": "agent-cyber",
+              "reason": "VALID",
+              "value": 261.0
+            }
+          ],
+          "prediction": 45.0,
+          "samples": [
+            "(21 * (9 + 8)) / ",
+            "45",
+            "(21*9 + 8)",
+            "(21 + 8) * 9"
+          ],
+          "task_id": "e79-repl-0013"
+        },
+        {
+          "arm": "four_expression_consensus",
+          "correct": true,
+          "evaluated": [
+            {
+              "agent": "agent-mathematics",
+              "reason": "VALID",
+              "value": 66.0
+            },
+            {
+              "agent": "agent-data",
+              "reason": "VALID",
+              "value": 175.0
+            },
+            {
+              "agent": "agent-software",
+              "reason": "VALID",
+              "value": 66.0
+            },
+            {
+              "agent": "agent-cyber",
+              "reason": "VALID",
+              "value": 159.0
+            }
+          ],
+          "prediction": 66.0,
+          "samples": [
+            "(10 + 7 * 8)",
+            "175",
+            "(10 + 7 * 8)",
+            "159"
+          ],
+          "task_id": "e79-repl-0014"
+        },
+        {
+          "arm": "four_expression_consensus",
+          "correct": true,
+          "evaluated": [
+            {
+              "agent": "agent-mathematics",
+              "reason": "VALID",
+              "value": 274.0
+            },
+            {
+              "agent": "agent-data",
+              "reason": "VALID",
+              "value": 274.0
+            },
+            {
+              "agent": "agent-software",
+              "reason": "VALID",
+              "value": 178.0
+            },
+            {
+              "agent": "agent-cyber",
+              "reason": "VALID",
+              "value": 274.0
+            }
+          ],
+          "prediction": 274.0,
+          "samples": [
+            "(20 * 12 + 34)",
+            "(12*20) + (34)",
+            "178",
+            "(20 * 12) + 34"
+          ],
+          "task_id": "e79-repl-0015"
+        },
+        {
+          "arm": "four_expression_consensus",
+          "correct": false,
+          "evaluated": [
+            {
+              "agent": "agent-mathematics",
+              "reason": "VALID",
+              "value": 9.0
+            },
+            {
+              "agent": "agent-data",
+              "reason": "EVAL_FAILED:SyntaxError",
+              "value": null
+            },
+            {
+              "agent": "agent-software",
+              "reason": "VALID",
+              "value": 9.0
+            },
+            {
+              "agent": "agent-cyber",
+              "reason": "EVAL_FAILED:SyntaxError",
+              "value": null
+            }
+          ],
+          "prediction": 9.0,
+          "samples": [
+            "9",
+            "(10 - 8) * 10 /",
+            "9",
+            "(9 * (10 - 8)) / "
+          ],
+          "task_id": "e79-repl-0016"
+        },
+        {
+          "arm": "four_expression_consensus",
+          "correct": false,
+          "evaluated": [
+            {
+              "agent": "agent-mathematics",
+              "reason": "EVAL_FAILED:SyntaxError",
+              "value": null
+            },
+            {
+              "agent": "agent-data",
+              "reason": "EVAL_FAILED:SyntaxError",
+              "value": null
+            },
+            {
+              "agent": "agent-software",
+              "reason": "VALID",
+              "value": 96.0
+            },
+            {
+              "agent": "agent-cyber",
+              "reason": "VALID",
+              "value": 7.466666666666667
+            }
+          ],
+          "prediction": 96.0,
+          "samples": [
+            "(15 * (15 // 4)) /",
+            "(15 - 4) * 28 /",
+            "(4 * (48 / 2))",
+            "4 * 28 / 15"
+          ],
+          "task_id": "e79-repl-0017"
+        },
+        {
+          "arm": "four_expression_consensus",
+          "correct": true,
+          "evaluated": [
+            {
+              "agent": "agent-mathematics",
+              "reason": "VALID",
+              "value": 71.0
+            },
+            {
+              "agent": "agent-data",
+              "reason": "VALID",
+              "value": 71.0
+            },
+            {
+              "agent": "agent-software",
+              "reason": "VALID",
+              "value": 71.0
+            },
+            {
+              "agent": "agent-cyber",
+              "reason": "VALID",
+              "value": 71.0
+            }
+          ],
+          "prediction": 71.0,
+          "samples": [
+            "(10 * 11 - 39)",
+            "(10 * 11) - 39",
+            "(10 * 11 - 39)",
+            "(10 * 11 - 39)"
+          ],
+          "task_id": "e79-repl-0018"
+        },
+        {
+          "arm": "four_expression_consensus",
+          "correct": false,
+          "evaluated": [
+            {
+              "agent": "agent-mathematics",
+              "reason": "VALID",
+              "value": 200.0
+            },
+            {
+              "agent": "agent-data",
+              "reason": "VALID",
+              "value": 504.0
+            },
+            {
+              "agent": "agent-software",
+              "reason": "VALID",
+              "value": 126.0
+            },
+            {
+              "agent": "agent-cyber",
+              "reason": "VALID",
+              "value": 504.0
+            }
+          ],
+          "prediction": 504.0,
+          "samples": [
+            "(18 * 9) + 38",
+            "(18 + 38) * 9",
+            "126",
+            "(18 + 38) * 9"
+          ],
+          "task_id": "e79-repl-0019"
+        }
+      ],
+      "tasks": 20,
+      "tokens": 8112,
+      "unsupported_or_unparsed": 0,
+      "wilson_95": [
+        0.2188,
+        0.6134
+      ]
+    },
+    "single_direct": {
+      "accuracy": 0.0,
+      "completed": 20,
+      "completion_rate": 1.0,
+      "correct": 0,
+      "execution_class": "LOCAL_MODEL_INFERENCE",
+      "model_calls": 20,
+      "predictions": [
+        {
+          "correct": false,
+          "prediction": 17.0,
+          "reason": "VALID",
+          "task_id": "e79-repl-0000",
+          "text": "17"
+        },
+        {
+          "correct": false,
+          "prediction": 102.0,
+          "reason": "VALID",
+          "task_id": "e79-repl-0001",
+          "text": "102"
+        },
+        {
+          "correct": false,
+          "prediction": 108.0,
+          "reason": "VALID",
+          "task_id": "e79-repl-0002",
+          "text": "108"
+        },
+        {
+          "correct": false,
+          "prediction": 24.0,
+          "reason": "VALID",
+          "task_id": "e79-repl-0003",
+          "text": "24"
+        },
+        {
+          "correct": false,
+          "prediction": 450.0,
+          "reason": "VALID",
+          "task_id": "e79-repl-0004",
+          "text": "450"
+        },
+        {
+          "correct": false,
+          "prediction": 54.0,
+          "reason": "VALID",
+          "task_id": "e79-repl-0005",
+          "text": "54"
+        },
+        {
+          "correct": false,
+          "prediction": 3584.0,
+          "reason": "VALID",
+          "task_id": "e79-repl-0006",
+          "text": "$3584"
+        },
+        {
+          "correct": false,
+          "prediction": 40.0,
+          "reason": "VALID",
+          "task_id": "e79-repl-0007",
+          "text": "40"
+        },
+        {
+          "correct": false,
+          "prediction": 84.0,
+          "reason": "VALID",
+          "task_id": "e79-repl-0008",
+          "text": "84"
+        },
+        {
+          "correct": false,
+          "prediction": 7.0,
+          "reason": "VALID",
+          "task_id": "e79-repl-0009",
+          "text": "7"
+        },
+        {
+          "correct": false,
+          "prediction": 24.0,
+          "reason": "VALID",
+          "task_id": "e79-repl-0010",
+          "text": "24"
+        },
+        {
+          "correct": false,
+          "prediction": 15.0,
+          "reason": "VALID",
+          "task_id": "e79-repl-0011",
+          "text": "15"
+        },
+        {
+          "correct": false,
+          "prediction": 15.0,
+          "reason": "VALID",
+          "task_id": "e79-repl-0012",
+          "text": "15"
+        },
+        {
+          "correct": false,
+          "prediction": 30.0,
+          "reason": "VALID",
+          "task_id": "e79-repl-0013",
+          "text": "30"
+        },
+        {
+          "correct": false,
+          "prediction": 952.0,
+          "reason": "VALID",
+          "task_id": "e79-repl-0014",
+          "text": "$952"
+        },
+        {
+          "correct": false,
+          "prediction": 56.0,
+          "reason": "VALID",
+          "task_id": "e79-repl-0015",
+          "text": "56"
+        },
+        {
+          "correct": false,
+          "prediction": 2.0,
+          "reason": "VALID",
+          "task_id": "e79-repl-0016",
+          "text": "2"
+        },
+        {
+          "correct": false,
+          "prediction": 30.0,
+          "reason": "VALID",
+          "task_id": "e79-repl-0017",
+          "text": "30"
+        },
+        {
+          "correct": false,
+          "prediction": 82.0,
+          "reason": "VALID",
+          "task_id": "e79-repl-0018",
+          "text": "82"
+        },
+        {
+          "correct": false,
+          "prediction": 204.0,
+          "reason": "VALID",
+          "task_id": "e79-repl-0019",
+          "text": "204"
+        }
+      ],
+      "tasks": 20,
+      "tokens": 1428,
+      "unsupported_or_unparsed": 0,
+      "wilson_95": [
+        0.0,
+        0.1611
+      ]
+    }
+  },
+  "grants_authority": false,
+  "raw_outputs_sha256": "a250c4193e837de38db806e2d9295157a11d4c3aa08c0296a7e251cc9e3a9a85",
+  "schema": "cain2027.e79.replication.v1",
+  "task_families": [
+    "cybersecurity",
+    "data_science",
+    "financial_analysis",
+    "infrastructure",
+    "mathematics",
+    "mission_planning",
+    "scientific_research",
+    "software_engineering"
+  ],
+  "tasks_total": 20
+}

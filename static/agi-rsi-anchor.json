@@ -1,0 +1,42 @@
+{
+ "schema": "cain42.hf.evidence_anchor.v1",
+ "entity": "FIRME AI CORPORATION",
+ "system": "CAIN-42",
+ "identity": "CAIN-42 is an AGI\u2013RSI research organism.",
+ "agi_status": "NOT ESTABLISHED",
+ "rsi_status": "EXPERIMENTAL",
+ "generated_at": "2026-11-22T01:51:47Z",
+ "key_id": "cain42-hf-evidence-anchor-2026-11-22",
+ "public_key_b64": "27+909P9hbuipe+RsLNnAQdApbPTrJEdiJAq2xwZ4ug=",
+ "files": [
+  {
+   "path": "agi-rsi-visuals.json",
+   "sha256": "bde15175a7a1472e3721229caf7ff6564d847fbfd9cc8f5a0ec6d87c3329c212",
+   "bytes": 7079
+  },
+  {
+   "path": "agi-rsi-lineage.json",
+   "sha256": "107284059e5de26b52f82ab2cc677f08b5511aa9ac0ffefb0d9d8358b100153e",
+   "bytes": 12299
+  },
+  {
+   "path": "verify_agi_rsi_anchor.py",
+   "sha256": "edd219976d82a62858a93ada31d3af7c749356fcf869258a11dc7f22ec478c51",
+   "bytes": 2565
+  }
+ ],
+ "dataset": {
+  "repo": "https://huggingface.co/datasets/vicentenoriega/cain-42-evidence",
+  "row_file": "data/experiment_rows.jsonl",
+  "rows_sha256": "c4a4f602d2a083578823d162765278368ed94236915c68b3ba53b454c1fa4ef1",
+  "rows": 58,
+  "verifier": "https://huggingface.co/datasets/vicentenoriega/cain-42-evidence/resolve/main/verify_dataset.py"
+ },
+ "verifier": "verify_agi_rsi_anchor.py",
+ "non_claims": [
+  "The signature proves the anchor bytes, not the truth of the claims.",
+  "AGI is NOT ESTABLISHED.",
+  "RSI is EXPERIMENTAL.",
+  "No independent external reproduction is claimed."
+ ]
+}

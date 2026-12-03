@@ -1,0 +1,76 @@
+{
+ "cross_field_verified": 7,
+ "determination": "COMPLETED",
+ "evidence_path": "/tmp/opencode/e68-a75-workforce/evidence",
+ "evidence_verified": true,
+ "fields": [
+  "code-proof",
+  "physical-lab",
+  "swarm-multiagent",
+  "memory-context",
+  "identity-authority",
+  "runtime-evidence",
+  "commerce-payments"
+ ],
+ "generated_at": "2026-11-13T21:14:22Z",
+ "mission_id": "msn-b44556c129",
+ "mission_state": "COMPLETED",
+ "note": "each SKU is a real Agentic 75 engine run; verification re-executes the same SKU in a different field",
+ "problems": [],
+ "schema": "cain68.agentic75.workforce.v1",
+ "skus": [
+  "CAIN-A75-001",
+  "CAIN-A75-002",
+  "CAIN-A75-005",
+  "CAIN-A75-014",
+  "CAIN-A75-017",
+  "CAIN-A75-018",
+  "CAIN-A75-022"
+ ],
+ "task_count": 14,
+ "tasks": [
+  {
+   "error": null,
+   "field": "code-proof",
+   "state": "VERIFIED",
+   "task_id": "a75-00"
+  },
+  {
+   "error": null,
+   "field": "physical-lab",
+   "state": "VERIFIED",
+   "task_id": "a75-01"
+  },
+  {
+   "error": null,
+   "field": "swarm-multiagent",
+   "state": "VERIFIED",
+   "task_id": "a75-02"
+  },
+  {
+   "error": null,
+   "field": "memory-context",
+   "state": "VERIFIED",
+   "task_id": "a75-03"
+  },
+  {
+   "error": null,
+   "field": "identity-authority",
+   "state": "VERIFIED",
+   "task_id": "a75-04"
+  },
+  {
+   "error": null,
+   "field": "runtime-evidence",
+   "state": "VERIFIED",
+   "task_id": "a75-05"
+  },
+  {
+   "error": null,
+   "field": "commerce-payments",
+   "state": "VERIFIED",
+   "task_id": "a75-06"
+  }
+ ],
+ "verified_count": 14
+}

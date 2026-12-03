@@ -1,0 +1,47 @@
+{
+  "branch_point": "67a0c74fc6ecb05f45f0fdf4b28f100767822ee0",
+  "e77_verifier": {
+    "passed_count": 27,
+    "total_checks": 27,
+    "verified": true
+  },
+  "e78_cloud": {
+    "attempts": 6,
+    "execution_class": "BLOCKED_BILLING",
+    "tasks_verified": 0
+  },
+  "e78_collective_verifier": {
+    "passed_count": 17,
+    "total_checks": 17,
+    "verified": true
+  },
+  "e78_endurance": {
+    "actual_elapsed_seconds": 3600.043,
+    "status": "COMPLETED",
+    "task_failures": 0,
+    "tasks_independently_verified": 3578
+  },
+  "e78_final_commit": "e2851428d2cd7ed9ae46f165e5d9b64c72632cf4",
+  "e78_lastmile": {
+    "checks_failed": 1,
+    "checks_total": 41,
+    "composite": 6.92,
+    "grade": "C+"
+  },
+  "e78_local_models": [
+    "Qwen/Qwen2.5-0.5B-Instruct",
+    "Qwen/Qwen2.5-1.5B-Instruct",
+    "HuggingFaceTB/SmolLM2-135M-Instruct"
+  ],
+  "e78_tests": {
+    "errors": 0,
+    "exit_ok": true,
+    "failures": 0,
+    "skipped": 0,
+    "source": "recorded_e78_acceptance",
+    "tests": 36
+  },
+  "grants_authority": false,
+  "preserved": true,
+  "schema": "cain2027.e79.phase0.v1"
+}

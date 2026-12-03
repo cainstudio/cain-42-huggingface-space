@@ -1,0 +1,91 @@
+{
+  "dataset": "openai/gsm8k test rows via Hugging Face datasets-server",
+  "four_consensus_accuracy": 0.0,
+  "note": "Small external probe, not a full GSM8K evaluation.",
+  "rows": [
+    {
+      "four_consensus": 32.0,
+      "four_correct": false,
+      "gold": 18.0,
+      "single": null,
+      "single_correct": false,
+      "task_id": "gsm8k-0"
+    },
+    {
+      "four_consensus": 8.0,
+      "four_correct": false,
+      "gold": 3.0,
+      "single": 4.0,
+      "single_correct": false,
+      "task_id": "gsm8k-1"
+    },
+    {
+      "four_consensus": null,
+      "four_correct": false,
+      "gold": 70000.0,
+      "single": null,
+      "single_correct": false,
+      "task_id": "gsm8k-2"
+    },
+    {
+      "four_consensus": 180.0,
+      "four_correct": false,
+      "gold": 540.0,
+      "single": 180.0,
+      "single_correct": false,
+      "task_id": "gsm8k-3"
+    },
+    {
+      "four_consensus": null,
+      "four_correct": false,
+      "gold": 20.0,
+      "single": null,
+      "single_correct": false,
+      "task_id": "gsm8k-4"
+    },
+    {
+      "four_consensus": 1.0,
+      "four_correct": false,
+      "gold": 64.0,
+      "single": null,
+      "single_correct": false,
+      "task_id": "gsm8k-5"
+    },
+    {
+      "four_consensus": 1.0,
+      "four_correct": false,
+      "gold": 260.0,
+      "single": null,
+      "single_correct": false,
+      "task_id": "gsm8k-6"
+    },
+    {
+      "four_consensus": 13.5,
+      "four_correct": false,
+      "gold": 160.0,
+      "single": null,
+      "single_correct": false,
+      "task_id": "gsm8k-7"
+    },
+    {
+      "four_consensus": 4.0,
+      "four_correct": false,
+      "gold": 45.0,
+      "single": null,
+      "single_correct": false,
+      "task_id": "gsm8k-8"
+    },
+    {
+      "four_consensus": 560.0,
+      "four_correct": false,
+      "gold": 460.0,
+      "single": null,
+      "single_correct": false,
+      "task_id": "gsm8k-9"
+    }
+  ],
+  "schema": "cain2027.e79.gsm8k_probe.v1",
+  "single_accuracy": 0.0,
+  "status": "PASS",
+  "tasks": 10
+}

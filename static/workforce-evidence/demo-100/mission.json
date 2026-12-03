@@ -1,0 +1,1173 @@
+{
+ "created_at": 1794604561.1705296,
+ "deadline": 1794690961.1705296,
+ "determination": "COMPLETED",
+ "escalations": 0,
+ "last_progress_at": 1794604565.618259,
+ "mission_id": "msn-77831d0d7a",
+ "principal": "operator",
+ "spec": {
+  "budget": {
+   "max_tasks": 110,
+   "max_workers": 110
+  },
+  "cross_field_verification": true,
+  "fields": [
+   "linguistics",
+   "security",
+   "biology",
+   "law",
+   "medicine",
+   "economics",
+   "materials",
+   "climate",
+   "education",
+   "ethics"
+  ],
+  "objective": "scale benchmark: 100 agents across 10 fields",
+  "tasks": [
+   {
+    "capability": "WORK",
+    "field": "linguistics",
+    "operation": "count_words",
+    "params": {
+     "text": "linguistics finding 0 governed evidence linguistics finding 1 governed evidence linguistics finding 2 governed evidence linguistics finding 3 governed evidence linguistics finding 4 governed evidence linguistics finding 5 governed evidence linguistics finding 6 governed evidence linguistics finding 7 governed evidence linguistics finding 8 governed evidence linguistics finding 9 governed evidence linguistics finding 10 governed evidence linguistics finding 11 governed evidence linguistics finding 12 governed evidence linguistics finding 13 governed evidence linguistics finding 14 governed evidence linguistics finding 15 governed evidence linguistics finding 16 governed evidence linguistics finding 17 governed evidence linguistics finding 18 governed evidence linguistics finding 19 governed evidence linguistics finding 20 governed evidence linguistics finding 21 governed evidence linguistics finding 22 governed evidence linguistics finding 23 governed evidence linguistics finding 24 governed evidence linguistics finding 25 governed evidence linguistics finding 26 governed evidence linguistics finding 27 governed evidence linguistics finding 28 governed evidence linguistics finding 29 governed evidence linguistics finding 30 governed evidence linguistics finding 31 governed evidence linguistics finding 32 governed evidence linguistics finding 33 governed evidence linguistics finding 34 governed evidence linguistics finding 35 governed evidence linguistics finding 36 governed evidence linguistics finding 37 governed evidence linguistics finding 38 governed evidence linguistics finding 39 governed evidence"
+    },
+    "task_id": "t00000",
+    "verify": "recompute",
+    "verify_cross_field": true
+   },
+   {
+    "capability": "WORK",
+    "field": "security",
+    "operation": "scan_text",
+    "params": {
+     "text": "TODO security review\npassword = example-1\neval(x)\nFIXME evidence"
+    },
+    "task_id": "t00001",
+    "verify": "recompute",
+    "verify_cross_field": true
+   },
+   {
+    "capability": "WORK",
+    "field": "biology",
+    "operation": "summarize_csv",
+    "params": {
+     "text": "name,value\nr0,0\nr1,3\nr2,6\nr3,9\nr4,12\nr5,15\nr6,18\nr7,21\nr8,24\nr9,27\nr10,30\nr11,33\nr12,36\nr13,39\nr14,42\nr15,45\nr16,48\nr17,51\nr18,54\nr19,57"
+    },
+    "task_id": "t00002",
+    "verify": "recompute",
+    "verify_cross_field": true
+   },
+   {
+    "capability": "WORK",
+    "field": "law",
+    "operation": "diff_lines",
+    "params": {
+     "after": "law draft v2 evidence",
+     "before": "law draft v1"
+    },
+    "task_id": "t00003",
+    "verify": "recompute",
+    "verify_cross_field": true
+   },
+   {
+    "capability": "WORK",
+    "field": "medicine",
+    "operation": "count_words",
+    "params": {
+     "text": "medicine finding 0 governed evidence medicine finding 1 governed evidence medicine finding 2 governed evidence medicine finding 3 governed evidence medicine finding 4 governed evidence medicine finding 5 governed evidence medicine finding 6 governed evidence medicine finding 7 governed evidence medicine finding 8 governed evidence medicine finding 9 governed evidence medicine finding 10 governed evidence medicine finding 11 governed evidence medicine finding 12 governed evidence medicine finding 13 governed evidence medicine finding 14 governed evidence medicine finding 15 governed evidence medicine finding 16 governed evidence medicine finding 17 governed evidence medicine finding 18 governed evidence medicine finding 19 governed evidence medicine finding 20 governed evidence medicine finding 21 governed evidence medicine finding 22 governed evidence medicine finding 23 governed evidence medicine finding 24 governed evidence medicine finding 25 governed evidence medicine finding 26 governed evidence medicine finding 27 governed evidence medicine finding 28 governed evidence medicine finding 29 governed evidence medicine finding 30 governed evidence medicine finding 31 governed evidence medicine finding 32 governed evidence medicine finding 33 governed evidence medicine finding 34 governed evidence medicine finding 35 governed evidence medicine finding 36 governed evidence medicine finding 37 governed evidence medicine finding 38 governed evidence medicine finding 39 governed evidence"
+    },
+    "task_id": "t00004",
+    "verify": "recompute",
+    "verify_cross_field": true
+   },
+   {
+    "capability": "WORK",
+    "field": "economics",
+    "operation": "scan_text",
+    "params": {
+     "text": "TODO economics review\npassword = example-5\neval(x)\nFIXME evidence"
+    },
+    "task_id": "t00005",
+    "verify": "recompute",
+    "verify_cross_field": true
+   },
+   {
+    "capability": "WORK",
+    "field": "materials",
+    "operation": "summarize_csv",
+    "params": {
+     "text": "name,value\nr0,0\nr1,7\nr2,14\nr3,21\nr4,28\nr5,35\nr6,42\nr7,49\nr8,56\nr9,63\nr10,70\nr11,77\nr12,84\nr13,91\nr14,98\nr15,105\nr16,112\nr17,119\nr18,126\nr19,133"
+    },
+    "task_id": "t00006",
+    "verify": "recompute",
+    "verify_cross_field": true
+   },
+   {
+    "capability": "WORK",
+    "field": "climate",
+    "operation": "diff_lines",
+    "params": {
+     "after": "climate draft v2 evidence",
+     "before": "climate draft v1"
+    },
+    "task_id": "t00007",
+    "verify": "recompute",
+    "verify_cross_field": true
+   },
+   {
+    "capability": "WORK",
+    "field": "education",
+    "operation": "count_words",
+    "params": {
+     "text": "education finding 0 governed evidence education finding 1 governed evidence education finding 2 governed evidence education finding 3 governed evidence education finding 4 governed evidence education finding 5 governed evidence education finding 6 governed evidence education finding 7 governed evidence education finding 8 governed evidence education finding 9 governed evidence education finding 10 governed evidence education finding 11 governed evidence education finding 12 governed evidence education finding 13 governed evidence education finding 14 governed evidence education finding 15 governed evidence education finding 16 governed evidence education finding 17 governed evidence education finding 18 governed evidence education finding 19 governed evidence education finding 20 governed evidence education finding 21 governed evidence education finding 22 governed evidence education finding 23 governed evidence education finding 24 governed evidence education finding 25 governed evidence education finding 26 governed evidence education finding 27 governed evidence education finding 28 governed evidence education finding 29 governed evidence education finding 30 governed evidence education finding 31 governed evidence education finding 32 governed evidence education finding 33 governed evidence education finding 34 governed evidence education finding 35 governed evidence education finding 36 governed evidence education finding 37 governed evidence education finding 38 governed evidence education finding 39 governed evidence"
+    },
+    "task_id": "t00008",
+    "verify": "recompute",
+    "verify_cross_field": true
+   },
+   {
+    "capability": "WORK",
+    "field": "ethics",
+    "operation": "scan_text",
+    "params": {
+     "text": "TODO ethics review\npassword = example-9\neval(x)\nFIXME evidence"
+    },
+    "task_id": "t00009",
+    "verify": "recompute",
+    "verify_cross_field": true
+   },
+   {
+    "capability": "WORK",
+    "field": "linguistics",
+    "operation": "summarize_csv",
+    "params": {
+     "text": "name,value\nr0,0\nr1,4\nr2,8\nr3,12\nr4,16\nr5,20\nr6,24\nr7,28\nr8,32\nr9,36\nr10,40\nr11,44\nr12,48\nr13,52\nr14,56\nr15,60\nr16,64\nr17,68\nr18,72\nr19,76"
+    },
+    "task_id": "t00010",
+    "verify": "recompute",
+    "verify_cross_field": true
+   },
+   {
+    "capability": "WORK",
+    "field": "security",
+    "operation": "diff_lines",
+    "params": {
+     "after": "security draft v2 evidence",
+     "before": "security draft v1"
+    },
+    "task_id": "t00011",
+    "verify": "recompute",
+    "verify_cross_field": true
+   },
+   {
+    "capability": "WORK",
+    "field": "biology",
+    "operation": "count_words",
+    "params": {
+     "text": "biology finding 0 governed evidence biology finding 1 governed evidence biology finding 2 governed evidence biology finding 3 governed evidence biology finding 4 governed evidence biology finding 5 governed evidence biology finding 6 governed evidence biology finding 7 governed evidence biology finding 8 governed evidence biology finding 9 governed evidence biology finding 10 governed evidence biology finding 11 governed evidence biology finding 12 governed evidence biology finding 13 governed evidence biology finding 14 governed evidence biology finding 15 governed evidence biology finding 16 governed evidence biology finding 17 governed evidence biology finding 18 governed evidence biology finding 19 governed evidence biology finding 20 governed evidence biology finding 21 governed evidence biology finding 22 governed evidence biology finding 23 governed evidence biology finding 24 governed evidence biology finding 25 governed evidence biology finding 26 governed evidence biology finding 27 governed evidence biology finding 28 governed evidence biology finding 29 governed evidence biology finding 30 governed evidence biology finding 31 governed evidence biology finding 32 governed evidence biology finding 33 governed evidence biology finding 34 governed evidence biology finding 35 governed evidence biology finding 36 governed evidence biology finding 37 governed evidence biology finding 38 governed evidence biology finding 39 governed evidence"
+    },
+    "task_id": "t00012",
+    "verify": "recompute",
+    "verify_cross_field": true
+   },
+   {
+    "capability": "WORK",
+    "field": "law",
+    "operation": "scan_text",
+    "params": {
+     "text": "TODO law review\npassword = example-13\neval(x)\nFIXME evidence"
+    },
+    "task_id": "t00013",
+    "verify": "recompute",
+    "verify_cross_field": true
+   },
+   {
+    "capability": "WORK",
+    "field": "medicine",
+    "operation": "summarize_csv",
+    "params": {
+     "text": "name,value\nr0,0\nr1,1\nr2,2\nr3,3\nr4,4\nr5,5\nr6,6\nr7,7\nr8,8\nr9,9\nr10,10\nr11,11\nr12,12\nr13,13\nr14,14\nr15,15\nr16,16\nr17,17\nr18,18\nr19,19"
+    },
+    "task_id": "t00014",
+    "verify": "recompute",
+    "verify_cross_field": true
+   },
+   {
+    "capability": "WORK",
+    "field": "economics",
+    "operation": "diff_lines",
+    "params": {
+     "after": "economics draft v2 evidence",
+     "before": "economics draft v1"
+    },
+    "task_id": "t00015",
+    "verify": "recompute",
+    "verify_cross_field": true
+   },
+   {
+    "capability": "WORK",
+    "field": "materials",
+    "operation": "count_words",
+    "params": {
+     "text": "materials finding 0 governed evidence materials finding 1 governed evidence materials finding 2 governed evidence materials finding 3 governed evidence materials finding 4 governed evidence materials finding 5 governed evidence materials finding 6 governed evidence materials finding 7 governed evidence materials finding 8 governed evidence materials finding 9 governed evidence materials finding 10 governed evidence materials finding 11 governed evidence materials finding 12 governed evidence materials finding 13 governed evidence materials finding 14 governed evidence materials finding 15 governed evidence materials finding 16 governed evidence materials finding 17 governed evidence materials finding 18 governed evidence materials finding 19 governed evidence materials finding 20 governed evidence materials finding 21 governed evidence materials finding 22 governed evidence materials finding 23 governed evidence materials finding 24 governed evidence materials finding 25 governed evidence materials finding 26 governed evidence materials finding 27 governed evidence materials finding 28 governed evidence materials finding 29 governed evidence materials finding 30 governed evidence materials finding 31 governed evidence materials finding 32 governed evidence materials finding 33 governed evidence materials finding 34 governed evidence materials finding 35 governed evidence materials finding 36 governed evidence materials finding 37 governed evidence materials finding 38 governed evidence materials finding 39 governed evidence"
+    },
+    "task_id": "t00016",
+    "verify": "recompute",
+    "verify_cross_field": true
+   },
+   {
+    "capability": "WORK",
+    "field": "climate",
+    "operation": "scan_text",
+    "params": {
+     "text": "TODO climate review\npassword = example-17\neval(x)\nFIXME evidence"
+    },
+    "task_id": "t00017",
+    "verify": "recompute",
+    "verify_cross_field": true
+   },
+   {
+    "capability": "WORK",
+    "field": "education",
+    "operation": "summarize_csv",
+    "params": {
+     "text": "name,value\nr0,0\nr1,5\nr2,10\nr3,15\nr4,20\nr5,25\nr6,30\nr7,35\nr8,40\nr9,45\nr10,50\nr11,55\nr12,60\nr13,65\nr14,70\nr15,75\nr16,80\nr17,85\nr18,90\nr19,95"
+    },
+    "task_id": "t00018",
+    "verify": "recompute",
+    "verify_cross_field": true
+   },
+   {
+    "capability": "WORK",
+    "field": "ethics",
+    "operation": "diff_lines",
+    "params": {
+     "after": "ethics draft v2 evidence",
+     "before": "ethics draft v1"
+    },
+    "task_id": "t00019",
+    "verify": "recompute",
+    "verify_cross_field": true
+   },
+   {
+    "capability": "WORK",
+    "field": "linguistics",
+    "operation": "count_words",
+    "params": {
+     "text": "linguistics finding 0 governed evidence linguistics finding 1 governed evidence linguistics finding 2 governed evidence linguistics finding 3 governed evidence linguistics finding 4 governed evidence linguistics finding 5 governed evidence linguistics finding 6 governed evidence linguistics finding 7 governed evidence linguistics finding 8 governed evidence linguistics finding 9 governed evidence linguistics finding 10 governed evidence linguistics finding 11 governed evidence linguistics finding 12 governed evidence linguistics finding 13 governed evidence linguistics finding 14 governed evidence linguistics finding 15 governed evidence linguistics finding 16 governed evidence linguistics finding 17 governed evidence linguistics finding 18 governed evidence linguistics finding 19 governed evidence linguistics finding 20 governed evidence linguistics finding 21 governed evidence linguistics finding 22 governed evidence linguistics finding 23 governed evidence linguistics finding 24 governed evidence linguistics finding 25 governed evidence linguistics finding 26 governed evidence linguistics finding 27 governed evidence linguistics finding 28 governed evidence linguistics finding 29 governed evidence linguistics finding 30 governed evidence linguistics finding 31 governed evidence linguistics finding 32 governed evidence linguistics finding 33 governed evidence linguistics finding 34 governed evidence linguistics finding 35 governed evidence linguistics finding 36 governed evidence linguistics finding 37 governed evidence linguistics finding 38 governed evidence linguistics finding 39 governed evidence"
+    },
+    "task_id": "t00020",
+    "verify": "recompute",
+    "verify_cross_field": true
+   },
+   {
+    "capability": "WORK",
+    "field": "security",
+    "operation": "scan_text",
+    "params": {
+     "text": "TODO security review\npassword = example-21\neval(x)\nFIXME evidence"
+    },
+    "task_id": "t00021",
+    "verify": "recompute",
+    "verify_cross_field": true
+   },
+   {
+    "capability": "WORK",
+    "field": "biology",
+    "operation": "summarize_csv",
+    "params": {
+     "text": "name,value\nr0,0\nr1,2\nr2,4\nr3,6\nr4,8\nr5,10\nr6,12\nr7,14\nr8,16\nr9,18\nr10,20\nr11,22\nr12,24\nr13,26\nr14,28\nr15,30\nr16,32\nr17,34\nr18,36\nr19,38"
+    },
+    "task_id": "t00022",
+    "verify": "recompute",
+    "verify_cross_field": true
+   },
+   {
+    "capability": "WORK",
+    "field": "law",
+    "operation": "diff_lines",
+    "params": {
+     "after": "law draft v2 evidence",
+     "before": "law draft v1"
+    },
+    "task_id": "t00023",
+    "verify": "recompute",
+    "verify_cross_field": true
+   },
+   {
+    "capability": "WORK",
+    "field": "medicine",
+    "operation": "count_words",
+    "params": {
+     "text": "medicine finding 0 governed evidence medicine finding 1 governed evidence medicine finding 2 governed evidence medicine finding 3 governed evidence medicine finding 4 governed evidence medicine finding 5 governed evidence medicine finding 6 governed evidence medicine finding 7 governed evidence medicine finding 8 governed evidence medicine finding 9 governed evidence medicine finding 10 governed evidence medicine finding 11 governed evidence medicine finding 12 governed evidence medicine finding 13 governed evidence medicine finding 14 governed evidence medicine finding 15 governed evidence medicine finding 16 governed evidence medicine finding 17 governed evidence medicine finding 18 governed evidence medicine finding 19 governed evidence medicine finding 20 governed evidence medicine finding 21 governed evidence medicine finding 22 governed evidence medicine finding 23 governed evidence medicine finding 24 governed evidence medicine finding 25 governed evidence medicine finding 26 governed evidence medicine finding 27 governed evidence medicine finding 28 governed evidence medicine finding 29 governed evidence medicine finding 30 governed evidence medicine finding 31 governed evidence medicine finding 32 governed evidence medicine finding 33 governed evidence medicine finding 34 governed evidence medicine finding 35 governed evidence medicine finding 36 governed evidence medicine finding 37 governed evidence medicine finding 38 governed evidence medicine finding 39 governed evidence"
+    },
+    "task_id": "t00024",
+    "verify": "recompute",
+    "verify_cross_field": true
+   },
+   {
+    "capability": "WORK",
+    "field": "economics",
+    "operation": "scan_text",
+    "params": {
+     "text": "TODO economics review\npassword = example-25\neval(x)\nFIXME evidence"
+    },
+    "task_id": "t00025",
+    "verify": "recompute",
+    "verify_cross_field": true
+   },
+   {
+    "capability": "WORK",
+    "field": "materials",
+    "operation": "summarize_csv",
+    "params": {
+     "text": "name,value\nr0,0\nr1,6\nr2,12\nr3,18\nr4,24\nr5,30\nr6,36\nr7,42\nr8,48\nr9,54\nr10,60\nr11,66\nr12,72\nr13,78\nr14,84\nr15,90\nr16,96\nr17,102\nr18,108\nr19,114"
+    },
+    "task_id": "t00026",
+    "verify": "recompute",
+    "verify_cross_field": true
+   },
+   {
+    "capability": "WORK",
+    "field": "climate",
+    "operation": "diff_lines",
+    "params": {
+     "after": "climate draft v2 evidence",
+     "before": "climate draft v1"
+    },
+    "task_id": "t00027",
+    "verify": "recompute",
+    "verify_cross_field": true
+   },
+   {
+    "capability": "WORK",
+    "field": "education",
+    "operation": "count_words",
+    "params": {
+     "text": "education finding 0 governed evidence education finding 1 governed evidence education finding 2 governed evidence education finding 3 governed evidence education finding 4 governed evidence education finding 5 governed evidence education finding 6 governed evidence education finding 7 governed evidence education finding 8 governed evidence education finding 9 governed evidence education finding 10 governed evidence education finding 11 governed evidence education finding 12 governed evidence education finding 13 governed evidence education finding 14 governed evidence education finding 15 governed evidence education finding 16 governed evidence education finding 17 governed evidence education finding 18 governed evidence education finding 19 governed evidence education finding 20 governed evidence education finding 21 governed evidence education finding 22 governed evidence education finding 23 governed evidence education finding 24 governed evidence education finding 25 governed evidence education finding 26 governed evidence education finding 27 governed evidence education finding 28 governed evidence education finding 29 governed evidence education finding 30 governed evidence education finding 31 governed evidence education finding 32 governed evidence education finding 33 governed evidence education finding 34 governed evidence education finding 35 governed evidence education finding 36 governed evidence education finding 37 governed evidence education finding 38 governed evidence education finding 39 governed evidence"
+    },
+    "task_id": "t00028",
+    "verify": "recompute",
+    "verify_cross_field": true
+   },
+   {
+    "capability": "WORK",
+    "field": "ethics",
+    "operation": "scan_text",
+    "params": {
+     "text": "TODO ethics review\npassword = example-29\neval(x)\nFIXME evidence"
+    },
+    "task_id": "t00029",
+    "verify": "recompute",
+    "verify_cross_field": true
+   },
+   {
+    "capability": "WORK",
+    "field": "linguistics",
+    "operation": "summarize_csv",
+    "params": {
+     "text": "name,value\nr0,0\nr1,3\nr2,6\nr3,9\nr4,12\nr5,15\nr6,18\nr7,21\nr8,24\nr9,27\nr10,30\nr11,33\nr12,36\nr13,39\nr14,42\nr15,45\nr16,48\nr17,51\nr18,54\nr19,57"
+    },
+    "task_id": "t00030",
+    "verify": "recompute",
+    "verify_cross_field": true
+   },
+   {
+    "capability": "WORK",
+    "field": "security",
+    "operation": "diff_lines",
+    "params": {
+     "after": "security draft v2 evidence",
+     "before": "security draft v1"
+    },
+    "task_id": "t00031",
+    "verify": "recompute",
+    "verify_cross_field": true
+   },
+   {
+    "capability": "WORK",
+    "field": "biology",
+    "operation": "count_words",
+    "params": {
+     "text": "biology finding 0 governed evidence biology finding 1 governed evidence biology finding 2 governed evidence biology finding 3 governed evidence biology finding 4 governed evidence biology finding 5 governed evidence biology finding 6 governed evidence biology finding 7 governed evidence biology finding 8 governed evidence biology finding 9 governed evidence biology finding 10 governed evidence biology finding 11 governed evidence biology finding 12 governed evidence biology finding 13 governed evidence biology finding 14 governed evidence biology finding 15 governed evidence biology finding 16 governed evidence biology finding 17 governed evidence biology finding 18 governed evidence biology finding 19 governed evidence biology finding 20 governed evidence biology finding 21 governed evidence biology finding 22 governed evidence biology finding 23 governed evidence biology finding 24 governed evidence biology finding 25 governed evidence biology finding 26 governed evidence biology finding 27 governed evidence biology finding 28 governed evidence biology finding 29 governed evidence biology finding 30 governed evidence biology finding 31 governed evidence biology finding 32 governed evidence biology finding 33 governed evidence biology finding 34 governed evidence biology finding 35 governed evidence biology finding 36 governed evidence biology finding 37 governed evidence biology finding 38 governed evidence biology finding 39 governed evidence"
+    },
+    "task_id": "t00032",
+    "verify": "recompute",
+    "verify_cross_field": true
+   },
+   {
+    "capability": "WORK",
+    "field": "law",
+    "operation": "scan_text",
+    "params": {
+     "text": "TODO law review\npassword = example-33\neval(x)\nFIXME evidence"
+    },
+    "task_id": "t00033",
+    "verify": "recompute",
+    "verify_cross_field": true
+   },
+   {
+    "capability": "WORK",
+    "field": "medicine",
+    "operation": "summarize_csv",
+    "params": {
+     "text": "name,value\nr0,0\nr1,7\nr2,14\nr3,21\nr4,28\nr5,35\nr6,42\nr7,49\nr8,56\nr9,63\nr10,70\nr11,77\nr12,84\nr13,91\nr14,98\nr15,105\nr16,112\nr17,119\nr18,126\nr19,133"
+    },
+    "task_id": "t00034",
+    "verify": "recompute",
+    "verify_cross_field": true
+   },
+   {
+    "capability": "WORK",
+    "field": "economics",
+    "operation": "diff_lines",
+    "params": {
+     "after": "economics draft v2 evidence",
+     "before": "economics draft v1"
+    },
+    "task_id": "t00035",
+    "verify": "recompute",
+    "verify_cross_field": true
+   },
+   {
+    "capability": "WORK",
+    "field": "materials",
+    "operation": "count_words",
+    "params": {
+     "text": "materials finding 0 governed evidence materials finding 1 governed evidence materials finding 2 governed evidence materials finding 3 governed evidence materials finding 4 governed evidence materials finding 5 governed evidence materials finding 6 governed evidence materials finding 7 governed evidence materials finding 8 governed evidence materials finding 9 governed evidence materials finding 10 governed evidence materials finding 11 governed evidence materials finding 12 governed evidence materials finding 13 governed evidence materials finding 14 governed evidence materials finding 15 governed evidence materials finding 16 governed evidence materials finding 17 governed evidence materials finding 18 governed evidence materials finding 19 governed evidence materials finding 20 governed evidence materials finding 21 governed evidence materials finding 22 governed evidence materials finding 23 governed evidence materials finding 24 governed evidence materials finding 25 governed evidence materials finding 26 governed evidence materials finding 27 governed evidence materials finding 28 governed evidence materials finding 29 governed evidence materials finding 30 governed evidence materials finding 31 governed evidence materials finding 32 governed evidence materials finding 33 governed evidence materials finding 34 governed evidence materials finding 35 governed evidence materials finding 36 governed evidence materials finding 37 governed evidence materials finding 38 governed evidence materials finding 39 governed evidence"
+    },
+    "task_id": "t00036",
+    "verify": "recompute",
+    "verify_cross_field": true
+   },
+   {
+    "capability": "WORK",
+    "field": "climate",
+    "operation": "scan_text",
+    "params": {
+     "text": "TODO climate review\npassword = example-37\neval(x)\nFIXME evidence"
+    },
+    "task_id": "t00037",
+    "verify": "recompute",
+    "verify_cross_field": true
+   },
+   {
+    "capability": "WORK",
+    "field": "education",
+    "operation": "summarize_csv",
+    "params": {
+     "text": "name,value\nr0,0\nr1,4\nr2,8\nr3,12\nr4,16\nr5,20\nr6,24\nr7,28\nr8,32\nr9,36\nr10,40\nr11,44\nr12,48\nr13,52\nr14,56\nr15,60\nr16,64\nr17,68\nr18,72\nr19,76"
+    },
+    "task_id": "t00038",
+    "verify": "recompute",
+    "verify_cross_field": true
+   },
+   {
+    "capability": "WORK",
+    "field": "ethics",
+    "operation": "diff_lines",
+    "params": {
+     "after": "ethics draft v2 evidence",
+     "before": "ethics draft v1"
+    },
+    "task_id": "t00039",
+    "verify": "recompute",
+    "verify_cross_field": true
+   },
+   {
+    "capability": "WORK",
+    "field": "linguistics",
+    "operation": "count_words",
+    "params": {
+     "text": "linguistics finding 0 governed evidence linguistics finding 1 governed evidence linguistics finding 2 governed evidence linguistics finding 3 governed evidence linguistics finding 4 governed evidence linguistics finding 5 governed evidence linguistics finding 6 governed evidence linguistics finding 7 governed evidence linguistics finding 8 governed evidence linguistics finding 9 governed evidence linguistics finding 10 governed evidence linguistics finding 11 governed evidence linguistics finding 12 governed evidence linguistics finding 13 governed evidence linguistics finding 14 governed evidence linguistics finding 15 governed evidence linguistics finding 16 governed evidence linguistics finding 17 governed evidence linguistics finding 18 governed evidence linguistics finding 19 governed evidence linguistics finding 20 governed evidence linguistics finding 21 governed evidence linguistics finding 22 governed evidence linguistics finding 23 governed evidence linguistics finding 24 governed evidence linguistics finding 25 governed evidence linguistics finding 26 governed evidence linguistics finding 27 governed evidence linguistics finding 28 governed evidence linguistics finding 29 governed evidence linguistics finding 30 governed evidence linguistics finding 31 governed evidence linguistics finding 32 governed evidence linguistics finding 33 governed evidence linguistics finding 34 governed evidence linguistics finding 35 governed evidence linguistics finding 36 governed evidence linguistics finding 37 governed evidence linguistics finding 38 governed evidence linguistics finding 39 governed evidence"
+    },
+    "task_id": "t00040",
+    "verify": "recompute",
+    "verify_cross_field": true
+   },
+   {
+    "capability": "WORK",
+    "field": "security",
+    "operation": "scan_text",
+    "params": {
+     "text": "TODO security review\npassword = example-41\neval(x)\nFIXME evidence"
+    },
+    "task_id": "t00041",
+    "verify": "recompute",
+    "verify_cross_field": true
+   },
+   {
+    "capability": "WORK",
+    "field": "biology",
+    "operation": "summarize_csv",
+    "params": {
+     "text": "name,value\nr0,0\nr1,1\nr2,2\nr3,3\nr4,4\nr5,5\nr6,6\nr7,7\nr8,8\nr9,9\nr10,10\nr11,11\nr12,12\nr13,13\nr14,14\nr15,15\nr16,16\nr17,17\nr18,18\nr19,19"
+    },
+    "task_id": "t00042",
+    "verify": "recompute",
+    "verify_cross_field": true
+   },
+   {
+    "capability": "WORK",
+    "field": "law",
+    "operation": "diff_lines",
+    "params": {
+     "after": "law draft v2 evidence",
+     "before": "law draft v1"
+    },
+    "task_id": "t00043",
+    "verify": "recompute",
+    "verify_cross_field": true
+   },
+   {
+    "capability": "WORK",
+    "field": "medicine",
+    "operation": "count_words",
+    "params": {
+     "text": "medicine finding 0 governed evidence medicine finding 1 governed evidence medicine finding 2 governed evidence medicine finding 3 governed evidence medicine finding 4 governed evidence medicine finding 5 governed evidence medicine finding 6 governed evidence medicine finding 7 governed evidence medicine finding 8 governed evidence medicine finding 9 governed evidence medicine finding 10 governed evidence medicine finding 11 governed evidence medicine finding 12 governed evidence medicine finding 13 governed evidence medicine finding 14 governed evidence medicine finding 15 governed evidence medicine finding 16 governed evidence medicine finding 17 governed evidence medicine finding 18 governed evidence medicine finding 19 governed evidence medicine finding 20 governed evidence medicine finding 21 governed evidence medicine finding 22 governed evidence medicine finding 23 governed evidence medicine finding 24 governed evidence medicine finding 25 governed evidence medicine finding 26 governed evidence medicine finding 27 governed evidence medicine finding 28 governed evidence medicine finding 29 governed evidence medicine finding 30 governed evidence medicine finding 31 governed evidence medicine finding 32 governed evidence medicine finding 33 governed evidence medicine finding 34 governed evidence medicine finding 35 governed evidence medicine finding 36 governed evidence medicine finding 37 governed evidence medicine finding 38 governed evidence medicine finding 39 governed evidence"
+    },
+    "task_id": "t00044",
+    "verify": "recompute",
+    "verify_cross_field": true
+   },
+   {
+    "capability": "WORK",
+    "field": "economics",
+    "operation": "scan_text",
+    "params": {
+     "text": "TODO economics review\npassword = example-45\neval(x)\nFIXME evidence"
+    },
+    "task_id": "t00045",
+    "verify": "recompute",
+    "verify_cross_field": true
+   },
+   {
+    "capability": "WORK",
+    "field": "materials",
+    "operation": "summarize_csv",
+    "params": {
+     "text": "name,value\nr0,0\nr1,5\nr2,10\nr3,15\nr4,20\nr5,25\nr6,30\nr7,35\nr8,40\nr9,45\nr10,50\nr11,55\nr12,60\nr13,65\nr14,70\nr15,75\nr16,80\nr17,85\nr18,90\nr19,95"
+    },
+    "task_id": "t00046",
+    "verify": "recompute",
+    "verify_cross_field": true
+   },
+   {
+    "capability": "WORK",
+    "field": "climate",
+    "operation": "diff_lines",
+    "params": {
+     "after": "climate draft v2 evidence",
+     "before": "climate draft v1"
+    },
+    "task_id": "t00047",
+    "verify": "recompute",
+    "verify_cross_field": true
+   },
+   {
+    "capability": "WORK",
+    "field": "education",
+    "operation": "count_words",
+    "params": {
+     "text": "education finding 0 governed evidence education finding 1 governed evidence education finding 2 governed evidence education finding 3 governed evidence education finding 4 governed evidence education finding 5 governed evidence education finding 6 governed evidence education finding 7 governed evidence education finding 8 governed evidence education finding 9 governed evidence education finding 10 governed evidence education finding 11 governed evidence education finding 12 governed evidence education finding 13 governed evidence education finding 14 governed evidence education finding 15 governed evidence education finding 16 governed evidence education finding 17 governed evidence education finding 18 governed evidence education finding 19 governed evidence education finding 20 governed evidence education finding 21 governed evidence education finding 22 governed evidence education finding 23 governed evidence education finding 24 governed evidence education finding 25 governed evidence education finding 26 governed evidence education finding 27 governed evidence education finding 28 governed evidence education finding 29 governed evidence education finding 30 governed evidence education finding 31 governed evidence education finding 32 governed evidence education finding 33 governed evidence education finding 34 governed evidence education finding 35 governed evidence education finding 36 governed evidence education finding 37 governed evidence education finding 38 governed evidence education finding 39 governed evidence"
+    },
+    "task_id": "t00048",
+    "verify": "recompute",
+    "verify_cross_field": true
+   },
+   {
+    "capability": "WORK",
+    "field": "ethics",
+    "operation": "scan_text",
+    "params": {
+     "text": "TODO ethics review\npassword = example-49\neval(x)\nFIXME evidence"
+    },
+    "task_id": "t00049",
+    "verify": "recompute",
+    "verify_cross_field": true
+   },
+   {
+    "capability": "WORK",
+    "field": "linguistics",
+    "operation": "summarize_csv",
+    "params": {
+     "text": "name,value\nr0,0\nr1,2\nr2,4\nr3,6\nr4,8\nr5,10\nr6,12\nr7,14\nr8,16\nr9,18\nr10,20\nr11,22\nr12,24\nr13,26\nr14,28\nr15,30\nr16,32\nr17,34\nr18,36\nr19,38"
+    },
+    "task_id": "t00050",
+    "verify": "recompute",
+    "verify_cross_field": true
+   },
+   {
+    "capability": "WORK",
+    "field": "security",
+    "operation": "diff_lines",
+    "params": {
+     "after": "security draft v2 evidence",
+     "before": "security draft v1"
+    },
+    "task_id": "t00051",
+    "verify": "recompute",
+    "verify_cross_field": true
+   },
+   {
+    "capability": "WORK",
+    "field": "biology",
+    "operation": "count_words",
+    "params": {
+     "text": "biology finding 0 governed evidence biology finding 1 governed evidence biology finding 2 governed evidence biology finding 3 governed evidence biology finding 4 governed evidence biology finding 5 governed evidence biology finding 6 governed evidence biology finding 7 governed evidence biology finding 8 governed evidence biology finding 9 governed evidence biology finding 10 governed evidence biology finding 11 governed evidence biology finding 12 governed evidence biology finding 13 governed evidence biology finding 14 governed evidence biology finding 15 governed evidence biology finding 16 governed evidence biology finding 17 governed evidence biology finding 18 governed evidence biology finding 19 governed evidence biology finding 20 governed evidence biology finding 21 governed evidence biology finding 22 governed evidence biology finding 23 governed evidence biology finding 24 governed evidence biology finding 25 governed evidence biology finding 26 governed evidence biology finding 27 governed evidence biology finding 28 governed evidence biology finding 29 governed evidence biology finding 30 governed evidence biology finding 31 governed evidence biology finding 32 governed evidence biology finding 33 governed evidence biology finding 34 governed evidence biology finding 35 governed evidence biology finding 36 governed evidence biology finding 37 governed evidence biology finding 38 governed evidence biology finding 39 governed evidence"
+    },
+    "task_id": "t00052",
+    "verify": "recompute",
+    "verify_cross_field": true
+   },
+   {
+    "capability": "WORK",
+    "field": "law",
+    "operation": "scan_text",
+    "params": {
+     "text": "TODO law review\npassword = example-53\neval(x)\nFIXME evidence"
+    },
+    "task_id": "t00053",
+    "verify": "recompute",
+    "verify_cross_field": true
+   },
+   {
+    "capability": "WORK",
+    "field": "medicine",
+    "operation": "summarize_csv",
+    "params": {
+     "text": "name,value\nr0,0\nr1,6\nr2,12\nr3,18\nr4,24\nr5,30\nr6,36\nr7,42\nr8,48\nr9,54\nr10,60\nr11,66\nr12,72\nr13,78\nr14,84\nr15,90\nr16,96\nr17,102\nr18,108\nr19,114"
+    },
+    "task_id": "t00054",
+    "verify": "recompute",
+    "verify_cross_field": true
+   },
+   {
+    "capability": "WORK",
+    "field": "economics",
+    "operation": "diff_lines",
+    "params": {
+     "after": "economics draft v2 evidence",
+     "before": "economics draft v1"
+    },
+    "task_id": "t00055",
+    "verify": "recompute",
+    "verify_cross_field": true
+   },
+   {
+    "capability": "WORK",
+    "field": "materials",
+    "operation": "count_words",
+    "params": {
+     "text": "materials finding 0 governed evidence materials finding 1 governed evidence materials finding 2 governed evidence materials finding 3 governed evidence materials finding 4 governed evidence materials finding 5 governed evidence materials finding 6 governed evidence materials finding 7 governed evidence materials finding 8 governed evidence materials finding 9 governed evidence materials finding 10 governed evidence materials finding 11 governed evidence materials finding 12 governed evidence materials finding 13 governed evidence materials finding 14 governed evidence materials finding 15 governed evidence materials finding 16 governed evidence materials finding 17 governed evidence materials finding 18 governed evidence materials finding 19 governed evidence materials finding 20 governed evidence materials finding 21 governed evidence materials finding 22 governed evidence materials finding 23 governed evidence materials finding 24 governed evidence materials finding 25 governed evidence materials finding 26 governed evidence materials finding 27 governed evidence materials finding 28 governed evidence materials finding 29 governed evidence materials finding 30 governed evidence materials finding 31 governed evidence materials finding 32 governed evidence materials finding 33 governed evidence materials finding 34 governed evidence materials finding 35 governed evidence materials finding 36 governed evidence materials finding 37 governed evidence materials finding 38 governed evidence materials finding 39 governed evidence"
+    },
+    "task_id": "t00056",
+    "verify": "recompute",
+    "verify_cross_field": true
+   },
+   {
+    "capability": "WORK",
+    "field": "climate",
+    "operation": "scan_text",
+    "params": {
+     "text": "TODO climate review\npassword = example-57\neval(x)\nFIXME evidence"
+    },
+    "task_id": "t00057",
+    "verify": "recompute",
+    "verify_cross_field": true
+   },
+   {
+    "capability": "WORK",
+    "field": "education",
+    "operation": "summarize_csv",
+    "params": {
+     "text": "name,value\nr0,0\nr1,3\nr2,6\nr3,9\nr4,12\nr5,15\nr6,18\nr7,21\nr8,24\nr9,27\nr10,30\nr11,33\nr12,36\nr13,39\nr14,42\nr15,45\nr16,48\nr17,51\nr18,54\nr19,57"
+    },
+    "task_id": "t00058",
+    "verify": "recompute",
+    "verify_cross_field": true
+   },
+   {
+    "capability": "WORK",
+    "field": "ethics",
+    "operation": "diff_lines",
+    "params": {
+     "after": "ethics draft v2 evidence",
+     "before": "ethics draft v1"
+    },
+    "task_id": "t00059",
+    "verify": "recompute",
+    "verify_cross_field": true
+   },
+   {
+    "capability": "WORK",
+    "field": "linguistics",
+    "operation": "count_words",
+    "params": {
+     "text": "linguistics finding 0 governed evidence linguistics finding 1 governed evidence linguistics finding 2 governed evidence linguistics finding 3 governed evidence linguistics finding 4 governed evidence linguistics finding 5 governed evidence linguistics finding 6 governed evidence linguistics finding 7 governed evidence linguistics finding 8 governed evidence linguistics finding 9 governed evidence linguistics finding 10 governed evidence linguistics finding 11 governed evidence linguistics finding 12 governed evidence linguistics finding 13 governed evidence linguistics finding 14 governed evidence linguistics finding 15 governed evidence linguistics finding 16 governed evidence linguistics finding 17 governed evidence linguistics finding 18 governed evidence linguistics finding 19 governed evidence linguistics finding 20 governed evidence linguistics finding 21 governed evidence linguistics finding 22 governed evidence linguistics finding 23 governed evidence linguistics finding 24 governed evidence linguistics finding 25 governed evidence linguistics finding 26 governed evidence linguistics finding 27 governed evidence linguistics finding 28 governed evidence linguistics finding 29 governed evidence linguistics finding 30 governed evidence linguistics finding 31 governed evidence linguistics finding 32 governed evidence linguistics finding 33 governed evidence linguistics finding 34 governed evidence linguistics finding 35 governed evidence linguistics finding 36 governed evidence linguistics finding 37 governed evidence linguistics finding 38 governed evidence linguistics finding 39 governed evidence"
+    },
+    "task_id": "t00060",
+    "verify": "recompute",
+    "verify_cross_field": true
+   },
+   {
+    "capability": "WORK",
+    "field": "security",
+    "operation": "scan_text",
+    "params": {
+     "text": "TODO security review\npassword = example-61\neval(x)\nFIXME evidence"
+    },
+    "task_id": "t00061",
+    "verify": "recompute",
+    "verify_cross_field": true
+   },
+   {
+    "capability": "WORK",
+    "field": "biology",
+    "operation": "summarize_csv",
+    "params": {
+     "text": "name,value\nr0,0\nr1,7\nr2,14\nr3,21\nr4,28\nr5,35\nr6,42\nr7,49\nr8,56\nr9,63\nr10,70\nr11,77\nr12,84\nr13,91\nr14,98\nr15,105\nr16,112\nr17,119\nr18,126\nr19,133"
+    },
+    "task_id": "t00062",
+    "verify": "recompute",
+    "verify_cross_field": true
+   },
+   {
+    "capability": "WORK",
+    "field": "law",
+    "operation": "diff_lines",
+    "params": {
+     "after": "law draft v2 evidence",
+     "before": "law draft v1"
+    },
+    "task_id": "t00063",
+    "verify": "recompute",
+    "verify_cross_field": true
+   },
+   {
+    "capability": "WORK",
+    "field": "medicine",
+    "operation": "count_words",
+    "params": {
+     "text": "medicine finding 0 governed evidence medicine finding 1 governed evidence medicine finding 2 governed evidence medicine finding 3 governed evidence medicine finding 4 governed evidence medicine finding 5 governed evidence medicine finding 6 governed evidence medicine finding 7 governed evidence medicine finding 8 governed evidence medicine finding 9 governed evidence medicine finding 10 governed evidence medicine finding 11 governed evidence medicine finding 12 governed evidence medicine finding 13 governed evidence medicine finding 14 governed evidence medicine finding 15 governed evidence medicine finding 16 governed evidence medicine finding 17 governed evidence medicine finding 18 governed evidence medicine finding 19 governed evidence medicine finding 20 governed evidence medicine finding 21 governed evidence medicine finding 22 governed evidence medicine finding 23 governed evidence medicine finding 24 governed evidence medicine finding 25 governed evidence medicine finding 26 governed evidence medicine finding 27 governed evidence medicine finding 28 governed evidence medicine finding 29 governed evidence medicine finding 30 governed evidence medicine finding 31 governed evidence medicine finding 32 governed evidence medicine finding 33 governed evidence medicine finding 34 governed evidence medicine finding 35 governed evidence medicine finding 36 governed evidence medicine finding 37 governed evidence medicine finding 38 governed evidence medicine finding 39 governed evidence"
+    },
+    "task_id": "t00064",
+    "verify": "recompute",
+    "verify_cross_field": true
+   },
+   {
+    "capability": "WORK",
+    "field": "economics",
+    "operation": "scan_text",
+    "params": {
+     "text": "TODO economics review\npassword = example-65\neval(x)\nFIXME evidence"
+    },
+    "task_id": "t00065",
+    "verify": "recompute",
+    "verify_cross_field": true
+   },
+   {
+    "capability": "WORK",
+    "field": "materials",
+    "operation": "summarize_csv",
+    "params": {
+     "text": "name,value\nr0,0\nr1,4\nr2,8\nr3,12\nr4,16\nr5,20\nr6,24\nr7,28\nr8,32\nr9,36\nr10,40\nr11,44\nr12,48\nr13,52\nr14,56\nr15,60\nr16,64\nr17,68\nr18,72\nr19,76"
+    },
+    "task_id": "t00066",
+    "verify": "recompute",
+    "verify_cross_field": true
+   },
+   {
+    "capability": "WORK",
+    "field": "climate",
+    "operation": "diff_lines",
+    "params": {
+     "after": "climate draft v2 evidence",
+     "before": "climate draft v1"
+    },
+    "task_id": "t00067",
+    "verify": "recompute",
+    "verify_cross_field": true
+   },
+   {
+    "capability": "WORK",
+    "field": "education",
+    "operation": "count_words",
+    "params": {
+     "text": "education finding 0 governed evidence education finding 1 governed evidence education finding 2 governed evidence education finding 3 governed evidence education finding 4 governed evidence education finding 5 governed evidence education finding 6 governed evidence education finding 7 governed evidence education finding 8 governed evidence education finding 9 governed evidence education finding 10 governed evidence education finding 11 governed evidence education finding 12 governed evidence education finding 13 governed evidence education finding 14 governed evidence education finding 15 governed evidence education finding 16 governed evidence education finding 17 governed evidence education finding 18 governed evidence education finding 19 governed evidence education finding 20 governed evidence education finding 21 governed evidence education finding 22 governed evidence education finding 23 governed evidence education finding 24 governed evidence education finding 25 governed evidence education finding 26 governed evidence education finding 27 governed evidence education finding 28 governed evidence education finding 29 governed evidence education finding 30 governed evidence education finding 31 governed evidence education finding 32 governed evidence education finding 33 governed evidence education finding 34 governed evidence education finding 35 governed evidence education finding 36 governed evidence education finding 37 governed evidence education finding 38 governed evidence education finding 39 governed evidence"
+    },
+    "task_id": "t00068",
+    "verify": "recompute",
+    "verify_cross_field": true
+   },
+   {
+    "capability": "WORK",
+    "field": "ethics",
+    "operation": "scan_text",
+    "params": {
+     "text": "TODO ethics review\npassword = example-69\neval(x)\nFIXME evidence"
+    },
+    "task_id": "t00069",
+    "verify": "recompute",
+    "verify_cross_field": true
+   },
+   {
+    "capability": "WORK",
+    "field": "linguistics",
+    "operation": "summarize_csv",
+    "params": {
+     "text": "name,value\nr0,0\nr1,1\nr2,2\nr3,3\nr4,4\nr5,5\nr6,6\nr7,7\nr8,8\nr9,9\nr10,10\nr11,11\nr12,12\nr13,13\nr14,14\nr15,15\nr16,16\nr17,17\nr18,18\nr19,19"
+    },
+    "task_id": "t00070",
+    "verify": "recompute",
+    "verify_cross_field": true
+   },
+   {
+    "capability": "WORK",
+    "field": "security",
+    "operation": "diff_lines",
+    "params": {
+     "after": "security draft v2 evidence",
+     "before": "security draft v1"
+    },
+    "task_id": "t00071",
+    "verify": "recompute",
+    "verify_cross_field": true
+   },
+   {
+    "capability": "WORK",
+    "field": "biology",
+    "operation": "count_words",
+    "params": {
+     "text": "biology finding 0 governed evidence biology finding 1 governed evidence biology finding 2 governed evidence biology finding 3 governed evidence biology finding 4 governed evidence biology finding 5 governed evidence biology finding 6 governed evidence biology finding 7 governed evidence biology finding 8 governed evidence biology finding 9 governed evidence biology finding 10 governed evidence biology finding 11 governed evidence biology finding 12 governed evidence biology finding 13 governed evidence biology finding 14 governed evidence biology finding 15 governed evidence biology finding 16 governed evidence biology finding 17 governed evidence biology finding 18 governed evidence biology finding 19 governed evidence biology finding 20 governed evidence biology finding 21 governed evidence biology finding 22 governed evidence biology finding 23 governed evidence biology finding 24 governed evidence biology finding 25 governed evidence biology finding 26 governed evidence biology finding 27 governed evidence biology finding 28 governed evidence biology finding 29 governed evidence biology finding 30 governed evidence biology finding 31 governed evidence biology finding 32 governed evidence biology finding 33 governed evidence biology finding 34 governed evidence biology finding 35 governed evidence biology finding 36 governed evidence biology finding 37 governed evidence biology finding 38 governed evidence biology finding 39 governed evidence"
+    },
+    "task_id": "t00072",
+    "verify": "recompute",
+    "verify_cross_field": true
+   },
+   {
+    "capability": "WORK",
+    "field": "law",
+    "operation": "scan_text",
+    "params": {
+     "text": "TODO law review\npassword = example-73\neval(x)\nFIXME evidence"
+    },
+    "task_id": "t00073",
+    "verify": "recompute",
+    "verify_cross_field": true
+   },
+   {
+    "capability": "WORK",
+    "field": "medicine",
+    "operation": "summarize_csv",
+    "params": {
+     "text": "name,value\nr0,0\nr1,5\nr2,10\nr3,15\nr4,20\nr5,25\nr6,30\nr7,35\nr8,40\nr9,45\nr10,50\nr11,55\nr12,60\nr13,65\nr14,70\nr15,75\nr16,80\nr17,85\nr18,90\nr19,95"
+    },
+    "task_id": "t00074",
+    "verify": "recompute",
+    "verify_cross_field": true
+   },
+   {
+    "capability": "WORK",
+    "field": "economics",
+    "operation": "diff_lines",
+    "params": {
+     "after": "economics draft v2 evidence",
+     "before": "economics draft v1"
+    },
+    "task_id": "t00075",
+    "verify": "recompute",
+    "verify_cross_field": true
+   },
+   {
+    "capability": "WORK",
+    "field": "materials",
+    "operation": "count_words",
+    "params": {
+     "text": "materials finding 0 governed evidence materials finding 1 governed evidence materials finding 2 governed evidence materials finding 3 governed evidence materials finding 4 governed evidence materials finding 5 governed evidence materials finding 6 governed evidence materials finding 7 governed evidence materials finding 8 governed evidence materials finding 9 governed evidence materials finding 10 governed evidence materials finding 11 governed evidence materials finding 12 governed evidence materials finding 13 governed evidence materials finding 14 governed evidence materials finding 15 governed evidence materials finding 16 governed evidence materials finding 17 governed evidence materials finding 18 governed evidence materials finding 19 governed evidence materials finding 20 governed evidence materials finding 21 governed evidence materials finding 22 governed evidence materials finding 23 governed evidence materials finding 24 governed evidence materials finding 25 governed evidence materials finding 26 governed evidence materials finding 27 governed evidence materials finding 28 governed evidence materials finding 29 governed evidence materials finding 30 governed evidence materials finding 31 governed evidence materials finding 32 governed evidence materials finding 33 governed evidence materials finding 34 governed evidence materials finding 35 governed evidence materials finding 36 governed evidence materials finding 37 governed evidence materials finding 38 governed evidence materials finding 39 governed evidence"
+    },
+    "task_id": "t00076",
+    "verify": "recompute",
+    "verify_cross_field": true
+   },
+   {
+    "capability": "WORK",
+    "field": "climate",
+    "operation": "scan_text",
+    "params": {
+     "text": "TODO climate review\npassword = example-77\neval(x)\nFIXME evidence"
+    },
+    "task_id": "t00077",
+    "verify": "recompute",
+    "verify_cross_field": true
+   },
+   {
+    "capability": "WORK",
+    "field": "education",
+    "operation": "summarize_csv",
+    "params": {
+     "text": "name,value\nr0,0\nr1,2\nr2,4\nr3,6\nr4,8\nr5,10\nr6,12\nr7,14\nr8,16\nr9,18\nr10,20\nr11,22\nr12,24\nr13,26\nr14,28\nr15,30\nr16,32\nr17,34\nr18,36\nr19,38"
+    },
+    "task_id": "t00078",
+    "verify": "recompute",
+    "verify_cross_field": true
+   },
+   {
+    "capability": "WORK",
+    "field": "ethics",
+    "operation": "diff_lines",
+    "params": {
+     "after": "ethics draft v2 evidence",
+     "before": "ethics draft v1"
+    },
+    "task_id": "t00079",
+    "verify": "recompute",
+    "verify_cross_field": true
+   },
+   {
+    "capability": "WORK",
+    "field": "linguistics",
+    "operation": "count_words",
+    "params": {
+     "text": "linguistics finding 0 governed evidence linguistics finding 1 governed evidence linguistics finding 2 governed evidence linguistics finding 3 governed evidence linguistics finding 4 governed evidence linguistics finding 5 governed evidence linguistics finding 6 governed evidence linguistics finding 7 governed evidence linguistics finding 8 governed evidence linguistics finding 9 governed evidence linguistics finding 10 governed evidence linguistics finding 11 governed evidence linguistics finding 12 governed evidence linguistics finding 13 governed evidence linguistics finding 14 governed evidence linguistics finding 15 governed evidence linguistics finding 16 governed evidence linguistics finding 17 governed evidence linguistics finding 18 governed evidence linguistics finding 19 governed evidence linguistics finding 20 governed evidence linguistics finding 21 governed evidence linguistics finding 22 governed evidence linguistics finding 23 governed evidence linguistics finding 24 governed evidence linguistics finding 25 governed evidence linguistics finding 26 governed evidence linguistics finding 27 governed evidence linguistics finding 28 governed evidence linguistics finding 29 governed evidence linguistics finding 30 governed evidence linguistics finding 31 governed evidence linguistics finding 32 governed evidence linguistics finding 33 governed evidence linguistics finding 34 governed evidence linguistics finding 35 governed evidence linguistics finding 36 governed evidence linguistics finding 37 governed evidence linguistics finding 38 governed evidence linguistics finding 39 governed evidence"
+    },
+    "task_id": "t00080",
+    "verify": "recompute",
+    "verify_cross_field": true
+   },
+   {
+    "capability": "WORK",
+    "field": "security",
+    "operation": "scan_text",
+    "params": {
+     "text": "TODO security review\npassword = example-81\neval(x)\nFIXME evidence"
+    },
+    "task_id": "t00081",
+    "verify": "recompute",
+    "verify_cross_field": true
+   },
+   {
+    "capability": "WORK",
+    "field": "biology",
+    "operation": "summarize_csv",
+    "params": {
+     "text": "name,value\nr0,0\nr1,6\nr2,12\nr3,18\nr4,24\nr5,30\nr6,36\nr7,42\nr8,48\nr9,54\nr10,60\nr11,66\nr12,72\nr13,78\nr14,84\nr15,90\nr16,96\nr17,102\nr18,108\nr19,114"
+    },
+    "task_id": "t00082",
+    "verify": "recompute",
+    "verify_cross_field": true
+   },
+   {
+    "capability": "WORK",
+    "field": "law",
+    "operation": "diff_lines",
+    "params": {
+     "after": "law draft v2 evidence",
+     "before": "law draft v1"
+    },
+    "task_id": "t00083",
+    "verify": "recompute",
+    "verify_cross_field": true
+   },
+   {
+    "capability": "WORK",
+    "field": "medicine",
+    "operation": "count_words",
+    "params": {
+     "text": "medicine finding 0 governed evidence medicine finding 1 governed evidence medicine finding 2 governed evidence medicine finding 3 governed evidence medicine finding 4 governed evidence medicine finding 5 governed evidence medicine finding 6 governed evidence medicine finding 7 governed evidence medicine finding 8 governed evidence medicine finding 9 governed evidence medicine finding 10 governed evidence medicine finding 11 governed evidence medicine finding 12 governed evidence medicine finding 13 governed evidence medicine finding 14 governed evidence medicine finding 15 governed evidence medicine finding 16 governed evidence medicine finding 17 governed evidence medicine finding 18 governed evidence medicine finding 19 governed evidence medicine finding 20 governed evidence medicine finding 21 governed evidence medicine finding 22 governed evidence medicine finding 23 governed evidence medicine finding 24 governed evidence medicine finding 25 governed evidence medicine finding 26 governed evidence medicine finding 27 governed evidence medicine finding 28 governed evidence medicine finding 29 governed evidence medicine finding 30 governed evidence medicine finding 31 governed evidence medicine finding 32 governed evidence medicine finding 33 governed evidence medicine finding 34 governed evidence medicine finding 35 governed evidence medicine finding 36 governed evidence medicine finding 37 governed evidence medicine finding 38 governed evidence medicine finding 39 governed evidence"
+    },
+    "task_id": "t00084",
+    "verify": "recompute",
+    "verify_cross_field": true
+   },
+   {
+    "capability": "WORK",
+    "field": "economics",
+    "operation": "scan_text",
+    "params": {
+     "text": "TODO economics review\npassword = example-85\neval(x)\nFIXME evidence"
+    },
+    "task_id": "t00085",
+    "verify": "recompute",
+    "verify_cross_field": true
+   },
+   {
+    "capability": "WORK",
+    "field": "materials",
+    "operation": "summarize_csv",
+    "params": {
+     "text": "name,value\nr0,0\nr1,3\nr2,6\nr3,9\nr4,12\nr5,15\nr6,18\nr7,21\nr8,24\nr9,27\nr10,30\nr11,33\nr12,36\nr13,39\nr14,42\nr15,45\nr16,48\nr17,51\nr18,54\nr19,57"
+    },
+    "task_id": "t00086",
+    "verify": "recompute",
+    "verify_cross_field": true
+   },
+   {
+    "capability": "WORK",
+    "field": "climate",
+    "operation": "diff_lines",
+    "params": {
+     "after": "climate draft v2 evidence",
+     "before": "climate draft v1"
+    },
+    "task_id": "t00087",
+    "verify": "recompute",
+    "verify_cross_field": true
+   },
+   {
+    "capability": "WORK",
+    "field": "education",
+    "operation": "count_words",
+    "params": {
+     "text": "education finding 0 governed evidence education finding 1 governed evidence education finding 2 governed evidence education finding 3 governed evidence education finding 4 governed evidence education finding 5 governed evidence education finding 6 governed evidence education finding 7 governed evidence education finding 8 governed evidence education finding 9 governed evidence education finding 10 governed evidence education finding 11 governed evidence education finding 12 governed evidence education finding 13 governed evidence education finding 14 governed evidence education finding 15 governed evidence education finding 16 governed evidence education finding 17 governed evidence education finding 18 governed evidence education finding 19 governed evidence education finding 20 governed evidence education finding 21 governed evidence education finding 22 governed evidence education finding 23 governed evidence education finding 24 governed evidence education finding 25 governed evidence education finding 26 governed evidence education finding 27 governed evidence education finding 28 governed evidence education finding 29 governed evidence education finding 30 governed evidence education finding 31 governed evidence education finding 32 governed evidence education finding 33 governed evidence education finding 34 governed evidence education finding 35 governed evidence education finding 36 governed evidence education finding 37 governed evidence education finding 38 governed evidence education finding 39 governed evidence"
+    },
+    "task_id": "t00088",
+    "verify": "recompute",
+    "verify_cross_field": true
+   },
+   {
+    "capability": "WORK",
+    "field": "ethics",
+    "operation": "scan_text",
+    "params": {
+     "text": "TODO ethics review\npassword = example-89\neval(x)\nFIXME evidence"
+    },
+    "task_id": "t00089",
+    "verify": "recompute",
+    "verify_cross_field": true
+   },
+   {
+    "capability": "WORK",
+    "field": "linguistics",
+    "operation": "summarize_csv",
+    "params": {
+     "text": "name,value\nr0,0\nr1,7\nr2,14\nr3,21\nr4,28\nr5,35\nr6,42\nr7,49\nr8,56\nr9,63\nr10,70\nr11,77\nr12,84\nr13,91\nr14,98\nr15,105\nr16,112\nr17,119\nr18,126\nr19,133"
+    },
+    "task_id": "t00090",
+    "verify": "recompute",
+    "verify_cross_field": true
+   },
+   {
+    "capability": "WORK",
+    "field": "security",
+    "operation": "diff_lines",
+    "params": {
+     "after": "security draft v2 evidence",
+     "before": "security draft v1"
+    },
+    "task_id": "t00091",
+    "verify": "recompute",
+    "verify_cross_field": true
+   },
+   {
+    "capability": "WORK",
+    "field": "biology",
+    "operation": "count_words",
+    "params": {
+     "text": "biology finding 0 governed evidence biology finding 1 governed evidence biology finding 2 governed evidence biology finding 3 governed evidence biology finding 4 governed evidence biology finding 5 governed evidence biology finding 6 governed evidence biology finding 7 governed evidence biology finding 8 governed evidence biology finding 9 governed evidence biology finding 10 governed evidence biology finding 11 governed evidence biology finding 12 governed evidence biology finding 13 governed evidence biology finding 14 governed evidence biology finding 15 governed evidence biology finding 16 governed evidence biology finding 17 governed evidence biology finding 18 governed evidence biology finding 19 governed evidence biology finding 20 governed evidence biology finding 21 governed evidence biology finding 22 governed evidence biology finding 23 governed evidence biology finding 24 governed evidence biology finding 25 governed evidence biology finding 26 governed evidence biology finding 27 governed evidence biology finding 28 governed evidence biology finding 29 governed evidence biology finding 30 governed evidence biology finding 31 governed evidence biology finding 32 governed evidence biology finding 33 governed evidence biology finding 34 governed evidence biology finding 35 governed evidence biology finding 36 governed evidence biology finding 37 governed evidence biology finding 38 governed evidence biology finding 39 governed evidence"
+    },
+    "task_id": "t00092",
+    "verify": "recompute",
+    "verify_cross_field": true
+   },
+   {
+    "capability": "WORK",
+    "field": "law",
+    "operation": "scan_text",
+    "params": {
+     "text": "TODO law review\npassword = example-93\neval(x)\nFIXME evidence"
+    },
+    "task_id": "t00093",
+    "verify": "recompute",
+    "verify_cross_field": true
+   },
+   {
+    "capability": "WORK",
+    "field": "medicine",
+    "operation": "summarize_csv",
+    "params": {
+     "text": "name,value\nr0,0\nr1,4\nr2,8\nr3,12\nr4,16\nr5,20\nr6,24\nr7,28\nr8,32\nr9,36\nr10,40\nr11,44\nr12,48\nr13,52\nr14,56\nr15,60\nr16,64\nr17,68\nr18,72\nr19,76"
+    },
+    "task_id": "t00094",
+    "verify": "recompute",
+    "verify_cross_field": true
+   },
+   {
+    "capability": "WORK",
+    "field": "economics",
+    "operation": "diff_lines",
+    "params": {
+     "after": "economics draft v2 evidence",
+     "before": "economics draft v1"
+    },
+    "task_id": "t00095",
+    "verify": "recompute",
+    "verify_cross_field": true
+   },
+   {
+    "capability": "WORK",
+    "field": "materials",
+    "operation": "count_words",
+    "params": {
+     "text": "materials finding 0 governed evidence materials finding 1 governed evidence materials finding 2 governed evidence materials finding 3 governed evidence materials finding 4 governed evidence materials finding 5 governed evidence materials finding 6 governed evidence materials finding 7 governed evidence materials finding 8 governed evidence materials finding 9 governed evidence materials finding 10 governed evidence materials finding 11 governed evidence materials finding 12 governed evidence materials finding 13 governed evidence materials finding 14 governed evidence materials finding 15 governed evidence materials finding 16 governed evidence materials finding 17 governed evidence materials finding 18 governed evidence materials finding 19 governed evidence materials finding 20 governed evidence materials finding 21 governed evidence materials finding 22 governed evidence materials finding 23 governed evidence materials finding 24 governed evidence materials finding 25 governed evidence materials finding 26 governed evidence materials finding 27 governed evidence materials finding 28 governed evidence materials finding 29 governed evidence materials finding 30 governed evidence materials finding 31 governed evidence materials finding 32 governed evidence materials finding 33 governed evidence materials finding 34 governed evidence materials finding 35 governed evidence materials finding 36 governed evidence materials finding 37 governed evidence materials finding 38 governed evidence materials finding 39 governed evidence"
+    },
+    "task_id": "t00096",
+    "verify": "recompute",
+    "verify_cross_field": true
+   },
+   {
+    "capability": "WORK",
+    "field": "climate",
+    "operation": "scan_text",
+    "params": {
+     "text": "TODO climate review\npassword = example-97\neval(x)\nFIXME evidence"
+    },
+    "task_id": "t00097",
+    "verify": "recompute",
+    "verify_cross_field": true
+   },
+   {
+    "capability": "WORK",
+    "field": "education",
+    "operation": "summarize_csv",
+    "params": {
+     "text": "name,value\nr0,0\nr1,1\nr2,2\nr3,3\nr4,4\nr5,5\nr6,6\nr7,7\nr8,8\nr9,9\nr10,10\nr11,11\nr12,12\nr13,13\nr14,14\nr15,15\nr16,16\nr17,17\nr18,18\nr19,19"
+    },
+    "task_id": "t00098",
+    "verify": "recompute",
+    "verify_cross_field": true
+   },
+   {
+    "capability": "WORK",
+    "field": "ethics",
+    "operation": "diff_lines",
+    "params": {
+     "after": "ethics draft v2 evidence",
+     "before": "ethics draft v1"
+    },
+    "task_id": "t00099",
+    "verify": "recompute",
+    "verify_cross_field": true
+   }
+  ],
+  "tenant": "bench",
+  "workforce": {
+   "capabilities": [
+    "WORK"
+   ],
+   "count": 100,
+   "host": "local-1"
+  }
+ },
+ "spec_digest": "af4ab9d1c9245887fa6fae79db9c78d59d0b526b79389f127b48d43b94697985",
+ "state": "COMPLETED",
+ "tenant": "bench",
+ "updated_at": 1794604565.6258223,
+ "usage": {
+  "tasks_done": 100,
+  "verifications": 100,
+  "workers": 100
+ }
+}

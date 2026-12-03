@@ -1,0 +1,16 @@
+.sp-try{max-width:1100px;margin:18px auto 8px;padding:20px;border:1px solid #2a3550;border-radius:16px;background:#0b0f16;color:#e6edf6;
+box-shadow:0 20px 60px -30px rgba(255,71,87,.45)}
+.sp-try .k{font:700 11px/1.2 ui-monospace,SFMono-Regular,Menlo,monospace;letter-spacing:.2em;text-transform:uppercase;color:#ff4757;margin:0 0 8px}
+.sp-try h2{margin:0 0 6px;font-size:clamp(20px,2.6vw,26px);color:#fff}
+.sp-try p{margin:0 0 12px;color:#a3adc8;font-size:14.5px;line-height:1.55}
+.sp-try textarea{width:100%;box-sizing:border-box;min-height:140px;resize:vertical;background:#05070b;color:#e6edf6;border:1px solid #1a2342;
+border-radius:10px;padding:12px;font:13px/1.5 ui-monospace,SFMono-Regular,Menlo,monospace}
+.sp-try .row{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin:12px 0 0}
+.sp-try .b{background:#ff4757;color:#fff;border:0;border-radius:8px;padding:11px 18px;font-weight:700;cursor:pointer;font-size:15px;text-decoration:none;display:inline-block}
+.sp-try .b.s{background:transparent;border:1px solid #2a3550;color:#c7cddb}
+.sp-try select{background:#05070b;color:#e6edf6;border:1px solid #2a3550;border-radius:8px;padding:9px}
+.sp-try .out{margin:14px 0 0;font-size:14px;color:#c7cddb}.sp-try .out ul{margin:8px 0 0;padding-left:18px}.sp-try .out li{margin:6px 0}
+.sp-try .out code{color:#7dd3fc;font:12.5px ui-monospace,monospace;overflow-wrap:anywhere}
+.sp-try .g{font:800 15px ui-monospace,monospace;letter-spacing:.06em}.sp-try .g.STUB{color:#ff6b78}.sp-try .g.PARTIAL{color:#f5a524}.sp-try .g.REAL{color:#22c55e}
+.sp-try .sev{font:700 11px ui-monospace,monospace;letter-spacing:.08em;margin-right:6px}
+.sp-try .os{margin:12px 0 0;font-size:13.5px;color:#a3adc8}.sp-try .os a{color:#ff6b78}

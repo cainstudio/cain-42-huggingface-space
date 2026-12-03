@@ -1,0 +1,1609 @@
+{
+ "authority_effect": "none",
+ "engine": "AETHER-33",
+ "events": [
+  {
+   "action": "WRITE",
+   "at": 1794604564.5641663,
+   "detail": {
+    "authority_effect": "none",
+    "contradiction": [],
+    "source": "task:t00006"
+   },
+   "digest": "1f048221cca7227c81a982436540953a14156cc081084a0e905175c8f22d5e98",
+   "mem_id": "me-2d263a436c",
+   "memory_id": "mem_a9595d9ecfdf488d",
+   "mission_id": "msn-77831d0d7a",
+   "space": "materials",
+   "status": "active",
+   "tenant": "bench"
+  },
+  {
+   "action": "WRITE",
+   "at": 1794604564.575699,
+   "detail": {
+    "authority_effect": "none",
+    "contradiction": [],
+    "source": "task:t00004"
+   },
+   "digest": "9e272cbd7210ba5e47b55bfc01b57e0c68f14545d5d175bfdd4be7e5b8d5d137",
+   "mem_id": "me-077d8b5381",
+   "memory_id": "mem_59001f54afae44ae",
+   "mission_id": "msn-77831d0d7a",
+   "space": "medicine",
+   "status": "active",
+   "tenant": "bench"
+  },
+  {
+   "action": "WRITE",
+   "at": 1794604564.5843892,
+   "detail": {
+    "authority_effect": "none",
+    "contradiction": [],
+    "source": "task:t00002"
+   },
+   "digest": "2b706d6965aa3ae0ad7e808d4ff4713c8a771304698b99822158f46c60d2f824",
+   "mem_id": "me-eb08b128cd",
+   "memory_id": "mem_fa7b5a3753044135",
+   "mission_id": "msn-77831d0d7a",
+   "space": "biology",
+   "status": "active",
+   "tenant": "bench"
+  },
+  {
+   "action": "WRITE",
+   "at": 1794604564.6037197,
+   "detail": {
+    "authority_effect": "none",
+    "contradiction": [],
+    "source": "task:t00001"
+   },
+   "digest": "76c19d2610860c1a5a13949be71faeb39df44d141d0fb04eb8063a92c7646ab1",
+   "mem_id": "me-b8fe88f480",
+   "memory_id": "mem_fb717df7864248eb",
+   "mission_id": "msn-77831d0d7a",
+   "space": "security",
+   "status": "active",
+   "tenant": "bench"
+  },
+  {
+   "action": "WRITE",
+   "at": 1794604564.6125128,
+   "detail": {
+    "authority_effect": "none",
+    "contradiction": [],
+    "source": "task:t00022"
+   },
+   "digest": "c69f540b872fea061fb3ea336bbcdbd8486cf5d0ccd4b34d12e971af0a312d49",
+   "mem_id": "me-c6044dc1d1",
+   "memory_id": "mem_2f6ef9829cfd4e79",
+   "mission_id": "msn-77831d0d7a",
+   "space": "biology",
+   "status": "active",
+   "tenant": "bench"
+  },
+  {
+   "action": "WRITE",
+   "at": 1794604564.6221569,
+   "detail": {
+    "authority_effect": "none",
+    "contradiction": [],
+    "source": "task:t00009"
+   },
+   "digest": "76c19d2610860c1a5a13949be71faeb39df44d141d0fb04eb8063a92c7646ab1",
+   "mem_id": "me-490a1b8a19",
+   "memory_id": "mem_fc530ca1def7413e",
+   "mission_id": "msn-77831d0d7a",
+   "space": "ethics",
+   "status": "active",
+   "tenant": "bench"
+  },
+  {
+   "action": "WRITE",
+   "at": 1794604564.6307726,
+   "detail": {
+    "authority_effect": "none",
+    "contradiction": [],
+    "source": "task:t00000"
+   },
+   "digest": "9c29f834784eea244537e1b577d9ff67b4d7552f8100dd8b564279d3bee4bee8",
+   "mem_id": "me-2c1c887c68",
+   "memory_id": "mem_e6ccde0ee1224fea",
+   "mission_id": "msn-77831d0d7a",
+   "space": "linguistics",
+   "status": "active",
+   "tenant": "bench"
+  },
+  {
+   "action": "WRITE",
+   "at": 1794604564.6426468,
+   "detail": {
+    "authority_effect": "none",
+    "contradiction": [],
+    "source": "task:t00026"
+   },
+   "digest": "5abb21d4dead3532205f5c136cbc67cec7952684e81e3cfd3587c2e079e013eb",
+   "mem_id": "me-16698e56c1",
+   "memory_id": "mem_192dde1d19674e35",
+   "mission_id": "msn-77831d0d7a",
+   "space": "materials",
+   "status": "active",
+   "tenant": "bench"
+  },
+  {
+   "action": "WRITE",
+   "at": 1794604564.6536212,
+   "detail": {
+    "authority_effect": "none",
+    "contradiction": [],
+    "source": "task:t00016"
+   },
+   "digest": "9a7af18b8fcbf81e8330e1e6fd5ae9fadd675e97f503170be54228ccc9a4f2b8",
+   "mem_id": "me-cfbf075592",
+   "memory_id": "mem_a3af9bd449424351",
+   "mission_id": "msn-77831d0d7a",
+   "space": "materials",
+   "status": "active",
+   "tenant": "bench"
+  },
+  {
+   "action": "WRITE",
+   "at": 1794604564.662313,
+   "detail": {
+    "authority_effect": "none",
+    "contradiction": [],
+    "source": "task:t00021"
+   },
+   "digest": "76c19d2610860c1a5a13949be71faeb39df44d141d0fb04eb8063a92c7646ab1",
+   "mem_id": "me-5fa06c0424",
+   "memory_id": "mem_536cbbc8e5044bc4",
+   "mission_id": "msn-77831d0d7a",
+   "space": "security",
+   "status": "active",
+   "tenant": "bench"
+  },
+  {
+   "action": "WRITE",
+   "at": 1794604564.6708424,
+   "detail": {
+    "authority_effect": "none",
+    "contradiction": [],
+    "source": "task:t00019"
+   },
+   "digest": "e106613b15a4fb15fb075eed1ddedfbee9711777eb81118ebe0b13164db52442",
+   "mem_id": "me-6b4fc3a4eb",
+   "memory_id": "mem_9f121699754f4d90",
+   "mission_id": "msn-77831d0d7a",
+   "space": "ethics",
+   "status": "active",
+   "tenant": "bench"
+  },
+  {
+   "action": "WRITE",
+   "at": 1794604564.6797457,
+   "detail": {
+    "authority_effect": "none",
+    "contradiction": [],
+    "source": "task:t00005"
+   },
+   "digest": "76c19d2610860c1a5a13949be71faeb39df44d141d0fb04eb8063a92c7646ab1",
+   "mem_id": "me-3452605a25",
+   "memory_id": "mem_40bf200e31b0434b",
+   "mission_id": "msn-77831d0d7a",
+   "space": "economics",
+   "status": "active",
+   "tenant": "bench"
+  },
+  {
+   "action": "WRITE",
+   "at": 1794604564.6879861,
+   "detail": {
+    "authority_effect": "none",
+    "contradiction": [],
+    "source": "task:t00018"
+   },
+   "digest": "78c60e852e0be7e96c9bd954e06a815a9c4694397d72a93adee7a84ec7067d4e",
+   "mem_id": "me-d839cd0dbd",
+   "memory_id": "mem_1a2470c25ee445d3",
+   "mission_id": "msn-77831d0d7a",
+   "space": "education",
+   "status": "active",
+   "tenant": "bench"
+  },
+  {
+   "action": "WRITE",
+   "at": 1794604564.6952407,
+   "detail": {
+    "authority_effect": "none",
+    "contradiction": [],
+    "source": "task:t00007"
+   },
+   "digest": "764d6a615593c4037fc32e0cf02359bba0f8bdee12ffc8c82a85e32b5a0752e6",
+   "mem_id": "me-f50742e833",
+   "memory_id": "mem_4d2f670e6eba4dd2",
+   "mission_id": "msn-77831d0d7a",
+   "space": "climate",
+   "status": "active",
+   "tenant": "bench"
+  },
+  {
+   "action": "WRITE",
+   "at": 1794604564.7051532,
+   "detail": {
+    "authority_effect": "none",
+    "contradiction": [],
+    "source": "task:t00008"
+   },
+   "digest": "b981ca6ab2924e55c237d607fc95e5ffa521c21645fc3abdf8b67248b9eb57e4",
+   "mem_id": "me-fab49a9d49",
+   "memory_id": "mem_88dcd37e1cca4c8b",
+   "mission_id": "msn-77831d0d7a",
+   "space": "education",
+   "status": "active",
+   "tenant": "bench"
+  },
+  {
+   "action": "WRITE",
+   "at": 1794604564.7140791,
+   "detail": {
+    "authority_effect": "none",
+    "contradiction": [],
+    "source": "task:t00025"
+   },
+   "digest": "76c19d2610860c1a5a13949be71faeb39df44d141d0fb04eb8063a92c7646ab1",
+   "mem_id": "me-f0de85ea0a",
+   "memory_id": "mem_c539f94d6c3e4ec0",
+   "mission_id": "msn-77831d0d7a",
+   "space": "economics",
+   "status": "active",
+   "tenant": "bench"
+  },
+  {
+   "action": "WRITE",
+   "at": 1794604564.7215767,
+   "detail": {
+    "authority_effect": "none",
+    "contradiction": [],
+    "source": "task:t00003"
+   },
+   "digest": "5ea10e549e7d8fba7ea6201cd3f1418250d52390df228972934fc0f7e2277e8b",
+   "mem_id": "me-6e05260a9d",
+   "memory_id": "mem_9d54cec779c1492d",
+   "mission_id": "msn-77831d0d7a",
+   "space": "law",
+   "status": "active",
+   "tenant": "bench"
+  },
+  {
+   "action": "WRITE",
+   "at": 1794604564.7300797,
+   "detail": {
+    "authority_effect": "none",
+    "contradiction": [],
+    "source": "task:t00029"
+   },
+   "digest": "76c19d2610860c1a5a13949be71faeb39df44d141d0fb04eb8063a92c7646ab1",
+   "mem_id": "me-a7e486ac4d",
+   "memory_id": "mem_6e346d3256754a28",
+   "mission_id": "msn-77831d0d7a",
+   "space": "ethics",
+   "status": "active",
+   "tenant": "bench"
+  },
+  {
+   "action": "WRITE",
+   "at": 1794604564.737785,
+   "detail": {
+    "authority_effect": "none",
+    "contradiction": [],
+    "source": "task:t00023"
+   },
+   "digest": "5ea10e549e7d8fba7ea6201cd3f1418250d52390df228972934fc0f7e2277e8b",
+   "mem_id": "me-2bc13da71a",
+   "memory_id": "mem_9ae9de57df454738",
+   "mission_id": "msn-77831d0d7a",
+   "space": "law",
+   "status": "active",
+   "tenant": "bench"
+  },
+  {
+   "action": "WRITE",
+   "at": 1794604564.7486029,
+   "detail": {
+    "authority_effect": "none",
+    "contradiction": [],
+    "source": "task:t00024"
+   },
+   "digest": "9e272cbd7210ba5e47b55bfc01b57e0c68f14545d5d175bfdd4be7e5b8d5d137",
+   "mem_id": "me-68d100ffc5",
+   "memory_id": "mem_d68d4e8bf7824c61",
+   "mission_id": "msn-77831d0d7a",
+   "space": "medicine",
+   "status": "active",
+   "tenant": "bench"
+  },
+  {
+   "action": "WRITE",
+   "at": 1794604564.756881,
+   "detail": {
+    "authority_effect": "none",
+    "contradiction": [],
+    "source": "task:t00011"
+   },
+   "digest": "24458d06f53b76d497844f5cbfee46406a1d44113f4ad3af00e03eaa29340f7e",
+   "mem_id": "me-9bd6a6c812",
+   "memory_id": "mem_f11fd117255144fa",
+   "mission_id": "msn-77831d0d7a",
+   "space": "security",
+   "status": "active",
+   "tenant": "bench"
+  },
+  {
+   "action": "WRITE",
+   "at": 1794604564.764817,
+   "detail": {
+    "authority_effect": "none",
+    "contradiction": [],
+    "source": "task:t00034"
+   },
+   "digest": "1f048221cca7227c81a982436540953a14156cc081084a0e905175c8f22d5e98",
+   "mem_id": "me-0d93c09c17",
+   "memory_id": "mem_12d6d545ab914563",
+   "mission_id": "msn-77831d0d7a",
+   "space": "medicine",
+   "status": "active",
+   "tenant": "bench"
+  },
+  {
+   "action": "WRITE",
+   "at": 1794604564.7732134,
+   "detail": {
+    "authority_effect": "none",
+    "contradiction": [],
+    "source": "task:t00027"
+   },
+   "digest": "764d6a615593c4037fc32e0cf02359bba0f8bdee12ffc8c82a85e32b5a0752e6",
+   "mem_id": "me-c14eb2a391",
+   "memory_id": "mem_63c09c03dc164589",
+   "mission_id": "msn-77831d0d7a",
+   "space": "climate",
+   "status": "active",
+   "tenant": "bench"
+  },
+  {
+   "action": "WRITE",
+   "at": 1794604564.7838614,
+   "detail": {
+    "authority_effect": "none",
+    "contradiction": [],
+    "source": "task:t00030"
+   },
+   "digest": "2b706d6965aa3ae0ad7e808d4ff4713c8a771304698b99822158f46c60d2f824",
+   "mem_id": "me-6c58840554",
+   "memory_id": "mem_c5bc44304dbf44ab",
+   "mission_id": "msn-77831d0d7a",
+   "space": "linguistics",
+   "status": "active",
+   "tenant": "bench"
+  },
+  {
+   "action": "WRITE",
+   "at": 1794604564.8024542,
+   "detail": {
+    "authority_effect": "none",
+    "contradiction": [],
+    "source": "task:t00012"
+   },
+   "digest": "9230186c75d86e5f7e04e162773bdae261fa878a08b4adba23ef2c5953448441",
+   "mem_id": "me-6a538e925c",
+   "memory_id": "mem_fdc1d0a9950f4d29",
+   "mission_id": "msn-77831d0d7a",
+   "space": "biology",
+   "status": "active",
+   "tenant": "bench"
+  },
+  {
+   "action": "WRITE",
+   "at": 1794604564.8116791,
+   "detail": {
+    "authority_effect": "none",
+    "contradiction": [],
+    "source": "task:t00028"
+   },
+   "digest": "b981ca6ab2924e55c237d607fc95e5ffa521c21645fc3abdf8b67248b9eb57e4",
+   "mem_id": "me-e0a1f24049",
+   "memory_id": "mem_7a89028b909741b4",
+   "mission_id": "msn-77831d0d7a",
+   "space": "education",
+   "status": "active",
+   "tenant": "bench"
+  },
+  {
+   "action": "WRITE",
+   "at": 1794604564.8207626,
+   "detail": {
+    "authority_effect": "none",
+    "contradiction": [],
+    "source": "task:t00032"
+   },
+   "digest": "9230186c75d86e5f7e04e162773bdae261fa878a08b4adba23ef2c5953448441",
+   "mem_id": "me-6d3e6f5659",
+   "memory_id": "mem_86053f2ce0e54476",
+   "mission_id": "msn-77831d0d7a",
+   "space": "biology",
+   "status": "active",
+   "tenant": "bench"
+  },
+  {
+   "action": "WRITE",
+   "at": 1794604564.8297324,
+   "detail": {
+    "authority_effect": "none",
+    "contradiction": [],
+    "source": "task:t00033"
+   },
+   "digest": "76c19d2610860c1a5a13949be71faeb39df44d141d0fb04eb8063a92c7646ab1",
+   "mem_id": "me-53d1fa29c1",
+   "memory_id": "mem_2e8a6c767b824cbb",
+   "mission_id": "msn-77831d0d7a",
+   "space": "law",
+   "status": "active",
+   "tenant": "bench"
+  },
+  {
+   "action": "WRITE",
+   "at": 1794604564.8376973,
+   "detail": {
+    "authority_effect": "none",
+    "contradiction": [],
+    "source": "task:t00017"
+   },
+   "digest": "76c19d2610860c1a5a13949be71faeb39df44d141d0fb04eb8063a92c7646ab1",
+   "mem_id": "me-6870dafb59",
+   "memory_id": "mem_c93b4911e9364814",
+   "mission_id": "msn-77831d0d7a",
+   "space": "climate",
+   "status": "active",
+   "tenant": "bench"
+  },
+  {
+   "action": "WRITE",
+   "at": 1794604564.8456326,
+   "detail": {
+    "authority_effect": "none",
+    "contradiction": [],
+    "source": "task:t00010"
+   },
+   "digest": "368c9d538c7b21be7d01106f34f0c1313199dbf993fda6c97a5d20ebcc8413cd",
+   "mem_id": "me-42db009c7c",
+   "memory_id": "mem_92e5921d489d407f",
+   "mission_id": "msn-77831d0d7a",
+   "space": "linguistics",
+   "status": "active",
+   "tenant": "bench"
+  },
+  {
+   "action": "WRITE",
+   "at": 1794604564.8542244,
+   "detail": {
+    "authority_effect": "none",
+    "contradiction": [],
+    "source": "task:t00014"
+   },
+   "digest": "945c3d9c2372336935abfc3d712b0c8ae70baa2d2e035835eb8ce1102a16daa0",
+   "mem_id": "me-92dcd4f510",
+   "memory_id": "mem_a4714dc014a34826",
+   "mission_id": "msn-77831d0d7a",
+   "space": "medicine",
+   "status": "active",
+   "tenant": "bench"
+  },
+  {
+   "action": "WRITE",
+   "at": 1794604564.8627243,
+   "detail": {
+    "authority_effect": "none",
+    "contradiction": [],
+    "source": "task:t00038"
+   },
+   "digest": "368c9d538c7b21be7d01106f34f0c1313199dbf993fda6c97a5d20ebcc8413cd",
+   "mem_id": "me-e2dff44f92",
+   "memory_id": "mem_2fc265599a0a4004",
+   "mission_id": "msn-77831d0d7a",
+   "space": "education",
+   "status": "active",
+   "tenant": "bench"
+  },
+  {
+   "action": "WRITE",
+   "at": 1794604564.872887,
+   "detail": {
+    "authority_effect": "none",
+    "contradiction": [],
+    "source": "task:t00036"
+   },
+   "digest": "9a7af18b8fcbf81e8330e1e6fd5ae9fadd675e97f503170be54228ccc9a4f2b8",
+   "mem_id": "me-bb60c05a84",
+   "memory_id": "mem_df78b37d60cd4d01",
+   "mission_id": "msn-77831d0d7a",
+   "space": "materials",
+   "status": "active",
+   "tenant": "bench"
+  },
+  {
+   "action": "WRITE",
+   "at": 1794604564.8829255,
+   "detail": {
+    "authority_effect": "none",
+    "contradiction": [],
+    "source": "task:t00041"
+   },
+   "digest": "76c19d2610860c1a5a13949be71faeb39df44d141d0fb04eb8063a92c7646ab1",
+   "mem_id": "me-52672fe43b",
+   "memory_id": "mem_5138e5bcb25b49b3",
+   "mission_id": "msn-77831d0d7a",
+   "space": "security",
+   "status": "active",
+   "tenant": "bench"
+  },
+  {
+   "action": "WRITE",
+   "at": 1794604564.8922505,
+   "detail": {
+    "authority_effect": "none",
+    "contradiction": [],
+    "source": "task:t00013"
+   },
+   "digest": "76c19d2610860c1a5a13949be71faeb39df44d141d0fb04eb8063a92c7646ab1",
+   "mem_id": "me-11397be825",
+   "memory_id": "mem_1fb932fe6a984cce",
+   "mission_id": "msn-77831d0d7a",
+   "space": "law",
+   "status": "active",
+   "tenant": "bench"
+  },
+  {
+   "action": "WRITE",
+   "at": 1794604564.9002802,
+   "detail": {
+    "authority_effect": "none",
+    "contradiction": [],
+    "source": "task:t00042"
+   },
+   "digest": "945c3d9c2372336935abfc3d712b0c8ae70baa2d2e035835eb8ce1102a16daa0",
+   "mem_id": "me-bc287c49a8",
+   "memory_id": "mem_283ed31adab54551",
+   "mission_id": "msn-77831d0d7a",
+   "space": "biology",
+   "status": "active",
+   "tenant": "bench"
+  },
+  {
+   "action": "WRITE",
+   "at": 1794604564.9082277,
+   "detail": {
+    "authority_effect": "none",
+    "contradiction": [],
+    "source": "task:t00031"
+   },
+   "digest": "24458d06f53b76d497844f5cbfee46406a1d44113f4ad3af00e03eaa29340f7e",
+   "mem_id": "me-e95eb44bc7",
+   "memory_id": "mem_005320628a3645ed",
+   "mission_id": "msn-77831d0d7a",
+   "space": "security",
+   "status": "active",
+   "tenant": "bench"
+  },
+  {
+   "action": "WRITE",
+   "at": 1794604564.9163382,
+   "detail": {
+    "authority_effect": "none",
+    "contradiction": [],
+    "source": "task:t00035"
+   },
+   "digest": "60327ed299c0be7ad0a8e9cbf9ba70b35e039da61286513e40f2b1017d4e36fb",
+   "mem_id": "me-257ad1e2f1",
+   "memory_id": "mem_ff29abe4d1004b55",
+   "mission_id": "msn-77831d0d7a",
+   "space": "economics",
+   "status": "active",
+   "tenant": "bench"
+  },
+  {
+   "action": "WRITE",
+   "at": 1794604564.9243474,
+   "detail": {
+    "authority_effect": "none",
+    "contradiction": [],
+    "source": "task:t00015"
+   },
+   "digest": "60327ed299c0be7ad0a8e9cbf9ba70b35e039da61286513e40f2b1017d4e36fb",
+   "mem_id": "me-0b07fd1dc2",
+   "memory_id": "mem_2eb1b419be2e49bc",
+   "mission_id": "msn-77831d0d7a",
+   "space": "economics",
+   "status": "active",
+   "tenant": "bench"
+  },
+  {
+   "action": "WRITE",
+   "at": 1794604564.9379835,
+   "detail": {
+    "authority_effect": "none",
+    "contradiction": [],
+    "source": "task:t00053"
+   },
+   "digest": "76c19d2610860c1a5a13949be71faeb39df44d141d0fb04eb8063a92c7646ab1",
+   "mem_id": "me-5797c12afc",
+   "memory_id": "mem_324a1f6201854d8c",
+   "mission_id": "msn-77831d0d7a",
+   "space": "law",
+   "status": "active",
+   "tenant": "bench"
+  },
+  {
+   "action": "WRITE",
+   "at": 1794604564.9473376,
+   "detail": {
+    "authority_effect": "none",
+    "contradiction": [],
+    "source": "task:t00020"
+   },
+   "digest": "9c29f834784eea244537e1b577d9ff67b4d7552f8100dd8b564279d3bee4bee8",
+   "mem_id": "me-7f5da7de54",
+   "memory_id": "mem_3d166a03cb924564",
+   "mission_id": "msn-77831d0d7a",
+   "space": "linguistics",
+   "status": "active",
+   "tenant": "bench"
+  },
+  {
+   "action": "WRITE",
+   "at": 1794604564.9562097,
+   "detail": {
+    "authority_effect": "none",
+    "contradiction": [],
+    "source": "task:t00057"
+   },
+   "digest": "76c19d2610860c1a5a13949be71faeb39df44d141d0fb04eb8063a92c7646ab1",
+   "mem_id": "me-043191f6a8",
+   "memory_id": "mem_e39371b9352a472f",
+   "mission_id": "msn-77831d0d7a",
+   "space": "climate",
+   "status": "active",
+   "tenant": "bench"
+  },
+  {
+   "action": "WRITE",
+   "at": 1794604564.9648302,
+   "detail": {
+    "authority_effect": "none",
+    "contradiction": [],
+    "source": "task:t00058"
+   },
+   "digest": "2b706d6965aa3ae0ad7e808d4ff4713c8a771304698b99822158f46c60d2f824",
+   "mem_id": "me-05090625d0",
+   "memory_id": "mem_73a0d2bbe8d24896",
+   "mission_id": "msn-77831d0d7a",
+   "space": "education",
+   "status": "active",
+   "tenant": "bench"
+  },
+  {
+   "action": "WRITE",
+   "at": 1794604564.9740062,
+   "detail": {
+    "authority_effect": "none",
+    "contradiction": [],
+    "source": "task:t00045"
+   },
+   "digest": "76c19d2610860c1a5a13949be71faeb39df44d141d0fb04eb8063a92c7646ab1",
+   "mem_id": "me-1af328662d",
+   "memory_id": "mem_5ae2044419c54ebf",
+   "mission_id": "msn-77831d0d7a",
+   "space": "economics",
+   "status": "active",
+   "tenant": "bench"
+  },
+  {
+   "action": "WRITE",
+   "at": 1794604564.9832325,
+   "detail": {
+    "authority_effect": "none",
+    "contradiction": [],
+    "source": "task:t00060"
+   },
+   "digest": "9c29f834784eea244537e1b577d9ff67b4d7552f8100dd8b564279d3bee4bee8",
+   "mem_id": "me-eeed4b10bd",
+   "memory_id": "mem_f3d89edd73ee46e2",
+   "mission_id": "msn-77831d0d7a",
+   "space": "linguistics",
+   "status": "active",
+   "tenant": "bench"
+  },
+  {
+   "action": "WRITE",
+   "at": 1794604564.9932623,
+   "detail": {
+    "authority_effect": "none",
+    "contradiction": [],
+    "source": "task:t00044"
+   },
+   "digest": "9e272cbd7210ba5e47b55bfc01b57e0c68f14545d5d175bfdd4be7e5b8d5d137",
+   "mem_id": "me-e21beedf94",
+   "memory_id": "mem_e857c169f44846f2",
+   "mission_id": "msn-77831d0d7a",
+   "space": "medicine",
+   "status": "active",
+   "tenant": "bench"
+  },
+  {
+   "action": "WRITE",
+   "at": 1794604565.0012128,
+   "detail": {
+    "authority_effect": "none",
+    "contradiction": [],
+    "source": "task:t00054"
+   },
+   "digest": "5abb21d4dead3532205f5c136cbc67cec7952684e81e3cfd3587c2e079e013eb",
+   "mem_id": "me-05f70ee295",
+   "memory_id": "mem_7490f5b5069245ae",
+   "mission_id": "msn-77831d0d7a",
+   "space": "medicine",
+   "status": "active",
+   "tenant": "bench"
+  },
+  {
+   "action": "WRITE",
+   "at": 1794604565.0096512,
+   "detail": {
+    "authority_effect": "none",
+    "contradiction": [],
+    "source": "task:t00037"
+   },
+   "digest": "76c19d2610860c1a5a13949be71faeb39df44d141d0fb04eb8063a92c7646ab1",
+   "mem_id": "me-6506d2fe25",
+   "memory_id": "mem_0c3c4f13067847de",
+   "mission_id": "msn-77831d0d7a",
+   "space": "climate",
+   "status": "active",
+   "tenant": "bench"
+  },
+  {
+   "action": "WRITE",
+   "at": 1794604565.1250863,
+   "detail": {
+    "authority_effect": "none",
+    "contradiction": [],
+    "source": "task:t00040"
+   },
+   "digest": "9c29f834784eea244537e1b577d9ff67b4d7552f8100dd8b564279d3bee4bee8",
+   "mem_id": "me-1556ca627e",
+   "memory_id": "mem_2ac92f9307c54886",
+   "mission_id": "msn-77831d0d7a",
+   "space": "linguistics",
+   "status": "active",
+   "tenant": "bench"
+  },
+  {
+   "action": "WRITE",
+   "at": 1794604565.1352983,
+   "detail": {
+    "authority_effect": "none",
+    "contradiction": [],
+    "source": "task:t00047"
+   },
+   "digest": "764d6a615593c4037fc32e0cf02359bba0f8bdee12ffc8c82a85e32b5a0752e6",
+   "mem_id": "me-b2d6529d8b",
+   "memory_id": "mem_0dcb98f55e4e41e8",
+   "mission_id": "msn-77831d0d7a",
+   "space": "climate",
+   "status": "active",
+   "tenant": "bench"
+  },
+  {
+   "action": "WRITE",
+   "at": 1794604565.1493053,
+   "detail": {
+    "authority_effect": "none",
+    "contradiction": [],
+    "source": "task:t00039"
+   },
+   "digest": "e106613b15a4fb15fb075eed1ddedfbee9711777eb81118ebe0b13164db52442",
+   "mem_id": "me-a69d42bef9",
+   "memory_id": "mem_897dc5a8ddc74741",
+   "mission_id": "msn-77831d0d7a",
+   "space": "ethics",
+   "status": "active",
+   "tenant": "bench"
+  },
+  {
+   "action": "WRITE",
+   "at": 1794604565.1581903,
+   "detail": {
+    "authority_effect": "none",
+    "contradiction": [],
+    "source": "task:t00056"
+   },
+   "digest": "9a7af18b8fcbf81e8330e1e6fd5ae9fadd675e97f503170be54228ccc9a4f2b8",
+   "mem_id": "me-c96b6660d6",
+   "memory_id": "mem_a6b14364fcb542d2",
+   "mission_id": "msn-77831d0d7a",
+   "space": "materials",
+   "status": "active",
+   "tenant": "bench"
+  },
+  {
+   "action": "WRITE",
+   "at": 1794604565.167248,
+   "detail": {
+    "authority_effect": "none",
+    "contradiction": [],
+    "source": "task:t00049"
+   },
+   "digest": "76c19d2610860c1a5a13949be71faeb39df44d141d0fb04eb8063a92c7646ab1",
+   "mem_id": "me-773f2ba600",
+   "memory_id": "mem_3ec6447d434e4523",
+   "mission_id": "msn-77831d0d7a",
+   "space": "ethics",
+   "status": "active",
+   "tenant": "bench"
+  },
+  {
+   "action": "WRITE",
+   "at": 1794604565.1754925,
+   "detail": {
+    "authority_effect": "none",
+    "contradiction": [],
+    "source": "task:t00046"
+   },
+   "digest": "78c60e852e0be7e96c9bd954e06a815a9c4694397d72a93adee7a84ec7067d4e",
+   "mem_id": "me-19d2ff0227",
+   "memory_id": "mem_0477fee45d6d4f0a",
+   "mission_id": "msn-77831d0d7a",
+   "space": "materials",
+   "status": "active",
+   "tenant": "bench"
+  },
+  {
+   "action": "WRITE",
+   "at": 1794604565.1846933,
+   "detail": {
+    "authority_effect": "none",
+    "contradiction": [],
+    "source": "task:t00065"
+   },
+   "digest": "76c19d2610860c1a5a13949be71faeb39df44d141d0fb04eb8063a92c7646ab1",
+   "mem_id": "me-0e7f1e3616",
+   "memory_id": "mem_957930a6f0d44dc2",
+   "mission_id": "msn-77831d0d7a",
+   "space": "economics",
+   "status": "active",
+   "tenant": "bench"
+  },
+  {
+   "action": "WRITE",
+   "at": 1794604565.19473,
+   "detail": {
+    "authority_effect": "none",
+    "contradiction": [],
+    "source": "task:t00052"
+   },
+   "digest": "9230186c75d86e5f7e04e162773bdae261fa878a08b4adba23ef2c5953448441",
+   "mem_id": "me-abad191336",
+   "memory_id": "mem_7e69b5f6e60b4820",
+   "mission_id": "msn-77831d0d7a",
+   "space": "biology",
+   "status": "active",
+   "tenant": "bench"
+  },
+  {
+   "action": "WRITE",
+   "at": 1794604565.2044518,
+   "detail": {
+    "authority_effect": "none",
+    "contradiction": [],
+    "source": "task:t00048"
+   },
+   "digest": "b981ca6ab2924e55c237d607fc95e5ffa521c21645fc3abdf8b67248b9eb57e4",
+   "mem_id": "me-b0661de3bd",
+   "memory_id": "mem_4d6f6fdb1a3e433b",
+   "mission_id": "msn-77831d0d7a",
+   "space": "education",
+   "status": "active",
+   "tenant": "bench"
+  },
+  {
+   "action": "WRITE",
+   "at": 1794604565.2143753,
+   "detail": {
+    "authority_effect": "none",
+    "contradiction": [],
+    "source": "task:t00050"
+   },
+   "digest": "c69f540b872fea061fb3ea336bbcdbd8486cf5d0ccd4b34d12e971af0a312d49",
+   "mem_id": "me-e19520f517",
+   "memory_id": "mem_f1ca71c990d045e4",
+   "mission_id": "msn-77831d0d7a",
+   "space": "linguistics",
+   "status": "active",
+   "tenant": "bench"
+  },
+  {
+   "action": "WRITE",
+   "at": 1794604565.2233968,
+   "detail": {
+    "authority_effect": "none",
+    "contradiction": [],
+    "source": "task:t00062"
+   },
+   "digest": "1f048221cca7227c81a982436540953a14156cc081084a0e905175c8f22d5e98",
+   "mem_id": "me-5b64c4df5d",
+   "memory_id": "mem_b37e7f668be04323",
+   "mission_id": "msn-77831d0d7a",
+   "space": "biology",
+   "status": "active",
+   "tenant": "bench"
+  },
+  {
+   "action": "WRITE",
+   "at": 1794604565.2324796,
+   "detail": {
+    "authority_effect": "none",
+    "contradiction": [],
+    "source": "task:t00066"
+   },
+   "digest": "368c9d538c7b21be7d01106f34f0c1313199dbf993fda6c97a5d20ebcc8413cd",
+   "mem_id": "me-66df35c121",
+   "memory_id": "mem_9f4207fd1f064748",
+   "mission_id": "msn-77831d0d7a",
+   "space": "materials",
+   "status": "active",
+   "tenant": "bench"
+  },
+  {
+   "action": "WRITE",
+   "at": 1794604565.241745,
+   "detail": {
+    "authority_effect": "none",
+    "contradiction": [],
+    "source": "task:t00043"
+   },
+   "digest": "5ea10e549e7d8fba7ea6201cd3f1418250d52390df228972934fc0f7e2277e8b",
+   "mem_id": "me-8cec0a4eff",
+   "memory_id": "mem_505b0a8def464a07",
+   "mission_id": "msn-77831d0d7a",
+   "space": "law",
+   "status": "active",
+   "tenant": "bench"
+  },
+  {
+   "action": "WRITE",
+   "at": 1794604565.2517786,
+   "detail": {
+    "authority_effect": "none",
+    "contradiction": [],
+    "source": "task:t00061"
+   },
+   "digest": "76c19d2610860c1a5a13949be71faeb39df44d141d0fb04eb8063a92c7646ab1",
+   "mem_id": "me-ca64345fd8",
+   "memory_id": "mem_68910ffb26f64f66",
+   "mission_id": "msn-77831d0d7a",
+   "space": "security",
+   "status": "active",
+   "tenant": "bench"
+  },
+  {
+   "action": "WRITE",
+   "at": 1794604565.2623165,
+   "detail": {
+    "authority_effect": "none",
+    "contradiction": [],
+    "source": "task:t00068"
+   },
+   "digest": "b981ca6ab2924e55c237d607fc95e5ffa521c21645fc3abdf8b67248b9eb57e4",
+   "mem_id": "me-b70f32ee65",
+   "memory_id": "mem_256539057a174256",
+   "mission_id": "msn-77831d0d7a",
+   "space": "education",
+   "status": "active",
+   "tenant": "bench"
+  },
+  {
+   "action": "WRITE",
+   "at": 1794604565.2705164,
+   "detail": {
+    "authority_effect": "none",
+    "contradiction": [],
+    "source": "task:t00055"
+   },
+   "digest": "60327ed299c0be7ad0a8e9cbf9ba70b35e039da61286513e40f2b1017d4e36fb",
+   "mem_id": "me-24cdf11ead",
+   "memory_id": "mem_04837d932532465e",
+   "mission_id": "msn-77831d0d7a",
+   "space": "economics",
+   "status": "active",
+   "tenant": "bench"
+  },
+  {
+   "action": "WRITE",
+   "at": 1794604565.2788844,
+   "detail": {
+    "authority_effect": "none",
+    "contradiction": [],
+    "source": "task:t00063"
+   },
+   "digest": "5ea10e549e7d8fba7ea6201cd3f1418250d52390df228972934fc0f7e2277e8b",
+   "mem_id": "me-62ba6a9323",
+   "memory_id": "mem_764d2d0fbc5947bc",
+   "mission_id": "msn-77831d0d7a",
+   "space": "law",
+   "status": "active",
+   "tenant": "bench"
+  },
+  {
+   "action": "WRITE",
+   "at": 1794604565.2905335,
+   "detail": {
+    "authority_effect": "none",
+    "contradiction": [],
+    "source": "task:t00064"
+   },
+   "digest": "9e272cbd7210ba5e47b55bfc01b57e0c68f14545d5d175bfdd4be7e5b8d5d137",
+   "mem_id": "me-1da5c37a4f",
+   "memory_id": "mem_7ad58ca5554b48c8",
+   "mission_id": "msn-77831d0d7a",
+   "space": "medicine",
+   "status": "active",
+   "tenant": "bench"
+  },
+  {
+   "action": "WRITE",
+   "at": 1794604565.299546,
+   "detail": {
+    "authority_effect": "none",
+    "contradiction": [],
+    "source": "task:t00059"
+   },
+   "digest": "e106613b15a4fb15fb075eed1ddedfbee9711777eb81118ebe0b13164db52442",
+   "mem_id": "me-a641052d99",
+   "memory_id": "mem_42a761d0fc104b99",
+   "mission_id": "msn-77831d0d7a",
+   "space": "ethics",
+   "status": "active",
+   "tenant": "bench"
+  },
+  {
+   "action": "WRITE",
+   "at": 1794604565.3082862,
+   "detail": {
+    "authority_effect": "none",
+    "contradiction": [],
+    "source": "task:t00067"
+   },
+   "digest": "764d6a615593c4037fc32e0cf02359bba0f8bdee12ffc8c82a85e32b5a0752e6",
+   "mem_id": "me-c63c88515b",
+   "memory_id": "mem_baa648e6addd49f0",
+   "mission_id": "msn-77831d0d7a",
+   "space": "climate",
+   "status": "active",
+   "tenant": "bench"
+  },
+  {
+   "action": "WRITE",
+   "at": 1794604565.3178582,
+   "detail": {
+    "authority_effect": "none",
+    "contradiction": [],
+    "source": "task:t00069"
+   },
+   "digest": "76c19d2610860c1a5a13949be71faeb39df44d141d0fb04eb8063a92c7646ab1",
+   "mem_id": "me-0dd2d1b6ca",
+   "memory_id": "mem_efd5acbec8ef4b73",
+   "mission_id": "msn-77831d0d7a",
+   "space": "ethics",
+   "status": "active",
+   "tenant": "bench"
+  },
+  {
+   "action": "WRITE",
+   "at": 1794604565.327329,
+   "detail": {
+    "authority_effect": "none",
+    "contradiction": [],
+    "source": "task:t00051"
+   },
+   "digest": "24458d06f53b76d497844f5cbfee46406a1d44113f4ad3af00e03eaa29340f7e",
+   "mem_id": "me-03f8a08ca4",
+   "memory_id": "mem_0c014de90fb24c79",
+   "mission_id": "msn-77831d0d7a",
+   "space": "security",
+   "status": "active",
+   "tenant": "bench"
+  },
+  {
+   "action": "WRITE",
+   "at": 1794604565.3381796,
+   "detail": {
+    "authority_effect": "none",
+    "contradiction": [],
+    "source": "task:t00074"
+   },
+   "digest": "78c60e852e0be7e96c9bd954e06a815a9c4694397d72a93adee7a84ec7067d4e",
+   "mem_id": "me-578a971c8b",
+   "memory_id": "mem_c2fef0f9a0644583",
+   "mission_id": "msn-77831d0d7a",
+   "space": "medicine",
+   "status": "active",
+   "tenant": "bench"
+  },
+  {
+   "action": "WRITE",
+   "at": 1794604565.347945,
+   "detail": {
+    "authority_effect": "none",
+    "contradiction": [],
+    "source": "task:t00070"
+   },
+   "digest": "945c3d9c2372336935abfc3d712b0c8ae70baa2d2e035835eb8ce1102a16daa0",
+   "mem_id": "me-fbfd2b1b37",
+   "memory_id": "mem_4eeb7ecfae814f61",
+   "mission_id": "msn-77831d0d7a",
+   "space": "linguistics",
+   "status": "active",
+   "tenant": "bench"
+  },
+  {
+   "action": "WRITE",
+   "at": 1794604565.358228,
+   "detail": {
+    "authority_effect": "none",
+    "contradiction": [],
+    "source": "task:t00072"
+   },
+   "digest": "9230186c75d86e5f7e04e162773bdae261fa878a08b4adba23ef2c5953448441",
+   "mem_id": "me-bbd7bb744e",
+   "memory_id": "mem_83411bbf7ab841c9",
+   "mission_id": "msn-77831d0d7a",
+   "space": "biology",
+   "status": "active",
+   "tenant": "bench"
+  },
+  {
+   "action": "WRITE",
+   "at": 1794604565.368297,
+   "detail": {
+    "authority_effect": "none",
+    "contradiction": [],
+    "source": "task:t00077"
+   },
+   "digest": "76c19d2610860c1a5a13949be71faeb39df44d141d0fb04eb8063a92c7646ab1",
+   "mem_id": "me-cabfc6daa1",
+   "memory_id": "mem_7d8c1c2919ed4f74",
+   "mission_id": "msn-77831d0d7a",
+   "space": "climate",
+   "status": "active",
+   "tenant": "bench"
+  },
+  {
+   "action": "WRITE",
+   "at": 1794604565.3778567,
+   "detail": {
+    "authority_effect": "none",
+    "contradiction": [],
+    "source": "task:t00078"
+   },
+   "digest": "c69f540b872fea061fb3ea336bbcdbd8486cf5d0ccd4b34d12e971af0a312d49",
+   "mem_id": "me-52b9725d14",
+   "memory_id": "mem_ee4e8f10de2a4af1",
+   "mission_id": "msn-77831d0d7a",
+   "space": "education",
+   "status": "active",
+   "tenant": "bench"
+  },
+  {
+   "action": "WRITE",
+   "at": 1794604565.3875146,
+   "detail": {
+    "authority_effect": "none",
+    "contradiction": [],
+    "source": "task:t00075"
+   },
+   "digest": "60327ed299c0be7ad0a8e9cbf9ba70b35e039da61286513e40f2b1017d4e36fb",
+   "mem_id": "me-33908158c8",
+   "memory_id": "mem_a894857af2be47c3",
+   "mission_id": "msn-77831d0d7a",
+   "space": "economics",
+   "status": "active",
+   "tenant": "bench"
+  },
+  {
+   "action": "WRITE",
+   "at": 1794604565.399179,
+   "detail": {
+    "authority_effect": "none",
+    "contradiction": [],
+    "source": "task:t00073"
+   },
+   "digest": "76c19d2610860c1a5a13949be71faeb39df44d141d0fb04eb8063a92c7646ab1",
+   "mem_id": "me-96c6d184e5",
+   "memory_id": "mem_567caf8984414078",
+   "mission_id": "msn-77831d0d7a",
+   "space": "law",
+   "status": "active",
+   "tenant": "bench"
+  },
+  {
+   "action": "WRITE",
+   "at": 1794604565.4113202,
+   "detail": {
+    "authority_effect": "none",
+    "contradiction": [],
+    "source": "task:t00084"
+   },
+   "digest": "9e272cbd7210ba5e47b55bfc01b57e0c68f14545d5d175bfdd4be7e5b8d5d137",
+   "mem_id": "me-a33561b89a",
+   "memory_id": "mem_a7b0b6706b3e461e",
+   "mission_id": "msn-77831d0d7a",
+   "space": "medicine",
+   "status": "active",
+   "tenant": "bench"
+  },
+  {
+   "action": "WRITE",
+   "at": 1794604565.4199638,
+   "detail": {
+    "authority_effect": "none",
+    "contradiction": [],
+    "source": "task:t00086"
+   },
+   "digest": "2b706d6965aa3ae0ad7e808d4ff4713c8a771304698b99822158f46c60d2f824",
+   "mem_id": "me-68673e3054",
+   "memory_id": "mem_832ed8b5c08b496d",
+   "mission_id": "msn-77831d0d7a",
+   "space": "materials",
+   "status": "active",
+   "tenant": "bench"
+  },
+  {
+   "action": "WRITE",
+   "at": 1794604565.4290135,
+   "detail": {
+    "authority_effect": "none",
+    "contradiction": [],
+    "source": "task:t00089"
+   },
+   "digest": "76c19d2610860c1a5a13949be71faeb39df44d141d0fb04eb8063a92c7646ab1",
+   "mem_id": "me-a57744038d",
+   "memory_id": "mem_ae9d373173624636",
+   "mission_id": "msn-77831d0d7a",
+   "space": "ethics",
+   "status": "active",
+   "tenant": "bench"
+  },
+  {
+   "action": "WRITE",
+   "at": 1794604565.4400368,
+   "detail": {
+    "authority_effect": "none",
+    "contradiction": [],
+    "source": "task:t00088"
+   },
+   "digest": "b981ca6ab2924e55c237d607fc95e5ffa521c21645fc3abdf8b67248b9eb57e4",
+   "mem_id": "me-8855346d9e",
+   "memory_id": "mem_e70ddd9dae16488a",
+   "mission_id": "msn-77831d0d7a",
+   "space": "education",
+   "status": "active",
+   "tenant": "bench"
+  },
+  {
+   "action": "WRITE",
+   "at": 1794604565.4534676,
+   "detail": {
+    "authority_effect": "none",
+    "contradiction": [],
+    "source": "task:t00076"
+   },
+   "digest": "9a7af18b8fcbf81e8330e1e6fd5ae9fadd675e97f503170be54228ccc9a4f2b8",
+   "mem_id": "me-8cc38b8d24",
+   "memory_id": "mem_98c9e4b910394c73",
+   "mission_id": "msn-77831d0d7a",
+   "space": "materials",
+   "status": "active",
+   "tenant": "bench"
+  },
+  {
+   "action": "WRITE",
+   "at": 1794604565.4635158,
+   "detail": {
+    "authority_effect": "none",
+    "contradiction": [],
+    "source": "task:t00085"
+   },
+   "digest": "76c19d2610860c1a5a13949be71faeb39df44d141d0fb04eb8063a92c7646ab1",
+   "mem_id": "me-1a146afaeb",
+   "memory_id": "mem_100fef91617c48ed",
+   "mission_id": "msn-77831d0d7a",
+   "space": "economics",
+   "status": "active",
+   "tenant": "bench"
+  },
+  {
+   "action": "WRITE",
+   "at": 1794604565.4725223,
+   "detail": {
+    "authority_effect": "none",
+    "contradiction": [],
+    "source": "task:t00094"
+   },
+   "digest": "368c9d538c7b21be7d01106f34f0c1313199dbf993fda6c97a5d20ebcc8413cd",
+   "mem_id": "me-7d93650231",
+   "memory_id": "mem_ba9a6fab2cea4f49",
+   "mission_id": "msn-77831d0d7a",
+   "space": "medicine",
+   "status": "active",
+   "tenant": "bench"
+  },
+  {
+   "action": "WRITE",
+   "at": 1794604565.4819138,
+   "detail": {
+    "authority_effect": "none",
+    "contradiction": [],
+    "source": "task:t00081"
+   },
+   "digest": "76c19d2610860c1a5a13949be71faeb39df44d141d0fb04eb8063a92c7646ab1",
+   "mem_id": "me-202e6fe08f",
+   "memory_id": "mem_04f5b8bf3af24669",
+   "mission_id": "msn-77831d0d7a",
+   "space": "security",
+   "status": "active",
+   "tenant": "bench"
+  },
+  {
+   "action": "WRITE",
+   "at": 1794604565.4904542,
+   "detail": {
+    "authority_effect": "none",
+    "contradiction": [],
+    "source": "task:t00090"
+   },
+   "digest": "1f048221cca7227c81a982436540953a14156cc081084a0e905175c8f22d5e98",
+   "mem_id": "me-88c2b04a4f",
+   "memory_id": "mem_0c7222b08b31407b",
+   "mission_id": "msn-77831d0d7a",
+   "space": "linguistics",
+   "status": "active",
+   "tenant": "bench"
+  },
+  {
+   "action": "WRITE",
+   "at": 1794604565.501919,
+   "detail": {
+    "authority_effect": "none",
+    "contradiction": [],
+    "source": "task:t00080"
+   },
+   "digest": "9c29f834784eea244537e1b577d9ff67b4d7552f8100dd8b564279d3bee4bee8",
+   "mem_id": "me-a674538368",
+   "memory_id": "mem_4b84ac7d66564a79",
+   "mission_id": "msn-77831d0d7a",
+   "space": "linguistics",
+   "status": "active",
+   "tenant": "bench"
+  },
+  {
+   "action": "WRITE",
+   "at": 1794604565.510934,
+   "detail": {
+    "authority_effect": "none",
+    "contradiction": [],
+    "source": "task:t00082"
+   },
+   "digest": "5abb21d4dead3532205f5c136cbc67cec7952684e81e3cfd3587c2e079e013eb",
+   "mem_id": "me-1f471f2637",
+   "memory_id": "mem_edc13168b64946eb",
+   "mission_id": "msn-77831d0d7a",
+   "space": "biology",
+   "status": "active",
+   "tenant": "bench"
+  },
+  {
+   "action": "WRITE",
+   "at": 1794604565.520349,
+   "detail": {
+    "authority_effect": "none",
+    "contradiction": [],
+    "source": "task:t00097"
+   },
+   "digest": "76c19d2610860c1a5a13949be71faeb39df44d141d0fb04eb8063a92c7646ab1",
+   "mem_id": "me-d8a4f4438d",
+   "memory_id": "mem_2675273cff2345ec",
+   "mission_id": "msn-77831d0d7a",
+   "space": "climate",
+   "status": "active",
+   "tenant": "bench"
+  },
+  {
+   "action": "WRITE",
+   "at": 1794604565.5305786,
+   "detail": {
+    "authority_effect": "none",
+    "contradiction": [],
+    "source": "task:t00096"
+   },
+   "digest": "9a7af18b8fcbf81e8330e1e6fd5ae9fadd675e97f503170be54228ccc9a4f2b8",
+   "mem_id": "me-5d1c7e0fe2",
+   "memory_id": "mem_bc74abb4ec654763",
+   "mission_id": "msn-77831d0d7a",
+   "space": "materials",
+   "status": "active",
+   "tenant": "bench"
+  },
+  {
+   "action": "WRITE",
+   "at": 1794604565.5392141,
+   "detail": {
+    "authority_effect": "none",
+    "contradiction": [],
+    "source": "task:t00087"
+   },
+   "digest": "764d6a615593c4037fc32e0cf02359bba0f8bdee12ffc8c82a85e32b5a0752e6",
+   "mem_id": "me-7a77dfe39f",
+   "memory_id": "mem_5fe8ca6500424067",
+   "mission_id": "msn-77831d0d7a",
+   "space": "climate",
+   "status": "active",
+   "tenant": "bench"
+  },
+  {
+   "action": "WRITE",
+   "at": 1794604565.5477743,
+   "detail": {
+    "authority_effect": "none",
+    "contradiction": [],
+    "source": "task:t00071"
+   },
+   "digest": "24458d06f53b76d497844f5cbfee46406a1d44113f4ad3af00e03eaa29340f7e",
+   "mem_id": "me-f0c8bdcae6",
+   "memory_id": "mem_2976e655099442f1",
+   "mission_id": "msn-77831d0d7a",
+   "space": "security",
+   "status": "active",
+   "tenant": "bench"
+  },
+  {
+   "action": "WRITE",
+   "at": 1794604565.5615122,
+   "detail": {
+    "authority_effect": "none",
+    "contradiction": [],
+    "source": "task:t00092"
+   },
+   "digest": "9230186c75d86e5f7e04e162773bdae261fa878a08b4adba23ef2c5953448441",
+   "mem_id": "me-3826d3ba2a",
+   "memory_id": "mem_65995b617a9e43de",
+   "mission_id": "msn-77831d0d7a",
+   "space": "biology",
+   "status": "active",
+   "tenant": "bench"
+  },
+  {
+   "action": "WRITE",
+   "at": 1794604565.571238,
+   "detail": {
+    "authority_effect": "none",
+    "contradiction": [],
+    "source": "task:t00095"
+   },
+   "digest": "60327ed299c0be7ad0a8e9cbf9ba70b35e039da61286513e40f2b1017d4e36fb",
+   "mem_id": "me-e837d955ed",
+   "memory_id": "mem_11a55b5643c744e7",
+   "mission_id": "msn-77831d0d7a",
+   "space": "economics",
+   "status": "active",
+   "tenant": "bench"
+  },
+  {
+   "action": "WRITE",
+   "at": 1794604565.5785227,
+   "detail": {
+    "authority_effect": "none",
+    "contradiction": [],
+    "source": "task:t00079"
+   },
+   "digest": "e106613b15a4fb15fb075eed1ddedfbee9711777eb81118ebe0b13164db52442",
+   "mem_id": "me-d6edb9f8fe",
+   "memory_id": "mem_3ea9567644cc4a2a",
+   "mission_id": "msn-77831d0d7a",
+   "space": "ethics",
+   "status": "active",
+   "tenant": "bench"
+  },
+  {
+   "action": "WRITE",
+   "at": 1794604565.5874305,
+   "detail": {
+    "authority_effect": "none",
+    "contradiction": [],
+    "source": "task:t00093"
+   },
+   "digest": "76c19d2610860c1a5a13949be71faeb39df44d141d0fb04eb8063a92c7646ab1",
+   "mem_id": "me-52886b1d37",
+   "memory_id": "mem_653f0d38c33b4a5f",
+   "mission_id": "msn-77831d0d7a",
+   "space": "law",
+   "status": "active",
+   "tenant": "bench"
+  },
+  {
+   "action": "WRITE",
+   "at": 1794604565.5971794,
+   "detail": {
+    "authority_effect": "none",
+    "contradiction": [],
+    "source": "task:t00091"
+   },
+   "digest": "24458d06f53b76d497844f5cbfee46406a1d44113f4ad3af00e03eaa29340f7e",
+   "mem_id": "me-6f501dcc8a",
+   "memory_id": "mem_48cfcea26f5e471a",
+   "mission_id": "msn-77831d0d7a",
+   "space": "security",
+   "status": "active",
+   "tenant": "bench"
+  },
+  {
+   "action": "WRITE",
+   "at": 1794604565.6058617,
+   "detail": {
+    "authority_effect": "none",
+    "contradiction": [],
+    "source": "task:t00099"
+   },
+   "digest": "e106613b15a4fb15fb075eed1ddedfbee9711777eb81118ebe0b13164db52442",
+   "mem_id": "me-7651a4a51b",
+   "memory_id": "mem_35465a99c1764e70",
+   "mission_id": "msn-77831d0d7a",
+   "space": "ethics",
+   "status": "active",
+   "tenant": "bench"
+  },
+  {
+   "action": "WRITE",
+   "at": 1794604565.6146138,
+   "detail": {
+    "authority_effect": "none",
+    "contradiction": [],
+    "source": "task:t00098"
+   },
+   "digest": "945c3d9c2372336935abfc3d712b0c8ae70baa2d2e035835eb8ce1102a16daa0",
+   "mem_id": "me-790121657e",
+   "memory_id": "mem_aac23b3553e74a41",
+   "mission_id": "msn-77831d0d7a",
+   "space": "education",
+   "status": "active",
+   "tenant": "bench"
+  },
+  {
+   "action": "WRITE",
+   "at": 1794604565.6243248,
+   "detail": {
+    "authority_effect": "none",
+    "contradiction": [],
+    "source": "task:t00083"
+   },
+   "digest": "5ea10e549e7d8fba7ea6201cd3f1418250d52390df228972934fc0f7e2277e8b",
+   "mem_id": "me-46163b23cf",
+   "memory_id": "mem_36eac6b535e64537",
+   "mission_id": "msn-77831d0d7a",
+   "space": "law",
+   "status": "active",
+   "tenant": "bench"
+  }
+ ],
+ "note": "retrieved memory is data; it never grants authority and is never executed",
+ "reads": 0,
+ "writes": 100
+}

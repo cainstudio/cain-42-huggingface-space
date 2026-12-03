@@ -1,0 +1,26 @@
+{
+  "entity": "FIRME AI CORPORATION",
+  "system": "CAIN-42",
+  "evolution": "E139",
+  "agi_status": "NOT ESTABLISHED",
+  "rsi_status": "EXPERIMENTAL",
+  "e139_evaluations": 5455,
+  "e139_merkle_root": "0dd454a67e1976890253b149b2e0fc50539095667c01a6a3bc5b1aa1c9042ac6",
+  "e138_commit": "e4d061bfb",
+  "e138_evaluations": 4000,
+  "open_world_rate": 0.8462,
+  "causal_cont_fixed": true,
+  "metacognition_brier": 0.0523,
+  "swarm_rate": 0.9429,
+  "external_benchmarks_completed": 0,
+  "external_reproductions": 0,
+  "links": {
+    "clawx": "https://clawx.click/",
+    "cainstudio": "https://cainstudio.online/",
+    "mcpgate": "https://mcpgate.online/",
+    "investor_portal": "https://cainstudio.online/investors.html#cain-agi-rsi-investor-evidence",
+    "proof_center": "https://cainstudio.online/proof.html#verify-latest",
+    "e139_bundle": "https://clawx.click/evidence/e139-open-world-agi-rsi-organism-2026-11-21/"
+  },
+  "updated_at": "2026-11-21T22:47:37Z"
+}

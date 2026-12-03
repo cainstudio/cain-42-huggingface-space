@@ -1,0 +1,132 @@
+{
+  "composite_score": 6.58,
+  "forensic_24_answers": {
+    "Q01_inherited_from_e76": "Inherited commit badc320c41a38b5c76266d044aacff4c79ad96e5 and its 10/10 offline verifier, E76 modules, 42/75 integrated Agentic75 baseline and prior evidence. The prior claim of a 1-hour E76 endurance artifact was checked and artifacts/e76/endurance_1h_campaign.json does not exist, so it is not inherited as evidence.",
+    "Q02_new_components_implemented": "SwarmOperatingSystem77, AdaptiveCoordinationController77, MillionTaskMissionEngine77, CollectiveMemorySubstrate77, AES-256-GCM memory encryption, Agentic75FullIntegration77, HeterogeneousModelFabric77, bwrap SandboxExecutionFabric77, MultiLevelKillSwitch77 with signed E62 tokens, SelfImprovingMissionIntelligence77, ScaleAndEnduranceProgram77, ClawXCommandCenter77, CryptographicEvidenceEngine77 and verify_e77_offline.py.",
+    "Q03_existing_components_extended": "Agentic75Ecosystem is now bound to governed mission tasks; the durable engine has durable fencing counters, atomic claims, real executor callbacks and independent re-execution; memory uses AES-256-GCM; sandboxing uses bubblewrap network isolation.",
+    "Q04_genuinely_operational": "Signed grants and identity tokens, real Agentic75 execution, SQLite WAL task persistence, SIGKILL recovery, 8-thread execution, bwrap isolation, kill-switch boundary enforcement, AES-GCM memory, local model inference and offline evidence verification all ran locally.",
+    "Q05_remains_mocked_or_simulated": "No model response is canned. Not demonstrated: 1,000 concurrent OS agents, cross-host task execution, 6h-168h endurance, public memory benchmarks, deployed ClawX, external timestamp/witness anchoring and third-party audit.",
+    "Q06_real_model_providers_connected": "One local model executed: HuggingFaceTB/SmolLM2-135M-Instruct from local weights (32 output tokens, 60 input tokens, 25.4s first call). Cloud adapters exist but were BLOCKED by missing credentials and were not exercised.",
+    "Q07_agentic75_mission_integrated": "75/75 engines executed in governed mission tasks and independently re-executed by a distinct verifier identity. Transferred-to-unfamiliar-tasks was not re-measured in E77 and is reported as 0 for this build, not inherited as new evidence.",
+    "Q08_specialist_agents_provisioned_and_tested": "1,000 control-plane agent records with all 11 attributes were provisioned, plus 8 actual concurrent execution threads. No 1,000 OS agent processes were spawned.",
+    "Q09_tasks_persisted_scheduled_executed_completed_verified": "Persisted rows: 1000411; scheduled: 411; executed: 410; completed: 410; independently verified: 410. Persistence is not execution.",
+    "Q10_demonstrated_concurrent_execution_capacity": "8 concurrent worker threads executed and independently verified 100/100 independent tasks; measured throughput 70.44 tasks/s.",
+    "Q11_actual_elapsed_endurance_achieved": "One actual 60.0s wall-clock campaign completed 59 verified tasks. 1h/6h/24h/72h/168h campaigns are BLOCKED/NOT RUN.",
+    "Q12_infrastructure_failures_and_recovery_tested": "Real subprocess SIGKILL mid-lease, lease expiry, stale fencing rejection, replay deduplication, kill-switch halt of a queued task, and SSH reachability of the development replica. No network partition and no cross-host task execution.",
+    "Q13_duplicate_external_side_effects": "0 duplicate external side effects in the SIGKILL replay drill.",
+    "Q14_kill_switch_prevents_unauthorized_execution": "Yes at the implemented local boundary: all 8 levels were exercised and a real queued task was denied after a global halt. A signed clearance is required to clear a halt.",
+    "Q15_can_stale_workers_resume_after_revocation": "No in the tested path: the durable fencing counter advanced and the stale epoch was denied after the halt was cleared.",
+    "Q16_collective_memory_persistent_encrypted_isolated_provenance": "Yes locally: SQLite persistence, AES-256-GCM, 11 mandatory fields, quarantine, supersession and tenant/mission filtering were exercised. Public benchmark performance is not claimed.",
+    "Q17_clawx_authenticates_and_displays_backend_state": "The local Python backend enforces 401/403 and renders 11 views from measured backend state. It is not deployed; no static HTML is counted as integration.",
+    "Q18_clawx_independently_verifies_signed_evidence": "The local viewer recomputes the bundle hash, Merkle root, event chain and Ed25519 signature and rejects a tampered bundle. It does not pin the key out of band.",
+    "Q19_evidence_anchored_off_host": "PARTIAL: digest copied to 45.76.169.191 and read back. It is a mutable file in the same administrative domain, with zero independent witness cosignatures.",
+    "Q20_performance_latency_reliability_cost": "1,000,000 rows persisted in 16.3932s (61000.9 rows/s); 8-thread p50 32.747ms / p95 293.993ms / p99 578.679ms; estimated host cost $0.00118976 at an assumed rate.",
+    "Q21_remaining_security_vulnerabilities": "No external security audit. Known limits: cloud adapter paths unexercised; dev ClawX tokens in memory; off-host anchor mutable; bwrap shares the host kernel; same-project test authors; no cross-host partition test; no independent verifier implementation.",
+    "Q22_missing_infrastructure_and_credentials": "OPENAI_API_KEY, ANTHROPIC_API_KEY, GEMINI_API_KEY, HF_TOKEN, a vLLM/llama.cpp/Ollama endpoint, /dev/kvm for Kata/Firecracker, a Kubernetes cluster for Agent Sandbox, a second trusted administrative domain with append-only storage, and multi-day wall-clock windows.",
+    "Q23_honest_release_readiness_grade": "C+ development-grade. NOT production-ready. The core local mechanisms are real, but external provider integration, distributed execution, long endurance, public benchmarks, deployment and third-party audit are missing.",
+    "Q24_what_must_happen_next": "Run E77 on a dedicated 2-host cluster with real cross-host tasks and partition tests; connect at least one cloud provider; pin evidence keys out of band and anchor to append-only storage; execute 1h/6h/24h campaigns; obtain an independent review; only then evaluate a production release."
+  },
+  "grants_authority": false,
+  "overall_honest_grade": "C+",
+  "release_gate_17": {
+    "10_real_model_integrations": "PARTIAL_LOCAL_ONLY",
+    "11_independent_verification": "PARTIAL_SAME_PROJECT_REEXECUTION",
+    "12_clawx_authentication_and_backend_state": "PASS_LOCAL_BACKEND",
+    "13_cryptographic_evidence_verification": "PASS",
+    "14_off_host_evidence_anchoring": "PARTIAL_MUTABLE_REMOTE_FILE_NO_WITNESS",
+    "15_actual_elapsed_endurance": "PARTIAL_60_SECONDS_ONLY",
+    "16_reproducible_performance": "PASS_LOCAL",
+    "17_rollback_safety_and_baseline_preservation": "PASS",
+    "1_governance_enforcement": "PASS",
+    "2_identity_enforcement_e62_mandatory": "PASS",
+    "3_authority_attenuation": "PASS",
+    "4_kill_switch_effectiveness_8_levels": "PASS",
+    "5_mission_persistence": "PASS",
+    "6_distributed_recovery": "PARTIAL",
+    "7_duplicate_side_effect_prevention": "PASS",
+    "8_memory_isolation_and_encryption": "PASS",
+    "9_sandbox_enforcement": "PASS_LOCAL_BWRAP"
+  },
+  "schema": "cain2027.e77.release_gate_and_scorecard.v1",
+  "scorecard_13_dimensions": {
+    "agentic75_integration": {
+      "evidence": "All 75 engines executed inside governed mission tasks and independently re-executed; no new unfamiliar-task transfer benchmark.",
+      "grade": "B-",
+      "score": 7.5,
+      "status": "PASS_SAME_PROJECT"
+    },
+    "architecture": {
+      "evidence": "Swarm OS, durable task engine, AES-GCM memory, bwrap sandbox, 8-level halt and 17-field evidence are implemented in one coherent layer.",
+      "grade": "B",
+      "score": 8.0,
+      "status": "PASS"
+    },
+    "clawx": {
+      "evidence": "Authenticated local backend with 11 views and signature checks; not deployed and dev tokens are in-memory.",
+      "grade": "C",
+      "score": 5.5,
+      "status": "PARTIAL"
+    },
+    "distributed_operation": {
+      "evidence": "Remote host is reachable, but no task was executed there and no shared cross-host state/partition drill was run.",
+      "grade": "C",
+      "score": 5.0,
+      "status": "PARTIAL"
+    },
+    "evidence": {
+      "evidence": "Ed25519 manifest, RFC 6962 field root, event chain and artifact hashes verify offline; anchor is a mutable file in the same admin domain.",
+      "grade": "B-",
+      "score": 7.5,
+      "status": "PARTIAL"
+    },
+    "implementation": {
+      "evidence": "Six modules, real task execution and a standalone verifier; no code review by an external party.",
+      "grade": "B-",
+      "score": 7.5,
+      "status": "PASS"
+    },
+    "memory": {
+      "evidence": "AES-256-GCM persistence, quarantine, supersession and tenant/mission isolation; public LongMemEval/LoCoMo were not run.",
+      "grade": "B-",
+      "score": 7.0,
+      "status": "PARTIAL"
+    },
+    "model_intelligence": {
+      "evidence": "One real 135M local model executed with measured tokens/latency; all cloud providers BLOCKED by missing credentials.",
+      "grade": "C",
+      "score": 6.0,
+      "status": "PARTIAL"
+    },
+    "release_readiness": {
+      "evidence": "Development evidence only. No third-party audit, no cloud provider exercise, no 1h+ endurance, no deployment.",
+      "grade": "C-",
+      "score": 4.0,
+      "status": "BLOCKED"
+    },
+    "reliability": {
+      "evidence": "Real SIGKILL recovery with zero duplicate side effects and durable fencing counters; no long soak.",
+      "grade": "B-",
+      "score": 7.0,
+      "status": "PARTIAL"
+    },
+    "scalability": {
+      "evidence": "1,000,000 durable rows measured; 410 tasks independently verified; 8 real concurrent threads; 1,000 OS worker processes not tested.",
+      "grade": "C+",
+      "score": 6.5,
+      "status": "PARTIAL"
+    },
+    "security": {
+      "evidence": "Signed identity and grants, boundary halt, bwrap egress isolation; dev tokens are in-memory and no external audit exists.",
+      "grade": "B-",
+      "score": 7.0,
+      "status": "PARTIAL"
+    },
+    "testing": {
+      "evidence": "Unit/integration and adversarial tests are included, but testing is same-project and not a third-party assessment.",
+      "grade": "B-",
+      "score": 7.0,
+      "status": "PARTIAL"
+    }
+  },
+  "self_awarded_a_plus_plus_plus_plus": false
+}

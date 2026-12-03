@@ -1,0 +1,15 @@
+{
+  "all_15_views_authenticated": true,
+  "audit_events": 16,
+  "cross_tenant_blocked": true,
+  "deployment_status": "LOCAL_BACKEND_ONLY_NOT_DEPLOYED",
+  "grants_authority": false,
+  "independent_evidence_verified": true,
+  "researcher_token_cost_visible": true,
+  "schema": "cain2027.e79.clawx_validation.v1",
+  "secrets_redacted": true,
+  "static_html_is_not_integration": true,
+  "tampered_evidence_rejected": true,
+  "unauthenticated_blocked": true,
+  "view_count": 15
+}

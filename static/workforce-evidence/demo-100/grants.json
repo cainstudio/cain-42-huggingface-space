@@ -1,0 +1,2104 @@
+{
+ "grants": [
+  {
+   "capabilities": [
+    "WORK"
+   ],
+   "child_id": "w-16ec78e0a7",
+   "depth": 1,
+   "expires_at": 1794608161.2014737,
+   "grant_id": "grant-cac234592a78",
+   "issued_at": 1794604561.2014737,
+   "max_ops": 8,
+   "mission_id": "msn-77831d0d7a",
+   "ops_used": 0,
+   "parent_grant_digest": null,
+   "parent_grant_id": null,
+   "parent_id": "agent:mission",
+   "parent_pub": "6uOJBdTF7t+DDtCgWw3HRvUsnxy8LuMqn6QrrZOdRj4=",
+   "side_effects": [
+    "local_artifact"
+   ],
+   "signature": "r33+lP1WwSpoufDtBqPSaG4qpOWQKeYaWKzqYQzfnr3iLZXjWhzJDa36nk2GvQAN/SUXgpRwqKAJRLt6Js4DBA=="
+  },
+  {
+   "capabilities": [
+    "WORK"
+   ],
+   "child_id": "w-d791ee9044",
+   "depth": 1,
+   "expires_at": 1794608161.202558,
+   "grant_id": "grant-d9577c29feaf",
+   "issued_at": 1794604561.202558,
+   "max_ops": 8,
+   "mission_id": "msn-77831d0d7a",
+   "ops_used": 0,
+   "parent_grant_digest": null,
+   "parent_grant_id": null,
+   "parent_id": "agent:mission",
+   "parent_pub": "6uOJBdTF7t+DDtCgWw3HRvUsnxy8LuMqn6QrrZOdRj4=",
+   "side_effects": [
+    "local_artifact"
+   ],
+   "signature": "eHDMfRCHgkT+uFeVgWqHlprbAzJ1MV+G7nV7+kIBSOF40Yx3wL0a2B1eLWuH93ghR0Yu6lT8s+sf2op4qiZzBw=="
+  },
+  {
+   "capabilities": [
+    "WORK"
+   ],
+   "child_id": "w-8699713818",
+   "depth": 1,
+   "expires_at": 1794608161.2032278,
+   "grant_id": "grant-7b8505466964",
+   "issued_at": 1794604561.2032278,
+   "max_ops": 8,
+   "mission_id": "msn-77831d0d7a",
+   "ops_used": 0,
+   "parent_grant_digest": null,
+   "parent_grant_id": null,
+   "parent_id": "agent:mission",
+   "parent_pub": "6uOJBdTF7t+DDtCgWw3HRvUsnxy8LuMqn6QrrZOdRj4=",
+   "side_effects": [
+    "local_artifact"
+   ],
+   "signature": "m98ovAGgLmiW/c9Ltxm87Lwcb6vsrtlGI93QVWIRrJQGDDZyoD13D0YEypWY+d8IZw0BkafAVUnD3IeAC0aQAQ=="
+  },
+  {
+   "capabilities": [
+    "WORK"
+   ],
+   "child_id": "w-b43745e14f",
+   "depth": 1,
+   "expires_at": 1794608161.2037792,
+   "grant_id": "grant-33733825a7e0",
+   "issued_at": 1794604561.2037792,
+   "max_ops": 8,
+   "mission_id": "msn-77831d0d7a",
+   "ops_used": 0,
+   "parent_grant_digest": null,
+   "parent_grant_id": null,
+   "parent_id": "agent:mission",
+   "parent_pub": "6uOJBdTF7t+DDtCgWw3HRvUsnxy8LuMqn6QrrZOdRj4=",
+   "side_effects": [
+    "local_artifact"
+   ],
+   "signature": "MnZp0Z1+lFzFzZQdrQAEmc+fOvmqmeRDYSuu7FF6sng5wixSeyfJ1Re8RQPH6nGHRNRjPT06RtPOCAx3WGtKBg=="
+  },
+  {
+   "capabilities": [
+    "WORK"
+   ],
+   "child_id": "w-666d4a6b81",
+   "depth": 1,
+   "expires_at": 1794608161.2043762,
+   "grant_id": "grant-ca37b25b5027",
+   "issued_at": 1794604561.2043762,
+   "max_ops": 8,
+   "mission_id": "msn-77831d0d7a",
+   "ops_used": 0,
+   "parent_grant_digest": null,
+   "parent_grant_id": null,
+   "parent_id": "agent:mission",
+   "parent_pub": "6uOJBdTF7t+DDtCgWw3HRvUsnxy8LuMqn6QrrZOdRj4=",
+   "side_effects": [
+    "local_artifact"
+   ],
+   "signature": "mUYTu+2yanHMFVEITx/Wwtp/qtZWZ6b290AAxhskLnhKISV+YG9nfg9DNYpbwh0oD0oy/1getAGWzeCetZcjDQ=="
+  },
+  {
+   "capabilities": [
+    "WORK"
+   ],
+   "child_id": "w-373f9af1c7",
+   "depth": 1,
+   "expires_at": 1794608161.2049265,
+   "grant_id": "grant-627de1cf2c8e",
+   "issued_at": 1794604561.2049265,
+   "max_ops": 8,
+   "mission_id": "msn-77831d0d7a",
+   "ops_used": 0,
+   "parent_grant_digest": null,
+   "parent_grant_id": null,
+   "parent_id": "agent:mission",
+   "parent_pub": "6uOJBdTF7t+DDtCgWw3HRvUsnxy8LuMqn6QrrZOdRj4=",
+   "side_effects": [
+    "local_artifact"
+   ],
+   "signature": "TxBevR1j1DkAdFQbsQwsbllTT6BUxw7kl+p6U+x4Lb7FIT7L/fW5XiitZdygA9Yw+8W4eX5z3aM9br6A+PnSBA=="
+  },
+  {
+   "capabilities": [
+    "WORK"
+   ],
+   "child_id": "w-91aab6e711",
+   "depth": 1,
+   "expires_at": 1794608161.2054274,
+   "grant_id": "grant-09e139fad935",
+   "issued_at": 1794604561.2054274,
+   "max_ops": 8,
+   "mission_id": "msn-77831d0d7a",
+   "ops_used": 0,
+   "parent_grant_digest": null,
+   "parent_grant_id": null,
+   "parent_id": "agent:mission",
+   "parent_pub": "6uOJBdTF7t+DDtCgWw3HRvUsnxy8LuMqn6QrrZOdRj4=",
+   "side_effects": [
+    "local_artifact"
+   ],
+   "signature": "GNuJafI6TI1NH38pYFrWoywmmIMB3UVilENN1Ce1qxZY955luZ5kzODVrduxB1Vp75v9rSVbcRSL+XXjJmAwAg=="
+  },
+  {
+   "capabilities": [
+    "WORK"
+   ],
+   "child_id": "w-8d3f831450",
+   "depth": 1,
+   "expires_at": 1794608161.2058563,
+   "grant_id": "grant-3f73f8b6ff74",
+   "issued_at": 1794604561.2058563,
+   "max_ops": 8,
+   "mission_id": "msn-77831d0d7a",
+   "ops_used": 0,
+   "parent_grant_digest": null,
+   "parent_grant_id": null,
+   "parent_id": "agent:mission",
+   "parent_pub": "6uOJBdTF7t+DDtCgWw3HRvUsnxy8LuMqn6QrrZOdRj4=",
+   "side_effects": [
+    "local_artifact"
+   ],
+   "signature": "89tjpsb93oERoOY/0EHMBbsMiK9mhbSvV8hjtiKbZYNUG3+tiH7z53iZGwSQnTowyjpUvpMjQyFrS2fXAY8LCA=="
+  },
+  {
+   "capabilities": [
+    "WORK"
+   ],
+   "child_id": "w-a24a928723",
+   "depth": 1,
+   "expires_at": 1794608161.2063842,
+   "grant_id": "grant-59c6750c320e",
+   "issued_at": 1794604561.2063842,
+   "max_ops": 8,
+   "mission_id": "msn-77831d0d7a",
+   "ops_used": 0,
+   "parent_grant_digest": null,
+   "parent_grant_id": null,
+   "parent_id": "agent:mission",
+   "parent_pub": "6uOJBdTF7t+DDtCgWw3HRvUsnxy8LuMqn6QrrZOdRj4=",
+   "side_effects": [
+    "local_artifact"
+   ],
+   "signature": "zN3mT4SDPQ71D/4MHZ9UB0jRi85WTY/qL1Rg1oPgFiaEq1eDr+AAxe82QKyzcX0hOuqydxvK4SxHMFxBWz6zBg=="
+  },
+  {
+   "capabilities": [
+    "WORK"
+   ],
+   "child_id": "w-8bca5cd133",
+   "depth": 1,
+   "expires_at": 1794608161.2071853,
+   "grant_id": "grant-f5fad45f4b9d",
+   "issued_at": 1794604561.2071853,
+   "max_ops": 8,
+   "mission_id": "msn-77831d0d7a",
+   "ops_used": 0,
+   "parent_grant_digest": null,
+   "parent_grant_id": null,
+   "parent_id": "agent:mission",
+   "parent_pub": "6uOJBdTF7t+DDtCgWw3HRvUsnxy8LuMqn6QrrZOdRj4=",
+   "side_effects": [
+    "local_artifact"
+   ],
+   "signature": "nOOUWUJGOAUzzETFokVJjSGgwiTuE6mC/NYS4mwKNUtHg/mhmc3YA0PT404v/XOWJvuOgeqrbLk/96K7IN/HAQ=="
+  },
+  {
+   "capabilities": [
+    "WORK"
+   ],
+   "child_id": "w-ee46d2cc89",
+   "depth": 1,
+   "expires_at": 1794608161.2103179,
+   "grant_id": "grant-c6c41bddd5ac",
+   "issued_at": 1794604561.2103179,
+   "max_ops": 8,
+   "mission_id": "msn-77831d0d7a",
+   "ops_used": 0,
+   "parent_grant_digest": null,
+   "parent_grant_id": null,
+   "parent_id": "agent:mission",
+   "parent_pub": "6uOJBdTF7t+DDtCgWw3HRvUsnxy8LuMqn6QrrZOdRj4=",
+   "side_effects": [
+    "local_artifact"
+   ],
+   "signature": "cipZ4nHdC/GfUUTDz9+aDnCGIsTL5+2L0MLq4nVw57+dflNj7p+LZB2+8xdDWKIstt+8csq0DkbOvZkYva3hCA=="
+  },
+  {
+   "capabilities": [
+    "WORK"
+   ],
+   "child_id": "w-b023e94f3e",
+   "depth": 1,
+   "expires_at": 1794608161.2110095,
+   "grant_id": "grant-0c9839d26067",
+   "issued_at": 1794604561.2110095,
+   "max_ops": 8,
+   "mission_id": "msn-77831d0d7a",
+   "ops_used": 0,
+   "parent_grant_digest": null,
+   "parent_grant_id": null,
+   "parent_id": "agent:mission",
+   "parent_pub": "6uOJBdTF7t+DDtCgWw3HRvUsnxy8LuMqn6QrrZOdRj4=",
+   "side_effects": [
+    "local_artifact"
+   ],
+   "signature": "5QoYiY83IjTcW0YtMjpEI8Gtz18bm9NTDcBtgI356/RZopodG2Nc3LARNjluNBQH5TFM45+24wVJ3GjN1b3iCA=="
+  },
+  {
+   "capabilities": [
+    "WORK"
+   ],
+   "child_id": "w-82f4002fa4",
+   "depth": 1,
+   "expires_at": 1794608161.211501,
+   "grant_id": "grant-eeb796b596dd",
+   "issued_at": 1794604561.211501,
+   "max_ops": 8,
+   "mission_id": "msn-77831d0d7a",
+   "ops_used": 0,
+   "parent_grant_digest": null,
+   "parent_grant_id": null,
+   "parent_id": "agent:mission",
+   "parent_pub": "6uOJBdTF7t+DDtCgWw3HRvUsnxy8LuMqn6QrrZOdRj4=",
+   "side_effects": [
+    "local_artifact"
+   ],
+   "signature": "9FWXbKFupTNwsK3PFqNDVjhpbO0f8H1SklmUjlwBRWtTLx+iol6+j3GdLkgUApwxV+yOcI/ULJPYJUvw0Zg8AQ=="
+  },
+  {
+   "capabilities": [
+    "WORK"
+   ],
+   "child_id": "w-00b49dbfa6",
+   "depth": 1,
+   "expires_at": 1794608161.2126687,
+   "grant_id": "grant-23ab76e150f7",
+   "issued_at": 1794604561.2126687,
+   "max_ops": 8,
+   "mission_id": "msn-77831d0d7a",
+   "ops_used": 0,
+   "parent_grant_digest": null,
+   "parent_grant_id": null,
+   "parent_id": "agent:mission",
+   "parent_pub": "6uOJBdTF7t+DDtCgWw3HRvUsnxy8LuMqn6QrrZOdRj4=",
+   "side_effects": [
+    "local_artifact"
+   ],
+   "signature": "UxofMD7TYOInn8/c60wbVGoLRIT3mc30d2fzpLzS24UVlnp2PSf5Uqm82mBCQKKNomP1JsPesfQR3yIvnnbsCw=="
+  },
+  {
+   "capabilities": [
+    "WORK"
+   ],
+   "child_id": "w-4ba4c0a98b",
+   "depth": 1,
+   "expires_at": 1794608161.213345,
+   "grant_id": "grant-57ae7120ed78",
+   "issued_at": 1794604561.213345,
+   "max_ops": 8,
+   "mission_id": "msn-77831d0d7a",
+   "ops_used": 0,
+   "parent_grant_digest": null,
+   "parent_grant_id": null,
+   "parent_id": "agent:mission",
+   "parent_pub": "6uOJBdTF7t+DDtCgWw3HRvUsnxy8LuMqn6QrrZOdRj4=",
+   "side_effects": [
+    "local_artifact"
+   ],
+   "signature": "/ygWZydV/osdVWi6YPvMm5x3lVWsNXr4tyU993IVl2MazXSVGBtYZpj9mC7Xi7VzbnIwS7nCcj11eA3Y/6/TAQ=="
+  },
+  {
+   "capabilities": [
+    "WORK"
+   ],
+   "child_id": "w-c8045a44bf",
+   "depth": 1,
+   "expires_at": 1794608161.2138891,
+   "grant_id": "grant-fe3e10869f67",
+   "issued_at": 1794604561.2138891,
+   "max_ops": 8,
+   "mission_id": "msn-77831d0d7a",
+   "ops_used": 0,
+   "parent_grant_digest": null,
+   "parent_grant_id": null,
+   "parent_id": "agent:mission",
+   "parent_pub": "6uOJBdTF7t+DDtCgWw3HRvUsnxy8LuMqn6QrrZOdRj4=",
+   "side_effects": [
+    "local_artifact"
+   ],
+   "signature": "qNgdaXvcipxaGSdJsHEnhYd5ElGtEH71tKcg+jkKizli9QdY2t+JK4YDfREDXy2dAEFV9CsCsNZkx94GEZSPAg=="
+  },
+  {
+   "capabilities": [
+    "WORK"
+   ],
+   "child_id": "w-a1570238ca",
+   "depth": 1,
+   "expires_at": 1794608161.2144585,
+   "grant_id": "grant-cc94c9489e07",
+   "issued_at": 1794604561.2144585,
+   "max_ops": 8,
+   "mission_id": "msn-77831d0d7a",
+   "ops_used": 0,
+   "parent_grant_digest": null,
+   "parent_grant_id": null,
+   "parent_id": "agent:mission",
+   "parent_pub": "6uOJBdTF7t+DDtCgWw3HRvUsnxy8LuMqn6QrrZOdRj4=",
+   "side_effects": [
+    "local_artifact"
+   ],
+   "signature": "2s6yt/YFhkDoip4TGnhOP+WywvwDeizwS1+LdTnEPJCui0gg9Ch3MQ4g3bPFjzlZo3SGV55JmiB2M8vQxkBsBg=="
+  },
+  {
+   "capabilities": [
+    "WORK"
+   ],
+   "child_id": "w-ea511b09c8",
+   "depth": 1,
+   "expires_at": 1794608161.2150455,
+   "grant_id": "grant-0d9e2aa2fad0",
+   "issued_at": 1794604561.2150455,
+   "max_ops": 8,
+   "mission_id": "msn-77831d0d7a",
+   "ops_used": 0,
+   "parent_grant_digest": null,
+   "parent_grant_id": null,
+   "parent_id": "agent:mission",
+   "parent_pub": "6uOJBdTF7t+DDtCgWw3HRvUsnxy8LuMqn6QrrZOdRj4=",
+   "side_effects": [
+    "local_artifact"
+   ],
+   "signature": "S3H72UWqDq4PyEKoY53gzLAL6HqfH7G1Eklp/7TNl1L771Xa/Egy4+31z62MWutKNLPBucqasuuBY81AkbB1Cw=="
+  },
+  {
+   "capabilities": [
+    "WORK"
+   ],
+   "child_id": "w-6be29d2ebd",
+   "depth": 1,
+   "expires_at": 1794608161.2155356,
+   "grant_id": "grant-c70905b14bab",
+   "issued_at": 1794604561.2155356,
+   "max_ops": 8,
+   "mission_id": "msn-77831d0d7a",
+   "ops_used": 0,
+   "parent_grant_digest": null,
+   "parent_grant_id": null,
+   "parent_id": "agent:mission",
+   "parent_pub": "6uOJBdTF7t+DDtCgWw3HRvUsnxy8LuMqn6QrrZOdRj4=",
+   "side_effects": [
+    "local_artifact"
+   ],
+   "signature": "xDxjx5TNRFrfaTSpSwBrxIVXGe48jgStVmIX2JpdmVSSH2JQbFrTIxdd5NRKhGAmNGEsOpH0BSu7vwtlo3GYDA=="
+  },
+  {
+   "capabilities": [
+    "WORK"
+   ],
+   "child_id": "w-bcaa138ea8",
+   "depth": 1,
+   "expires_at": 1794608161.2161455,
+   "grant_id": "grant-a64db4df1f42",
+   "issued_at": 1794604561.2161455,
+   "max_ops": 8,
+   "mission_id": "msn-77831d0d7a",
+   "ops_used": 0,
+   "parent_grant_digest": null,
+   "parent_grant_id": null,
+   "parent_id": "agent:mission",
+   "parent_pub": "6uOJBdTF7t+DDtCgWw3HRvUsnxy8LuMqn6QrrZOdRj4=",
+   "side_effects": [
+    "local_artifact"
+   ],
+   "signature": "/3xx/D96d67OITSh8Wm7T9fwlEM/zhxIUAgGg5SrXO9lNkvsaoDWpKuQvvSqzoHJ5g3h8O+10+H29gN7LJN3Aw=="
+  },
+  {
+   "capabilities": [
+    "WORK"
+   ],
+   "child_id": "w-34ece3451c",
+   "depth": 1,
+   "expires_at": 1794608161.2185016,
+   "grant_id": "grant-27ad19e017fc",
+   "issued_at": 1794604561.2185016,
+   "max_ops": 8,
+   "mission_id": "msn-77831d0d7a",
+   "ops_used": 0,
+   "parent_grant_digest": null,
+   "parent_grant_id": null,
+   "parent_id": "agent:mission",
+   "parent_pub": "6uOJBdTF7t+DDtCgWw3HRvUsnxy8LuMqn6QrrZOdRj4=",
+   "side_effects": [
+    "local_artifact"
+   ],
+   "signature": "3OzgG8+yqnyYZH3km9KkPeCGIBl8wKpFoonouVsZrKNWeaY7YUWm80aJQMhec+8oL73qEZqcftySFXedpRhIBQ=="
+  },
+  {
+   "capabilities": [
+    "WORK"
+   ],
+   "child_id": "w-87d26e37d6",
+   "depth": 1,
+   "expires_at": 1794608161.2192035,
+   "grant_id": "grant-01f6883b1b36",
+   "issued_at": 1794604561.2192035,
+   "max_ops": 8,
+   "mission_id": "msn-77831d0d7a",
+   "ops_used": 0,
+   "parent_grant_digest": null,
+   "parent_grant_id": null,
+   "parent_id": "agent:mission",
+   "parent_pub": "6uOJBdTF7t+DDtCgWw3HRvUsnxy8LuMqn6QrrZOdRj4=",
+   "side_effects": [
+    "local_artifact"
+   ],
+   "signature": "AlYK1tVp5bJUkFUU0N97Jv3Ns/bNCzLqYXkKM4v+iCV1CKxBeVvwBOoLoEQydlIiYH1RRB/B7tE9ATQnZuMXAg=="
+  },
+  {
+   "capabilities": [
+    "WORK"
+   ],
+   "child_id": "w-9d09170b36",
+   "depth": 1,
+   "expires_at": 1794608161.2197642,
+   "grant_id": "grant-8e9d0c86fa13",
+   "issued_at": 1794604561.2197642,
+   "max_ops": 8,
+   "mission_id": "msn-77831d0d7a",
+   "ops_used": 0,
+   "parent_grant_digest": null,
+   "parent_grant_id": null,
+   "parent_id": "agent:mission",
+   "parent_pub": "6uOJBdTF7t+DDtCgWw3HRvUsnxy8LuMqn6QrrZOdRj4=",
+   "side_effects": [
+    "local_artifact"
+   ],
+   "signature": "9QPxY9iavj2GOwqxNKYaydniACtSpaWP1EeomTvhw3nEBlnQ1Ystebxnw6aBnGtN6iDYhyq7Utlu4f0Kw3mlCA=="
+  },
+  {
+   "capabilities": [
+    "WORK"
+   ],
+   "child_id": "w-7b8922f3fc",
+   "depth": 1,
+   "expires_at": 1794608161.220598,
+   "grant_id": "grant-3b25789da8da",
+   "issued_at": 1794604561.220598,
+   "max_ops": 8,
+   "mission_id": "msn-77831d0d7a",
+   "ops_used": 0,
+   "parent_grant_digest": null,
+   "parent_grant_id": null,
+   "parent_id": "agent:mission",
+   "parent_pub": "6uOJBdTF7t+DDtCgWw3HRvUsnxy8LuMqn6QrrZOdRj4=",
+   "side_effects": [
+    "local_artifact"
+   ],
+   "signature": "mcPHzUi06OX94oYTwZx9RKpQ8MmXbq/3jHJ1y0XP5/YnmmFgO+ygaLbJaA4rcPVDgWOEK9WwJFmXdq4bn5q8AQ=="
+  },
+  {
+   "capabilities": [
+    "WORK"
+   ],
+   "child_id": "w-2914fda259",
+   "depth": 1,
+   "expires_at": 1794608161.2211938,
+   "grant_id": "grant-dbacf072e5be",
+   "issued_at": 1794604561.2211938,
+   "max_ops": 8,
+   "mission_id": "msn-77831d0d7a",
+   "ops_used": 0,
+   "parent_grant_digest": null,
+   "parent_grant_id": null,
+   "parent_id": "agent:mission",
+   "parent_pub": "6uOJBdTF7t+DDtCgWw3HRvUsnxy8LuMqn6QrrZOdRj4=",
+   "side_effects": [
+    "local_artifact"
+   ],
+   "signature": "LsD7zBz/N6rtp2RRcB1UYrspFaNC2U6ZMjtGyZVRQamsqZwkIvd6sY2apHmUGsoEwOOwuxnwu9M4LK68AfUuAQ=="
+  },
+  {
+   "capabilities": [
+    "WORK"
+   ],
+   "child_id": "w-ff80605e5a",
+   "depth": 1,
+   "expires_at": 1794608161.221721,
+   "grant_id": "grant-4fba5523d109",
+   "issued_at": 1794604561.221721,
+   "max_ops": 8,
+   "mission_id": "msn-77831d0d7a",
+   "ops_used": 0,
+   "parent_grant_digest": null,
+   "parent_grant_id": null,
+   "parent_id": "agent:mission",
+   "parent_pub": "6uOJBdTF7t+DDtCgWw3HRvUsnxy8LuMqn6QrrZOdRj4=",
+   "side_effects": [
+    "local_artifact"
+   ],
+   "signature": "a923Mo8lwHppvpxOtnv92N1CBqBuYNKm5hWBAZas+iSiXz17rcACALZJMErpJI0or+rgypj4mIuK4EhC3/2jAg=="
+  },
+  {
+   "capabilities": [
+    "WORK"
+   ],
+   "child_id": "w-a206d2538f",
+   "depth": 1,
+   "expires_at": 1794608161.222315,
+   "grant_id": "grant-1a6ba21d1b30",
+   "issued_at": 1794604561.222315,
+   "max_ops": 8,
+   "mission_id": "msn-77831d0d7a",
+   "ops_used": 0,
+   "parent_grant_digest": null,
+   "parent_grant_id": null,
+   "parent_id": "agent:mission",
+   "parent_pub": "6uOJBdTF7t+DDtCgWw3HRvUsnxy8LuMqn6QrrZOdRj4=",
+   "side_effects": [
+    "local_artifact"
+   ],
+   "signature": "NdNOuI4PzImGaYcrHjhQwwWiPvLKEUk6Am/cJDVYXcEXCs+tjq2rX3y5yF/t2NsIib0VPPmXSHrI1oiP4Eg0Cg=="
+  },
+  {
+   "capabilities": [
+    "WORK"
+   ],
+   "child_id": "w-b62e1178d8",
+   "depth": 1,
+   "expires_at": 1794608161.222852,
+   "grant_id": "grant-58d3cc5fbbae",
+   "issued_at": 1794604561.222852,
+   "max_ops": 8,
+   "mission_id": "msn-77831d0d7a",
+   "ops_used": 0,
+   "parent_grant_digest": null,
+   "parent_grant_id": null,
+   "parent_id": "agent:mission",
+   "parent_pub": "6uOJBdTF7t+DDtCgWw3HRvUsnxy8LuMqn6QrrZOdRj4=",
+   "side_effects": [
+    "local_artifact"
+   ],
+   "signature": "xM1ZLHQXyDyN2w82xS9FnsVXOo6SYBfUV0+cIbtNcAQG/o1WB94+hSHvq8Bxkzr3rmvbB1hE1338VVQGaBv9DA=="
+  },
+  {
+   "capabilities": [
+    "WORK"
+   ],
+   "child_id": "w-d85e14f3a5",
+   "depth": 1,
+   "expires_at": 1794608161.2234135,
+   "grant_id": "grant-cf42299e4c96",
+   "issued_at": 1794604561.2234135,
+   "max_ops": 8,
+   "mission_id": "msn-77831d0d7a",
+   "ops_used": 0,
+   "parent_grant_digest": null,
+   "parent_grant_id": null,
+   "parent_id": "agent:mission",
+   "parent_pub": "6uOJBdTF7t+DDtCgWw3HRvUsnxy8LuMqn6QrrZOdRj4=",
+   "side_effects": [
+    "local_artifact"
+   ],
+   "signature": "rTlgbL1kQKSgoG4Jq0EvxBbDNr1ClUWR9rdYwoPdXNQSsjdvGQCG2JXYOwhOJDU5hQh2elNABSHQE+micybwDQ=="
+  },
+  {
+   "capabilities": [
+    "WORK"
+   ],
+   "child_id": "w-4cf5fed48e",
+   "depth": 1,
+   "expires_at": 1794608161.2240021,
+   "grant_id": "grant-205d0878921f",
+   "issued_at": 1794604561.2240021,
+   "max_ops": 8,
+   "mission_id": "msn-77831d0d7a",
+   "ops_used": 0,
+   "parent_grant_digest": null,
+   "parent_grant_id": null,
+   "parent_id": "agent:mission",
+   "parent_pub": "6uOJBdTF7t+DDtCgWw3HRvUsnxy8LuMqn6QrrZOdRj4=",
+   "side_effects": [
+    "local_artifact"
+   ],
+   "signature": "DWgiUEQB/dTETEzGHY8Zd+0FlpXyiG5+7J+eJU4cA2YzTBSmLt4v04wC+W9TU6KohfcrpS7VWGl6q5gfM8crDg=="
+  },
+  {
+   "capabilities": [
+    "WORK"
+   ],
+   "child_id": "w-8a144e2877",
+   "depth": 1,
+   "expires_at": 1794608161.2269459,
+   "grant_id": "grant-a060c4ea1144",
+   "issued_at": 1794604561.2269459,
+   "max_ops": 8,
+   "mission_id": "msn-77831d0d7a",
+   "ops_used": 0,
+   "parent_grant_digest": null,
+   "parent_grant_id": null,
+   "parent_id": "agent:mission",
+   "parent_pub": "6uOJBdTF7t+DDtCgWw3HRvUsnxy8LuMqn6QrrZOdRj4=",
+   "side_effects": [
+    "local_artifact"
+   ],
+   "signature": "QMZZscONwpDsCMj64Z/IvWE70T2jaOO1rIlczq53KUtlfy6GxenrehwSr0m7DianZzIq/3xMGLK8vnPwPvbrBw=="
+  },
+  {
+   "capabilities": [
+    "WORK"
+   ],
+   "child_id": "w-63f88f6bca",
+   "depth": 1,
+   "expires_at": 1794608161.2276502,
+   "grant_id": "grant-17691c340fd9",
+   "issued_at": 1794604561.2276502,
+   "max_ops": 8,
+   "mission_id": "msn-77831d0d7a",
+   "ops_used": 0,
+   "parent_grant_digest": null,
+   "parent_grant_id": null,
+   "parent_id": "agent:mission",
+   "parent_pub": "6uOJBdTF7t+DDtCgWw3HRvUsnxy8LuMqn6QrrZOdRj4=",
+   "side_effects": [
+    "local_artifact"
+   ],
+   "signature": "MOPT2y8Cmvl13Az80TPkzlEoDlassKHqznuhJwbVsp8Q7qlKDrG5MAAzV6ol6pvGk5ACI6SFoXvcdNROs7ClCQ=="
+  },
+  {
+   "capabilities": [
+    "WORK"
+   ],
+   "child_id": "w-7e33d15b79",
+   "depth": 1,
+   "expires_at": 1794608161.2285757,
+   "grant_id": "grant-e80b5b7d1f12",
+   "issued_at": 1794604561.2285757,
+   "max_ops": 8,
+   "mission_id": "msn-77831d0d7a",
+   "ops_used": 0,
+   "parent_grant_digest": null,
+   "parent_grant_id": null,
+   "parent_id": "agent:mission",
+   "parent_pub": "6uOJBdTF7t+DDtCgWw3HRvUsnxy8LuMqn6QrrZOdRj4=",
+   "side_effects": [
+    "local_artifact"
+   ],
+   "signature": "Wt0c64YxZrn9ZaT8nBA878MApTOB1t3qIq7YFZXlFcVlogZuXXHLJIv/ZNXkB1gWbUcbaQTl31AdgXEFtrEfDg=="
+  },
+  {
+   "capabilities": [
+    "WORK"
+   ],
+   "child_id": "w-9fd5402935",
+   "depth": 1,
+   "expires_at": 1794608161.229326,
+   "grant_id": "grant-3a869117e0a8",
+   "issued_at": 1794604561.229326,
+   "max_ops": 8,
+   "mission_id": "msn-77831d0d7a",
+   "ops_used": 0,
+   "parent_grant_digest": null,
+   "parent_grant_id": null,
+   "parent_id": "agent:mission",
+   "parent_pub": "6uOJBdTF7t+DDtCgWw3HRvUsnxy8LuMqn6QrrZOdRj4=",
+   "side_effects": [
+    "local_artifact"
+   ],
+   "signature": "3uIMetAMpIB4zyjQszVZSDohOef5zMxreJLDWFnyACeNSr1oHWPLNEs/JEc5qAgqiyILn1UCuJkHZHUOskwLBA=="
+  },
+  {
+   "capabilities": [
+    "WORK"
+   ],
+   "child_id": "w-939e62592e",
+   "depth": 1,
+   "expires_at": 1794608161.229909,
+   "grant_id": "grant-961ea3cf86cc",
+   "issued_at": 1794604561.229909,
+   "max_ops": 8,
+   "mission_id": "msn-77831d0d7a",
+   "ops_used": 0,
+   "parent_grant_digest": null,
+   "parent_grant_id": null,
+   "parent_id": "agent:mission",
+   "parent_pub": "6uOJBdTF7t+DDtCgWw3HRvUsnxy8LuMqn6QrrZOdRj4=",
+   "side_effects": [
+    "local_artifact"
+   ],
+   "signature": "WqAva21bIeKNUHkxR0kjewk5Alf7kzE1IeajU3NLsftnGJp8txzMgm4Yl00qTh/2GCafN9XaMIhbaUIHWkx3Ag=="
+  },
+  {
+   "capabilities": [
+    "WORK"
+   ],
+   "child_id": "w-18df9e062c",
+   "depth": 1,
+   "expires_at": 1794608161.2304943,
+   "grant_id": "grant-8b88f9d908fc",
+   "issued_at": 1794604561.2304943,
+   "max_ops": 8,
+   "mission_id": "msn-77831d0d7a",
+   "ops_used": 0,
+   "parent_grant_digest": null,
+   "parent_grant_id": null,
+   "parent_id": "agent:mission",
+   "parent_pub": "6uOJBdTF7t+DDtCgWw3HRvUsnxy8LuMqn6QrrZOdRj4=",
+   "side_effects": [
+    "local_artifact"
+   ],
+   "signature": "uf309sFrWL4zpx0HmKIPDJ1HTkrM+ypMkhqVmzLvN7FjP+yFaRdg6fR5gAYI9dkk1AmxyKkDy4ZjUQ+aGcVdCg=="
+  },
+  {
+   "capabilities": [
+    "WORK"
+   ],
+   "child_id": "w-c17fc41343",
+   "depth": 1,
+   "expires_at": 1794608161.2310514,
+   "grant_id": "grant-48b0206516df",
+   "issued_at": 1794604561.2310514,
+   "max_ops": 8,
+   "mission_id": "msn-77831d0d7a",
+   "ops_used": 0,
+   "parent_grant_digest": null,
+   "parent_grant_id": null,
+   "parent_id": "agent:mission",
+   "parent_pub": "6uOJBdTF7t+DDtCgWw3HRvUsnxy8LuMqn6QrrZOdRj4=",
+   "side_effects": [
+    "local_artifact"
+   ],
+   "signature": "gioqq1uyJCBQ5w8jlSAdkHEHjwsYiZdsaplW4ScRZcta/ki9tew7Ua3gdNTiv2N/6iXPT8ieJH50vlZo9YD2DQ=="
+  },
+  {
+   "capabilities": [
+    "WORK"
+   ],
+   "child_id": "w-a6a259ece6",
+   "depth": 1,
+   "expires_at": 1794608161.231602,
+   "grant_id": "grant-efa7571a8b64",
+   "issued_at": 1794604561.231602,
+   "max_ops": 8,
+   "mission_id": "msn-77831d0d7a",
+   "ops_used": 0,
+   "parent_grant_digest": null,
+   "parent_grant_id": null,
+   "parent_id": "agent:mission",
+   "parent_pub": "6uOJBdTF7t+DDtCgWw3HRvUsnxy8LuMqn6QrrZOdRj4=",
+   "side_effects": [
+    "local_artifact"
+   ],
+   "signature": "MIrt9GytWLixmF0mKTpR6rogwRCSray9Wp0cKYMZ+T8eowdIEZva9NdgjMOCtJiyKL4It7Tjx4G49qOWmcqiAA=="
+  },
+  {
+   "capabilities": [
+    "WORK"
+   ],
+   "child_id": "w-c9a70129f9",
+   "depth": 1,
+   "expires_at": 1794608161.2321975,
+   "grant_id": "grant-fc0f7036647b",
+   "issued_at": 1794604561.2321975,
+   "max_ops": 8,
+   "mission_id": "msn-77831d0d7a",
+   "ops_used": 0,
+   "parent_grant_digest": null,
+   "parent_grant_id": null,
+   "parent_id": "agent:mission",
+   "parent_pub": "6uOJBdTF7t+DDtCgWw3HRvUsnxy8LuMqn6QrrZOdRj4=",
+   "side_effects": [
+    "local_artifact"
+   ],
+   "signature": "uHPBF5Ph1lWEDF/UhzJSoAd+pNzdEEqTZxq/YmHgR2YkGPhYL6ITnPI9VcKKTUZW8FRzSrgn/EA7nnH2Cq0PCg=="
+  },
+  {
+   "capabilities": [
+    "WORK"
+   ],
+   "child_id": "w-56bd819dcd",
+   "depth": 1,
+   "expires_at": 1794608161.2328045,
+   "grant_id": "grant-90f9703521b0",
+   "issued_at": 1794604561.2328045,
+   "max_ops": 8,
+   "mission_id": "msn-77831d0d7a",
+   "ops_used": 0,
+   "parent_grant_digest": null,
+   "parent_grant_id": null,
+   "parent_id": "agent:mission",
+   "parent_pub": "6uOJBdTF7t+DDtCgWw3HRvUsnxy8LuMqn6QrrZOdRj4=",
+   "side_effects": [
+    "local_artifact"
+   ],
+   "signature": "7AYNhfPvnOVdEW8wnVFQROjf9ycRUey8xDg/GCanwB+y6VquYjcM2ubvgthz7SrrzVm6wnTkt8T72bgL4qRpBg=="
+  },
+  {
+   "capabilities": [
+    "WORK"
+   ],
+   "child_id": "w-e601592846",
+   "depth": 1,
+   "expires_at": 1794608161.235206,
+   "grant_id": "grant-dedc763cd29f",
+   "issued_at": 1794604561.235206,
+   "max_ops": 8,
+   "mission_id": "msn-77831d0d7a",
+   "ops_used": 0,
+   "parent_grant_digest": null,
+   "parent_grant_id": null,
+   "parent_id": "agent:mission",
+   "parent_pub": "6uOJBdTF7t+DDtCgWw3HRvUsnxy8LuMqn6QrrZOdRj4=",
+   "side_effects": [
+    "local_artifact"
+   ],
+   "signature": "4XGn0S8WTpakYIGIq2tVSt9mNYHw+r6/OcpCFKSTFCFNo/J9zMOElRQUjnj+3K0YftgnwNgOWusebAs1IBsjAQ=="
+  },
+  {
+   "capabilities": [
+    "WORK"
+   ],
+   "child_id": "w-75cbe6a5e8",
+   "depth": 1,
+   "expires_at": 1794608161.235776,
+   "grant_id": "grant-e0490eb14cdf",
+   "issued_at": 1794604561.235776,
+   "max_ops": 8,
+   "mission_id": "msn-77831d0d7a",
+   "ops_used": 0,
+   "parent_grant_digest": null,
+   "parent_grant_id": null,
+   "parent_id": "agent:mission",
+   "parent_pub": "6uOJBdTF7t+DDtCgWw3HRvUsnxy8LuMqn6QrrZOdRj4=",
+   "side_effects": [
+    "local_artifact"
+   ],
+   "signature": "hA7P/vwVhPr7VaPcIXdWmj8u9H5nG7nRxqOTs8KzHA9YRrNXoNQWv5+bN7F+p1kj53Ng20ytYvEEqzQdI5ENBQ=="
+  },
+  {
+   "capabilities": [
+    "WORK"
+   ],
+   "child_id": "w-f40c345190",
+   "depth": 1,
+   "expires_at": 1794608161.2363715,
+   "grant_id": "grant-543bf09cf0ba",
+   "issued_at": 1794604561.2363715,
+   "max_ops": 8,
+   "mission_id": "msn-77831d0d7a",
+   "ops_used": 0,
+   "parent_grant_digest": null,
+   "parent_grant_id": null,
+   "parent_id": "agent:mission",
+   "parent_pub": "6uOJBdTF7t+DDtCgWw3HRvUsnxy8LuMqn6QrrZOdRj4=",
+   "side_effects": [
+    "local_artifact"
+   ],
+   "signature": "GsOeGxfSiCbn9jsfcpYETy/s1Q9ESb08mEcxIQBeEl8teiHcndkI99r15FMHKUZ4MlV63o4YAivpbfKqyCWtDg=="
+  },
+  {
+   "capabilities": [
+    "WORK"
+   ],
+   "child_id": "w-45e0f83cf8",
+   "depth": 1,
+   "expires_at": 1794608161.2370324,
+   "grant_id": "grant-7bbc35276d99",
+   "issued_at": 1794604561.2370324,
+   "max_ops": 8,
+   "mission_id": "msn-77831d0d7a",
+   "ops_used": 0,
+   "parent_grant_digest": null,
+   "parent_grant_id": null,
+   "parent_id": "agent:mission",
+   "parent_pub": "6uOJBdTF7t+DDtCgWw3HRvUsnxy8LuMqn6QrrZOdRj4=",
+   "side_effects": [
+    "local_artifact"
+   ],
+   "signature": "we1yVXtQ1xwQQDnVP97yFiXQsHfbRjge7LV1XIYJxDis+TGX6GsoJ7Gm88Hq3Vb7FVfNzXtGrn03JtDYNFVAAQ=="
+  },
+  {
+   "capabilities": [
+    "WORK"
+   ],
+   "child_id": "w-dbf0199907",
+   "depth": 1,
+   "expires_at": 1794608161.2375867,
+   "grant_id": "grant-f5e305de9ce7",
+   "issued_at": 1794604561.2375867,
+   "max_ops": 8,
+   "mission_id": "msn-77831d0d7a",
+   "ops_used": 0,
+   "parent_grant_digest": null,
+   "parent_grant_id": null,
+   "parent_id": "agent:mission",
+   "parent_pub": "6uOJBdTF7t+DDtCgWw3HRvUsnxy8LuMqn6QrrZOdRj4=",
+   "side_effects": [
+    "local_artifact"
+   ],
+   "signature": "2gjPTRyy7Efbr6XG/c+Yf5/hnscRrQ/7fo87MP6Z0TYxtsD0HhFbxfT56ohl/CgyNEssW1njX2jKcGwcGhyGAQ=="
+  },
+  {
+   "capabilities": [
+    "WORK"
+   ],
+   "child_id": "w-0dc60830e0",
+   "depth": 1,
+   "expires_at": 1794608161.2383966,
+   "grant_id": "grant-6dd26d98ea3c",
+   "issued_at": 1794604561.2383966,
+   "max_ops": 8,
+   "mission_id": "msn-77831d0d7a",
+   "ops_used": 0,
+   "parent_grant_digest": null,
+   "parent_grant_id": null,
+   "parent_id": "agent:mission",
+   "parent_pub": "6uOJBdTF7t+DDtCgWw3HRvUsnxy8LuMqn6QrrZOdRj4=",
+   "side_effects": [
+    "local_artifact"
+   ],
+   "signature": "qjjg5oopzj9nqLfMVTArV9wWwHKKAOWu79+G8oervlUjPgCZyv5oAboxDFfb2oC/qy4B+c4V5sTzZKYbFCwcDA=="
+  },
+  {
+   "capabilities": [
+    "WORK"
+   ],
+   "child_id": "w-1e43fa9cc2",
+   "depth": 1,
+   "expires_at": 1794608161.2389631,
+   "grant_id": "grant-c2e64d7e22e0",
+   "issued_at": 1794604561.2389631,
+   "max_ops": 8,
+   "mission_id": "msn-77831d0d7a",
+   "ops_used": 0,
+   "parent_grant_digest": null,
+   "parent_grant_id": null,
+   "parent_id": "agent:mission",
+   "parent_pub": "6uOJBdTF7t+DDtCgWw3HRvUsnxy8LuMqn6QrrZOdRj4=",
+   "side_effects": [
+    "local_artifact"
+   ],
+   "signature": "BAo8o6cGRz1i+lci8OrNmXJpugLz9x0gKo6LQnblohZykri0f0UBBJ9vM/2kptQsef0SKcWr8G6U6Wq3AwmECQ=="
+  },
+  {
+   "capabilities": [
+    "WORK"
+   ],
+   "child_id": "w-01d60f5403",
+   "depth": 1,
+   "expires_at": 1794608161.239718,
+   "grant_id": "grant-0bb81e35a84c",
+   "issued_at": 1794604561.239718,
+   "max_ops": 8,
+   "mission_id": "msn-77831d0d7a",
+   "ops_used": 0,
+   "parent_grant_digest": null,
+   "parent_grant_id": null,
+   "parent_id": "agent:mission",
+   "parent_pub": "6uOJBdTF7t+DDtCgWw3HRvUsnxy8LuMqn6QrrZOdRj4=",
+   "side_effects": [
+    "local_artifact"
+   ],
+   "signature": "sr332V8T6FNvhdkF/9y7J1WGHgWC5D8EymPqP595dqSPc4UW0DSs7p0EWj4yc3g5x25cabqE007c9Y0kJ/0GBw=="
+  },
+  {
+   "capabilities": [
+    "WORK"
+   ],
+   "child_id": "w-b366538969",
+   "depth": 1,
+   "expires_at": 1794608161.2403252,
+   "grant_id": "grant-45d2e530e2fc",
+   "issued_at": 1794604561.2403252,
+   "max_ops": 8,
+   "mission_id": "msn-77831d0d7a",
+   "ops_used": 0,
+   "parent_grant_digest": null,
+   "parent_grant_id": null,
+   "parent_id": "agent:mission",
+   "parent_pub": "6uOJBdTF7t+DDtCgWw3HRvUsnxy8LuMqn6QrrZOdRj4=",
+   "side_effects": [
+    "local_artifact"
+   ],
+   "signature": "EI7/YCoUitdpRel1Gz880bx1SDq2izuRL46Xzc26jun/1gCnQ5BTcjW+cWxZuLWioEv1V6iLUPWo00hsbirWAg=="
+  },
+  {
+   "capabilities": [
+    "WORK"
+   ],
+   "child_id": "w-7e85c856fc",
+   "depth": 1,
+   "expires_at": 1794608161.2409043,
+   "grant_id": "grant-710bd0f69038",
+   "issued_at": 1794604561.2409043,
+   "max_ops": 8,
+   "mission_id": "msn-77831d0d7a",
+   "ops_used": 0,
+   "parent_grant_digest": null,
+   "parent_grant_id": null,
+   "parent_id": "agent:mission",
+   "parent_pub": "6uOJBdTF7t+DDtCgWw3HRvUsnxy8LuMqn6QrrZOdRj4=",
+   "side_effects": [
+    "local_artifact"
+   ],
+   "signature": "U+534+DuqxCtgHVn8RqfpSha5n2AYOJR52XtVpFIpZ9MnrehFPeVvB5swnBWZcuo0KpuMcy+hTJhuZ1P34qCBQ=="
+  },
+  {
+   "capabilities": [
+    "WORK"
+   ],
+   "child_id": "w-7273d85a94",
+   "depth": 1,
+   "expires_at": 1794608161.2433271,
+   "grant_id": "grant-9ea00616eeec",
+   "issued_at": 1794604561.2433271,
+   "max_ops": 8,
+   "mission_id": "msn-77831d0d7a",
+   "ops_used": 0,
+   "parent_grant_digest": null,
+   "parent_grant_id": null,
+   "parent_id": "agent:mission",
+   "parent_pub": "6uOJBdTF7t+DDtCgWw3HRvUsnxy8LuMqn6QrrZOdRj4=",
+   "side_effects": [
+    "local_artifact"
+   ],
+   "signature": "8ZNG+rKuicmOnX0BKrKvkJ2ZHs7aSUmMK3gKl9TpoRwnSSrrg7Gh2vD+bCYAHm5sc4v14GRtUui9s3D7+MC4Bw=="
+  },
+  {
+   "capabilities": [
+    "WORK"
+   ],
+   "child_id": "w-71aaf91131",
+   "depth": 1,
+   "expires_at": 1794608161.2441223,
+   "grant_id": "grant-de36cccc22ac",
+   "issued_at": 1794604561.2441223,
+   "max_ops": 8,
+   "mission_id": "msn-77831d0d7a",
+   "ops_used": 0,
+   "parent_grant_digest": null,
+   "parent_grant_id": null,
+   "parent_id": "agent:mission",
+   "parent_pub": "6uOJBdTF7t+DDtCgWw3HRvUsnxy8LuMqn6QrrZOdRj4=",
+   "side_effects": [
+    "local_artifact"
+   ],
+   "signature": "NzYB2sG+zSfexdrZoTqL+SUI85gIXy3iZsMxIVNiMRr0Zh4tBTADyopuMwme5uAuM09h1u07RHf0FraOHl9bBg=="
+  },
+  {
+   "capabilities": [
+    "WORK"
+   ],
+   "child_id": "w-8b884870b8",
+   "depth": 1,
+   "expires_at": 1794608161.2447364,
+   "grant_id": "grant-284eb633d256",
+   "issued_at": 1794604561.2447364,
+   "max_ops": 8,
+   "mission_id": "msn-77831d0d7a",
+   "ops_used": 0,
+   "parent_grant_digest": null,
+   "parent_grant_id": null,
+   "parent_id": "agent:mission",
+   "parent_pub": "6uOJBdTF7t+DDtCgWw3HRvUsnxy8LuMqn6QrrZOdRj4=",
+   "side_effects": [
+    "local_artifact"
+   ],
+   "signature": "ZmdvrU8XN+pn4ij4wpHxc9rzW02P06UxKJE9rYu8aekPM9FgQRhqKBExIc2q5wohgQsN+QMEKaS+UxYSzsRcDg=="
+  },
+  {
+   "capabilities": [
+    "WORK"
+   ],
+   "child_id": "w-55e9ce9ced",
+   "depth": 1,
+   "expires_at": 1794608161.245418,
+   "grant_id": "grant-d675373bfbaa",
+   "issued_at": 1794604561.245418,
+   "max_ops": 8,
+   "mission_id": "msn-77831d0d7a",
+   "ops_used": 0,
+   "parent_grant_digest": null,
+   "parent_grant_id": null,
+   "parent_id": "agent:mission",
+   "parent_pub": "6uOJBdTF7t+DDtCgWw3HRvUsnxy8LuMqn6QrrZOdRj4=",
+   "side_effects": [
+    "local_artifact"
+   ],
+   "signature": "Fqb/EJcpx75GpYddZKX3idN2tkZlW5G6f97hm3uokbBBGrBYfTc8WFwp3aAP62WEvlAAbTUIdF5BWwcM62tTAw=="
+  },
+  {
+   "capabilities": [
+    "WORK"
+   ],
+   "child_id": "w-353f5e9954",
+   "depth": 1,
+   "expires_at": 1794608161.2460334,
+   "grant_id": "grant-6f8158d46448",
+   "issued_at": 1794604561.2460334,
+   "max_ops": 8,
+   "mission_id": "msn-77831d0d7a",
+   "ops_used": 0,
+   "parent_grant_digest": null,
+   "parent_grant_id": null,
+   "parent_id": "agent:mission",
+   "parent_pub": "6uOJBdTF7t+DDtCgWw3HRvUsnxy8LuMqn6QrrZOdRj4=",
+   "side_effects": [
+    "local_artifact"
+   ],
+   "signature": "sSb1dvHs121HWLXqX5xU3KiHigQX+gXB7/qEz7JB3twdILzqct2Vu/3KEWerJw5wW4xu5N04POw3nzYGNSETDA=="
+  },
+  {
+   "capabilities": [
+    "WORK"
+   ],
+   "child_id": "w-6eb3e2fe86",
+   "depth": 1,
+   "expires_at": 1794608161.2468143,
+   "grant_id": "grant-d7a5f7cf78dd",
+   "issued_at": 1794604561.2468143,
+   "max_ops": 8,
+   "mission_id": "msn-77831d0d7a",
+   "ops_used": 0,
+   "parent_grant_digest": null,
+   "parent_grant_id": null,
+   "parent_id": "agent:mission",
+   "parent_pub": "6uOJBdTF7t+DDtCgWw3HRvUsnxy8LuMqn6QrrZOdRj4=",
+   "side_effects": [
+    "local_artifact"
+   ],
+   "signature": "5H4HqK+UcCsuFtFesPMR7WRraazYUVdgZ6q6405Z6U+ZksL8WQTJHd33+1NyPcIHbZAvOk58BzEXRTRD2Ba/DA=="
+  },
+  {
+   "capabilities": [
+    "WORK"
+   ],
+   "child_id": "w-10380a956c",
+   "depth": 1,
+   "expires_at": 1794608161.2479444,
+   "grant_id": "grant-7c9f36381592",
+   "issued_at": 1794604561.2479444,
+   "max_ops": 8,
+   "mission_id": "msn-77831d0d7a",
+   "ops_used": 0,
+   "parent_grant_digest": null,
+   "parent_grant_id": null,
+   "parent_id": "agent:mission",
+   "parent_pub": "6uOJBdTF7t+DDtCgWw3HRvUsnxy8LuMqn6QrrZOdRj4=",
+   "side_effects": [
+    "local_artifact"
+   ],
+   "signature": "jX7y3eH9/ykoQInle1P5/Q6NDnqxtRGtUPM/pdGrAHlzY8kKHNKR4YLxJxC+uRIY3eWQiBPCoCfk+MYTPjbgCw=="
+  },
+  {
+   "capabilities": [
+    "WORK"
+   ],
+   "child_id": "w-7a38ff7b44",
+   "depth": 1,
+   "expires_at": 1794608161.2486122,
+   "grant_id": "grant-38f513a47125",
+   "issued_at": 1794604561.2486122,
+   "max_ops": 8,
+   "mission_id": "msn-77831d0d7a",
+   "ops_used": 0,
+   "parent_grant_digest": null,
+   "parent_grant_id": null,
+   "parent_id": "agent:mission",
+   "parent_pub": "6uOJBdTF7t+DDtCgWw3HRvUsnxy8LuMqn6QrrZOdRj4=",
+   "side_effects": [
+    "local_artifact"
+   ],
+   "signature": "z7Nk2j8w7iueElR0WUZtjcIUf4btYLMqeHylSNWNx7h+sC/nYvQDth6EsiJmapdxlq9xeCA76ms19j5dxmZ/BQ=="
+  },
+  {
+   "capabilities": [
+    "WORK"
+   ],
+   "child_id": "w-7300233727",
+   "depth": 1,
+   "expires_at": 1794608161.2493675,
+   "grant_id": "grant-4c064de573c8",
+   "issued_at": 1794604561.2493675,
+   "max_ops": 8,
+   "mission_id": "msn-77831d0d7a",
+   "ops_used": 0,
+   "parent_grant_digest": null,
+   "parent_grant_id": null,
+   "parent_id": "agent:mission",
+   "parent_pub": "6uOJBdTF7t+DDtCgWw3HRvUsnxy8LuMqn6QrrZOdRj4=",
+   "side_effects": [
+    "local_artifact"
+   ],
+   "signature": "5YQ0YWzwMN+s+Ktbg0l8vSibnqNaElNEFacFMHVo7F5KxrdnLBmsQRhEAJf70Csv+KxVIBEYF+M+5VRuQA26AQ=="
+  },
+  {
+   "capabilities": [
+    "WORK"
+   ],
+   "child_id": "w-88e50ec279",
+   "depth": 1,
+   "expires_at": 1794608161.2503898,
+   "grant_id": "grant-92de01eb60ac",
+   "issued_at": 1794604561.2503898,
+   "max_ops": 8,
+   "mission_id": "msn-77831d0d7a",
+   "ops_used": 0,
+   "parent_grant_digest": null,
+   "parent_grant_id": null,
+   "parent_id": "agent:mission",
+   "parent_pub": "6uOJBdTF7t+DDtCgWw3HRvUsnxy8LuMqn6QrrZOdRj4=",
+   "side_effects": [
+    "local_artifact"
+   ],
+   "signature": "37mMtXSYTzus4UGNlt7f+nyQokHvmgLAl8Q1q3Qgzm80MdMuSjbyglkU6uRdRB+GogfiqRsuLrspjTkCHaLBAw=="
+  },
+  {
+   "capabilities": [
+    "WORK"
+   ],
+   "child_id": "w-a134df6354",
+   "depth": 1,
+   "expires_at": 1794608161.2565606,
+   "grant_id": "grant-9bd3b94ee3a0",
+   "issued_at": 1794604561.2565606,
+   "max_ops": 8,
+   "mission_id": "msn-77831d0d7a",
+   "ops_used": 0,
+   "parent_grant_digest": null,
+   "parent_grant_id": null,
+   "parent_id": "agent:mission",
+   "parent_pub": "6uOJBdTF7t+DDtCgWw3HRvUsnxy8LuMqn6QrrZOdRj4=",
+   "side_effects": [
+    "local_artifact"
+   ],
+   "signature": "rmU+aya38GK+v6/qje0naaFSXUH4wUA2ENoIjnTpQ+39aZVCX54k2Hg0miJDfru+oqvw1rXcTK1yzdElZHDPBw=="
+  },
+  {
+   "capabilities": [
+    "WORK"
+   ],
+   "child_id": "w-214defe880",
+   "depth": 1,
+   "expires_at": 1794608161.2575033,
+   "grant_id": "grant-26d71108f7e4",
+   "issued_at": 1794604561.2575033,
+   "max_ops": 8,
+   "mission_id": "msn-77831d0d7a",
+   "ops_used": 0,
+   "parent_grant_digest": null,
+   "parent_grant_id": null,
+   "parent_id": "agent:mission",
+   "parent_pub": "6uOJBdTF7t+DDtCgWw3HRvUsnxy8LuMqn6QrrZOdRj4=",
+   "side_effects": [
+    "local_artifact"
+   ],
+   "signature": "MHPBh2uSc7b4l1NO4SLRSAbHGgn+AfhxPdsZ7XnvzCwPvhBfvH+gZrJ8DHc19lc9DEbs9gHvCV/xXhviY+ElBQ=="
+  },
+  {
+   "capabilities": [
+    "WORK"
+   ],
+   "child_id": "w-8c77411416",
+   "depth": 1,
+   "expires_at": 1794608161.2581577,
+   "grant_id": "grant-c60abc8063cc",
+   "issued_at": 1794604561.2581577,
+   "max_ops": 8,
+   "mission_id": "msn-77831d0d7a",
+   "ops_used": 0,
+   "parent_grant_digest": null,
+   "parent_grant_id": null,
+   "parent_id": "agent:mission",
+   "parent_pub": "6uOJBdTF7t+DDtCgWw3HRvUsnxy8LuMqn6QrrZOdRj4=",
+   "side_effects": [
+    "local_artifact"
+   ],
+   "signature": "pEpNIn54WGviytSv93dm4SlWVrU/O9JkPiXwaRI+MbtEK3aoJXHj4o+PbY88zEtv/4U+fNzrLCPbpdmZwZeEAw=="
+  },
+  {
+   "capabilities": [
+    "WORK"
+   ],
+   "child_id": "w-2097aa58e0",
+   "depth": 1,
+   "expires_at": 1794608161.2587447,
+   "grant_id": "grant-f8605ee03b3f",
+   "issued_at": 1794604561.2587447,
+   "max_ops": 8,
+   "mission_id": "msn-77831d0d7a",
+   "ops_used": 0,
+   "parent_grant_digest": null,
+   "parent_grant_id": null,
+   "parent_id": "agent:mission",
+   "parent_pub": "6uOJBdTF7t+DDtCgWw3HRvUsnxy8LuMqn6QrrZOdRj4=",
+   "side_effects": [
+    "local_artifact"
+   ],
+   "signature": "5lHhCH4WNv76KulDKveDkzZhlJLAoYvbKClLnbNRFGSaw4tcSFqg4CDZxkMfyxdAWWVmW4IWsI45UW521ycLBg=="
+  },
+  {
+   "capabilities": [
+    "WORK"
+   ],
+   "child_id": "w-11db1392b0",
+   "depth": 1,
+   "expires_at": 1794608161.2594345,
+   "grant_id": "grant-c6bf29bb60bd",
+   "issued_at": 1794604561.2594345,
+   "max_ops": 8,
+   "mission_id": "msn-77831d0d7a",
+   "ops_used": 0,
+   "parent_grant_digest": null,
+   "parent_grant_id": null,
+   "parent_id": "agent:mission",
+   "parent_pub": "6uOJBdTF7t+DDtCgWw3HRvUsnxy8LuMqn6QrrZOdRj4=",
+   "side_effects": [
+    "local_artifact"
+   ],
+   "signature": "vzuo7ldsDzKV0J+Qdyx4ojIhtXGNtD1bAd9nPE5tTWsEO+hlFB+8guS8zZBwyvqEfqlBUYMQF7finlEZDaHQCQ=="
+  },
+  {
+   "capabilities": [
+    "WORK"
+   ],
+   "child_id": "w-faf867dede",
+   "depth": 1,
+   "expires_at": 1794608161.2600772,
+   "grant_id": "grant-9d2df453a6ca",
+   "issued_at": 1794604561.2600772,
+   "max_ops": 8,
+   "mission_id": "msn-77831d0d7a",
+   "ops_used": 0,
+   "parent_grant_digest": null,
+   "parent_grant_id": null,
+   "parent_id": "agent:mission",
+   "parent_pub": "6uOJBdTF7t+DDtCgWw3HRvUsnxy8LuMqn6QrrZOdRj4=",
+   "side_effects": [
+    "local_artifact"
+   ],
+   "signature": "zKW9KZGz+zmwRSiurEcgxL4xaMCOcxkPIQDgWQqoN9RKSuJ5i9ePjZl96f8zn0NIZgqQxPg6vjZgESTy/Y9KBA=="
+  },
+  {
+   "capabilities": [
+    "WORK"
+   ],
+   "child_id": "w-099d43a0ed",
+   "depth": 1,
+   "expires_at": 1794608161.2606928,
+   "grant_id": "grant-ac8b949da457",
+   "issued_at": 1794604561.2606928,
+   "max_ops": 8,
+   "mission_id": "msn-77831d0d7a",
+   "ops_used": 0,
+   "parent_grant_digest": null,
+   "parent_grant_id": null,
+   "parent_id": "agent:mission",
+   "parent_pub": "6uOJBdTF7t+DDtCgWw3HRvUsnxy8LuMqn6QrrZOdRj4=",
+   "side_effects": [
+    "local_artifact"
+   ],
+   "signature": "vUsN1hzpzAFidQIJ4j6+3sVkom116PWD+hpEBj0CbbMLNZccfh/rsAxI+uxCAFob5E7ylhpXPC3jeJFg9OeRCQ=="
+  },
+  {
+   "capabilities": [
+    "WORK"
+   ],
+   "child_id": "w-97252bffdd",
+   "depth": 1,
+   "expires_at": 1794608161.2613096,
+   "grant_id": "grant-40879bd48a27",
+   "issued_at": 1794604561.2613096,
+   "max_ops": 8,
+   "mission_id": "msn-77831d0d7a",
+   "ops_used": 0,
+   "parent_grant_digest": null,
+   "parent_grant_id": null,
+   "parent_id": "agent:mission",
+   "parent_pub": "6uOJBdTF7t+DDtCgWw3HRvUsnxy8LuMqn6QrrZOdRj4=",
+   "side_effects": [
+    "local_artifact"
+   ],
+   "signature": "PUOwZh3D1jlv+Oo02N22OB1GDqWVfVSoCGlgED4Ao23yNuzNa1i0b+K0IP+amIlKoto+YmTEZyPW28ZdxulLCw=="
+  },
+  {
+   "capabilities": [
+    "WORK"
+   ],
+   "child_id": "w-c2b196fbd3",
+   "depth": 1,
+   "expires_at": 1794608161.2622678,
+   "grant_id": "grant-2cc3b9fc8b94",
+   "issued_at": 1794604561.2622678,
+   "max_ops": 8,
+   "mission_id": "msn-77831d0d7a",
+   "ops_used": 0,
+   "parent_grant_digest": null,
+   "parent_grant_id": null,
+   "parent_id": "agent:mission",
+   "parent_pub": "6uOJBdTF7t+DDtCgWw3HRvUsnxy8LuMqn6QrrZOdRj4=",
+   "side_effects": [
+    "local_artifact"
+   ],
+   "signature": "UA329/fhnNur9EwokPKkrxX1b/8xlGkXkTy6Qnb1U58sM208mDThNWF+fEUeY21eD6f46iFKKDBCcVuReLyVAQ=="
+  },
+  {
+   "capabilities": [
+    "WORK"
+   ],
+   "child_id": "w-dee77a5150",
+   "depth": 1,
+   "expires_at": 1794608161.2629519,
+   "grant_id": "grant-e259be22c128",
+   "issued_at": 1794604561.2629519,
+   "max_ops": 8,
+   "mission_id": "msn-77831d0d7a",
+   "ops_used": 0,
+   "parent_grant_digest": null,
+   "parent_grant_id": null,
+   "parent_id": "agent:mission",
+   "parent_pub": "6uOJBdTF7t+DDtCgWw3HRvUsnxy8LuMqn6QrrZOdRj4=",
+   "side_effects": [
+    "local_artifact"
+   ],
+   "signature": "4aRhTT1nvY8zRlI6+pFa6Dkt6A6qAEsHZJpJKdwVYSHu0SM3Gp82F34PES1FcOAKXa3KCcw6oQGBIH6f14hKDQ=="
+  },
+  {
+   "capabilities": [
+    "WORK"
+   ],
+   "child_id": "w-80642369cb",
+   "depth": 1,
+   "expires_at": 1794608161.269225,
+   "grant_id": "grant-c6e3b0f63dc2",
+   "issued_at": 1794604561.269225,
+   "max_ops": 8,
+   "mission_id": "msn-77831d0d7a",
+   "ops_used": 0,
+   "parent_grant_digest": null,
+   "parent_grant_id": null,
+   "parent_id": "agent:mission",
+   "parent_pub": "6uOJBdTF7t+DDtCgWw3HRvUsnxy8LuMqn6QrrZOdRj4=",
+   "side_effects": [
+    "local_artifact"
+   ],
+   "signature": "RWWVUblmGjEarI6cZGdSjqqUfNk0dLzgATcChUvoX0xIDiE0jUBDCmTg6maAcoIOCojLXn4U1UaxpoVl4GsWDQ=="
+  },
+  {
+   "capabilities": [
+    "WORK"
+   ],
+   "child_id": "w-552d659ba1",
+   "depth": 1,
+   "expires_at": 1794608161.2701306,
+   "grant_id": "grant-e185ad272ce2",
+   "issued_at": 1794604561.2701306,
+   "max_ops": 8,
+   "mission_id": "msn-77831d0d7a",
+   "ops_used": 0,
+   "parent_grant_digest": null,
+   "parent_grant_id": null,
+   "parent_id": "agent:mission",
+   "parent_pub": "6uOJBdTF7t+DDtCgWw3HRvUsnxy8LuMqn6QrrZOdRj4=",
+   "side_effects": [
+    "local_artifact"
+   ],
+   "signature": "jPe1KiFkIi41UHXYz75yz0UlMg5EXZw+CpIFLNM1XuysQqGnB7SzM8QmuwZcjaKNVOmm2oUq4EJHvh0pWrB9BQ=="
+  },
+  {
+   "capabilities": [
+    "WORK"
+   ],
+   "child_id": "w-13f91ea584",
+   "depth": 1,
+   "expires_at": 1794608161.2708461,
+   "grant_id": "grant-619cca268b04",
+   "issued_at": 1794604561.2708461,
+   "max_ops": 8,
+   "mission_id": "msn-77831d0d7a",
+   "ops_used": 0,
+   "parent_grant_digest": null,
+   "parent_grant_id": null,
+   "parent_id": "agent:mission",
+   "parent_pub": "6uOJBdTF7t+DDtCgWw3HRvUsnxy8LuMqn6QrrZOdRj4=",
+   "side_effects": [
+    "local_artifact"
+   ],
+   "signature": "AfRvTRCX+DO326v68sOq3isLIvUswcsbQLpevg0aWd5YLu+8AQ59gl6+IieNoYiVzW9f1eyobPSL5zzf1VvABw=="
+  },
+  {
+   "capabilities": [
+    "WORK"
+   ],
+   "child_id": "w-837474c5ea",
+   "depth": 1,
+   "expires_at": 1794608161.2713647,
+   "grant_id": "grant-f75129c2d80b",
+   "issued_at": 1794604561.2713647,
+   "max_ops": 8,
+   "mission_id": "msn-77831d0d7a",
+   "ops_used": 0,
+   "parent_grant_digest": null,
+   "parent_grant_id": null,
+   "parent_id": "agent:mission",
+   "parent_pub": "6uOJBdTF7t+DDtCgWw3HRvUsnxy8LuMqn6QrrZOdRj4=",
+   "side_effects": [
+    "local_artifact"
+   ],
+   "signature": "uDUJkqz1n3QH6PxlMT8o/+Pwgk+v5VX/gDkkIidrE3Oxa8lQ/KZMGYIT/I1GCFobvxbK3gcNp4MlZ1YT7MjaAA=="
+  },
+  {
+   "capabilities": [
+    "WORK"
+   ],
+   "child_id": "w-df8867db6d",
+   "depth": 1,
+   "expires_at": 1794608161.2718358,
+   "grant_id": "grant-20ba789bb2d9",
+   "issued_at": 1794604561.2718358,
+   "max_ops": 8,
+   "mission_id": "msn-77831d0d7a",
+   "ops_used": 0,
+   "parent_grant_digest": null,
+   "parent_grant_id": null,
+   "parent_id": "agent:mission",
+   "parent_pub": "6uOJBdTF7t+DDtCgWw3HRvUsnxy8LuMqn6QrrZOdRj4=",
+   "side_effects": [
+    "local_artifact"
+   ],
+   "signature": "cG7RfauErHUfGmrBqkXw+4bGpj3J9nrhhtJnR+b/Sb8XwLv1TtAQfX8AM9tfgIdWoEU/4aUHLqn86BBW5LI6BQ=="
+  },
+  {
+   "capabilities": [
+    "WORK"
+   ],
+   "child_id": "w-1ad91904fb",
+   "depth": 1,
+   "expires_at": 1794608161.2724423,
+   "grant_id": "grant-1a5587b01033",
+   "issued_at": 1794604561.2724423,
+   "max_ops": 8,
+   "mission_id": "msn-77831d0d7a",
+   "ops_used": 0,
+   "parent_grant_digest": null,
+   "parent_grant_id": null,
+   "parent_id": "agent:mission",
+   "parent_pub": "6uOJBdTF7t+DDtCgWw3HRvUsnxy8LuMqn6QrrZOdRj4=",
+   "side_effects": [
+    "local_artifact"
+   ],
+   "signature": "zomtQ+yz+z4XlaWfUlUuSSyQlvVlGcqItIdXqJJJFheWg0wZErb30u2rqxj0OqbquMpzb0J3DzeBTYgesjt8Bg=="
+  },
+  {
+   "capabilities": [
+    "WORK"
+   ],
+   "child_id": "w-795e41f656",
+   "depth": 1,
+   "expires_at": 1794608161.2729926,
+   "grant_id": "grant-a0540e5dc0ef",
+   "issued_at": 1794604561.2729926,
+   "max_ops": 8,
+   "mission_id": "msn-77831d0d7a",
+   "ops_used": 0,
+   "parent_grant_digest": null,
+   "parent_grant_id": null,
+   "parent_id": "agent:mission",
+   "parent_pub": "6uOJBdTF7t+DDtCgWw3HRvUsnxy8LuMqn6QrrZOdRj4=",
+   "side_effects": [
+    "local_artifact"
+   ],
+   "signature": "/MsbXfJPfE5SmdnpLYEvwTFUy5tecklZvP5plNJCSo/fpiTlbCBwq7s4ughnHDtdtPGzjHItTi9WzZhFSw3vCg=="
+  },
+  {
+   "capabilities": [
+    "WORK"
+   ],
+   "child_id": "w-1fe70bb7c3",
+   "depth": 1,
+   "expires_at": 1794608161.273677,
+   "grant_id": "grant-724a9eb272a0",
+   "issued_at": 1794604561.273677,
+   "max_ops": 8,
+   "mission_id": "msn-77831d0d7a",
+   "ops_used": 0,
+   "parent_grant_digest": null,
+   "parent_grant_id": null,
+   "parent_id": "agent:mission",
+   "parent_pub": "6uOJBdTF7t+DDtCgWw3HRvUsnxy8LuMqn6QrrZOdRj4=",
+   "side_effects": [
+    "local_artifact"
+   ],
+   "signature": "E3W3fTCD2tQ7HWQbtbPZnw7ovLlbIXKm69uDOfrwefvcQIDiFlZeAJBzF7RQeHgK3NjwP0CkWelZJEE1RT5+Cw=="
+  },
+  {
+   "capabilities": [
+    "WORK"
+   ],
+   "child_id": "w-95ccb6b1d9",
+   "depth": 1,
+   "expires_at": 1794608161.2742665,
+   "grant_id": "grant-233330c516e0",
+   "issued_at": 1794604561.2742665,
+   "max_ops": 8,
+   "mission_id": "msn-77831d0d7a",
+   "ops_used": 0,
+   "parent_grant_digest": null,
+   "parent_grant_id": null,
+   "parent_id": "agent:mission",
+   "parent_pub": "6uOJBdTF7t+DDtCgWw3HRvUsnxy8LuMqn6QrrZOdRj4=",
+   "side_effects": [
+    "local_artifact"
+   ],
+   "signature": "K8zlJm2z5kKXkRNx9JrMv+8hNKbsLTM5V7eFHU4jUdxdZPPc8ITuunylLxq5QPfeJbY8b+vEgKDGHfUCbPKcAw=="
+  },
+  {
+   "capabilities": [
+    "WORK"
+   ],
+   "child_id": "w-70924e5a65",
+   "depth": 1,
+   "expires_at": 1794608161.2747612,
+   "grant_id": "grant-c90f074a4ff0",
+   "issued_at": 1794604561.2747612,
+   "max_ops": 8,
+   "mission_id": "msn-77831d0d7a",
+   "ops_used": 0,
+   "parent_grant_digest": null,
+   "parent_grant_id": null,
+   "parent_id": "agent:mission",
+   "parent_pub": "6uOJBdTF7t+DDtCgWw3HRvUsnxy8LuMqn6QrrZOdRj4=",
+   "side_effects": [
+    "local_artifact"
+   ],
+   "signature": "XQBDSvAOUwQq5/QEH+F2NmyAC8IhnL9r9HXshYKkb7PKL+MqOBB/D8WwCGHoy7mDUQRGXAqTT/WpGGQUYSVJDw=="
+  },
+  {
+   "capabilities": [
+    "WORK"
+   ],
+   "child_id": "w-ee127f213b",
+   "depth": 1,
+   "expires_at": 1794608161.2780967,
+   "grant_id": "grant-0a8c9fe6995b",
+   "issued_at": 1794604561.2780967,
+   "max_ops": 8,
+   "mission_id": "msn-77831d0d7a",
+   "ops_used": 0,
+   "parent_grant_digest": null,
+   "parent_grant_id": null,
+   "parent_id": "agent:mission",
+   "parent_pub": "6uOJBdTF7t+DDtCgWw3HRvUsnxy8LuMqn6QrrZOdRj4=",
+   "side_effects": [
+    "local_artifact"
+   ],
+   "signature": "IE5HxE98vWVE1DdwR+kg154XliovNARVdWkD9M16/kirZciuFvXeVokW3IHY1TyQVUeIPwBOYfyDxaLZrOUODg=="
+  },
+  {
+   "capabilities": [
+    "WORK"
+   ],
+   "child_id": "w-0fd369e11d",
+   "depth": 1,
+   "expires_at": 1794608161.2789018,
+   "grant_id": "grant-313b954e0cbe",
+   "issued_at": 1794604561.2789018,
+   "max_ops": 8,
+   "mission_id": "msn-77831d0d7a",
+   "ops_used": 0,
+   "parent_grant_digest": null,
+   "parent_grant_id": null,
+   "parent_id": "agent:mission",
+   "parent_pub": "6uOJBdTF7t+DDtCgWw3HRvUsnxy8LuMqn6QrrZOdRj4=",
+   "side_effects": [
+    "local_artifact"
+   ],
+   "signature": "3TwHKGmrifjhUBNF1ZtkcBGO/roh72mcnwTCciC+gqokgsGUIfUpAUiPTGMPbsuKFC/yyrHkkjxm4MJysR1xDQ=="
+  },
+  {
+   "capabilities": [
+    "WORK"
+   ],
+   "child_id": "w-4043a631a5",
+   "depth": 1,
+   "expires_at": 1794608161.2795799,
+   "grant_id": "grant-cbf215876639",
+   "issued_at": 1794604561.2795799,
+   "max_ops": 8,
+   "mission_id": "msn-77831d0d7a",
+   "ops_used": 0,
+   "parent_grant_digest": null,
+   "parent_grant_id": null,
+   "parent_id": "agent:mission",
+   "parent_pub": "6uOJBdTF7t+DDtCgWw3HRvUsnxy8LuMqn6QrrZOdRj4=",
+   "side_effects": [
+    "local_artifact"
+   ],
+   "signature": "uJZix4/Zt0/Pzzsc71VjpgmsrSLLdHCsRGfO9V1fkfcCiL4wo0vfXMorCQIz8KbvcPCRMJygb/3Rm9qaczhKBw=="
+  },
+  {
+   "capabilities": [
+    "WORK"
+   ],
+   "child_id": "w-bccfe614cd",
+   "depth": 1,
+   "expires_at": 1794608161.2804372,
+   "grant_id": "grant-cbd5a1cbd5f3",
+   "issued_at": 1794604561.2804372,
+   "max_ops": 8,
+   "mission_id": "msn-77831d0d7a",
+   "ops_used": 0,
+   "parent_grant_digest": null,
+   "parent_grant_id": null,
+   "parent_id": "agent:mission",
+   "parent_pub": "6uOJBdTF7t+DDtCgWw3HRvUsnxy8LuMqn6QrrZOdRj4=",
+   "side_effects": [
+    "local_artifact"
+   ],
+   "signature": "Ft0AR0GdIwCLm1Ufn6263Ta2bWrUDizkOFZYoSYZOMzTmuJxFZYkWuJLovyARyqdeUzzUqNn4ObHubIS5c4kAA=="
+  },
+  {
+   "capabilities": [
+    "WORK"
+   ],
+   "child_id": "w-a348c97a84",
+   "depth": 1,
+   "expires_at": 1794608161.2811716,
+   "grant_id": "grant-e410c89f24c1",
+   "issued_at": 1794604561.2811716,
+   "max_ops": 8,
+   "mission_id": "msn-77831d0d7a",
+   "ops_used": 0,
+   "parent_grant_digest": null,
+   "parent_grant_id": null,
+   "parent_id": "agent:mission",
+   "parent_pub": "6uOJBdTF7t+DDtCgWw3HRvUsnxy8LuMqn6QrrZOdRj4=",
+   "side_effects": [
+    "local_artifact"
+   ],
+   "signature": "ORhgl+7TcuMMiIZDhGSqv9j7Lu1CdopVL+dPof1RdBMu55P/xCKvG/WUcR3PkIPX3Ew+zQ/4Pbaga0WGxt46DQ=="
+  },
+  {
+   "capabilities": [
+    "WORK"
+   ],
+   "child_id": "w-07a87def8a",
+   "depth": 1,
+   "expires_at": 1794608161.2817497,
+   "grant_id": "grant-555d8ba6b512",
+   "issued_at": 1794604561.2817497,
+   "max_ops": 8,
+   "mission_id": "msn-77831d0d7a",
+   "ops_used": 0,
+   "parent_grant_digest": null,
+   "parent_grant_id": null,
+   "parent_id": "agent:mission",
+   "parent_pub": "6uOJBdTF7t+DDtCgWw3HRvUsnxy8LuMqn6QrrZOdRj4=",
+   "side_effects": [
+    "local_artifact"
+   ],
+   "signature": "U/scdTcZtChw4XbtcFoBEFj+f6ogcojVaqYGC3+HVIxuLL9p9OCR0RgVoO6s3snXJk/HOgGJBVG7jQa0v+fQBQ=="
+  },
+  {
+   "capabilities": [
+    "WORK"
+   ],
+   "child_id": "w-a1783cec60",
+   "depth": 1,
+   "expires_at": 1794608161.2823398,
+   "grant_id": "grant-0afbfdfcbe85",
+   "issued_at": 1794604561.2823398,
+   "max_ops": 8,
+   "mission_id": "msn-77831d0d7a",
+   "ops_used": 0,
+   "parent_grant_digest": null,
+   "parent_grant_id": null,
+   "parent_id": "agent:mission",
+   "parent_pub": "6uOJBdTF7t+DDtCgWw3HRvUsnxy8LuMqn6QrrZOdRj4=",
+   "side_effects": [
+    "local_artifact"
+   ],
+   "signature": "hsGezgIo5H56sgY1VJQJOs9/kKm4Z9thF//oPvsHeZml9xHu7iCHNyj/UinTXtIsb9ssdgYTJD68iLmHWiWOAQ=="
+  },
+  {
+   "capabilities": [
+    "WORK"
+   ],
+   "child_id": "w-bdaf9419f3",
+   "depth": 1,
+   "expires_at": 1794608161.2829087,
+   "grant_id": "grant-f479df1cfebc",
+   "issued_at": 1794604561.2829087,
+   "max_ops": 8,
+   "mission_id": "msn-77831d0d7a",
+   "ops_used": 0,
+   "parent_grant_digest": null,
+   "parent_grant_id": null,
+   "parent_id": "agent:mission",
+   "parent_pub": "6uOJBdTF7t+DDtCgWw3HRvUsnxy8LuMqn6QrrZOdRj4=",
+   "side_effects": [
+    "local_artifact"
+   ],
+   "signature": "moIkd6CmBT4WxsF/Gr3KBITovK286aDnnLMhnwMMKvTFF6NZE0duzWnGUOwWUEExygbXaWi2/d7kXFCQaeToBQ=="
+  },
+  {
+   "capabilities": [
+    "WORK"
+   ],
+   "child_id": "w-0818a760a3",
+   "depth": 1,
+   "expires_at": 1794608161.2834184,
+   "grant_id": "grant-18d2edd69f89",
+   "issued_at": 1794604561.2834184,
+   "max_ops": 8,
+   "mission_id": "msn-77831d0d7a",
+   "ops_used": 0,
+   "parent_grant_digest": null,
+   "parent_grant_id": null,
+   "parent_id": "agent:mission",
+   "parent_pub": "6uOJBdTF7t+DDtCgWw3HRvUsnxy8LuMqn6QrrZOdRj4=",
+   "side_effects": [
+    "local_artifact"
+   ],
+   "signature": "DrmwS9hLB+N6fb0kro38tYXPqCyWWxJEIhsvXieMQGsr535P6+ikrGCEBhgGL0lr5VN9UMk4coY28qVMeQqQDA=="
+  },
+  {
+   "capabilities": [
+    "WORK"
+   ],
+   "child_id": "w-f6907f17fc",
+   "depth": 1,
+   "expires_at": 1794608161.2839594,
+   "grant_id": "grant-645bc5d8239b",
+   "issued_at": 1794604561.2839594,
+   "max_ops": 8,
+   "mission_id": "msn-77831d0d7a",
+   "ops_used": 0,
+   "parent_grant_digest": null,
+   "parent_grant_id": null,
+   "parent_id": "agent:mission",
+   "parent_pub": "6uOJBdTF7t+DDtCgWw3HRvUsnxy8LuMqn6QrrZOdRj4=",
+   "side_effects": [
+    "local_artifact"
+   ],
+   "signature": "wSpCWADp7aNq3tUx+Q1L8/50X2tMEgrzZc5TmW2P1UMPwIWy/LmWA58u1hzkAumEBt53+W2TND3zNgFCUt2iDg=="
+  },
+  {
+   "capabilities": [
+    "WORK"
+   ],
+   "child_id": "w-ec626ff3e1",
+   "depth": 1,
+   "expires_at": 1794608161.2864444,
+   "grant_id": "grant-11f417df7e2c",
+   "issued_at": 1794604561.2864444,
+   "max_ops": 8,
+   "mission_id": "msn-77831d0d7a",
+   "ops_used": 0,
+   "parent_grant_digest": null,
+   "parent_grant_id": null,
+   "parent_id": "agent:mission",
+   "parent_pub": "6uOJBdTF7t+DDtCgWw3HRvUsnxy8LuMqn6QrrZOdRj4=",
+   "side_effects": [
+    "local_artifact"
+   ],
+   "signature": "LJqxgcRBg6BtHOgXl2NcZbXLZ2eLjYVO54CrKSmUgMCnhi4Jbc3XEqQ/Nvv3aefoKIDNdPd1pnz5P1c0rKjdAw=="
+  },
+  {
+   "capabilities": [
+    "WORK"
+   ],
+   "child_id": "w-8d84ca9ea2",
+   "depth": 1,
+   "expires_at": 1794608161.2871826,
+   "grant_id": "grant-bfb082d672a6",
+   "issued_at": 1794604561.2871826,
+   "max_ops": 8,
+   "mission_id": "msn-77831d0d7a",
+   "ops_used": 0,
+   "parent_grant_digest": null,
+   "parent_grant_id": null,
+   "parent_id": "agent:mission",
+   "parent_pub": "6uOJBdTF7t+DDtCgWw3HRvUsnxy8LuMqn6QrrZOdRj4=",
+   "side_effects": [
+    "local_artifact"
+   ],
+   "signature": "2bw8HazvJax0qpv/YMr01QVAMdmgtil08+51cECu2n2a9M0KE+A+0rKFz4jjhkswpZlQBR5SqCifQgfpwrHbDg=="
+  },
+  {
+   "capabilities": [
+    "WORK"
+   ],
+   "child_id": "w-d006191995",
+   "depth": 1,
+   "expires_at": 1794608161.287812,
+   "grant_id": "grant-102d711a6f98",
+   "issued_at": 1794604561.287812,
+   "max_ops": 8,
+   "mission_id": "msn-77831d0d7a",
+   "ops_used": 0,
+   "parent_grant_digest": null,
+   "parent_grant_id": null,
+   "parent_id": "agent:mission",
+   "parent_pub": "6uOJBdTF7t+DDtCgWw3HRvUsnxy8LuMqn6QrrZOdRj4=",
+   "side_effects": [
+    "local_artifact"
+   ],
+   "signature": "lV6e8rtThHfG1FbsSNKPZWqdIPt1DhjKjyRvkso4XNFSZ5az5G5R0/20HWy9gANEotq6Uc22E9te1WBSkZncBQ=="
+  },
+  {
+   "capabilities": [
+    "WORK"
+   ],
+   "child_id": "w-b3b1a67b01",
+   "depth": 1,
+   "expires_at": 1794608161.2883706,
+   "grant_id": "grant-57a7adc57444",
+   "issued_at": 1794604561.2883706,
+   "max_ops": 8,
+   "mission_id": "msn-77831d0d7a",
+   "ops_used": 0,
+   "parent_grant_digest": null,
+   "parent_grant_id": null,
+   "parent_id": "agent:mission",
+   "parent_pub": "6uOJBdTF7t+DDtCgWw3HRvUsnxy8LuMqn6QrrZOdRj4=",
+   "side_effects": [
+    "local_artifact"
+   ],
+   "signature": "/jkxsU0zuSHSnbA2ABb6NsL6l/hFh1FSIoTk+I361Wlq2Uayl0A3nK29BbiXJvq9A159EBrEa7rGK/Kb4pCpBQ=="
+  },
+  {
+   "capabilities": [
+    "WORK"
+   ],
+   "child_id": "w-64ae46971b",
+   "depth": 1,
+   "expires_at": 1794608161.288921,
+   "grant_id": "grant-44d749355c17",
+   "issued_at": 1794604561.288921,
+   "max_ops": 8,
+   "mission_id": "msn-77831d0d7a",
+   "ops_used": 0,
+   "parent_grant_digest": null,
+   "parent_grant_id": null,
+   "parent_id": "agent:mission",
+   "parent_pub": "6uOJBdTF7t+DDtCgWw3HRvUsnxy8LuMqn6QrrZOdRj4=",
+   "side_effects": [
+    "local_artifact"
+   ],
+   "signature": "7b1R0n6cgHEP6OMZy8oehhfGC1tmaK1vJlQg5LleB7muC7WCuhbdxT6DKQf1HyoWQvxclcXUXmgt7DlZo5QSDA=="
+  },
+  {
+   "capabilities": [
+    "WORK"
+   ],
+   "child_id": "w-9e5efa520c",
+   "depth": 1,
+   "expires_at": 1794608161.289427,
+   "grant_id": "grant-67d00e871788",
+   "issued_at": 1794604561.289427,
+   "max_ops": 8,
+   "mission_id": "msn-77831d0d7a",
+   "ops_used": 0,
+   "parent_grant_digest": null,
+   "parent_grant_id": null,
+   "parent_id": "agent:mission",
+   "parent_pub": "6uOJBdTF7t+DDtCgWw3HRvUsnxy8LuMqn6QrrZOdRj4=",
+   "side_effects": [
+    "local_artifact"
+   ],
+   "signature": "gMoyJ43x1y0omnJD891Y674noqjem+bZzwTgAoENM//wnpas2n6B0IENWbB7S4bDG0kUfygyl2UI6QwuveDMBw=="
+  },
+  {
+   "capabilities": [
+    "WORK"
+   ],
+   "child_id": "w-39a6bf756a",
+   "depth": 1,
+   "expires_at": 1794608161.2899225,
+   "grant_id": "grant-98a6e6a75a78",
+   "issued_at": 1794604561.2899225,
+   "max_ops": 8,
+   "mission_id": "msn-77831d0d7a",
+   "ops_used": 0,
+   "parent_grant_digest": null,
+   "parent_grant_id": null,
+   "parent_id": "agent:mission",
+   "parent_pub": "6uOJBdTF7t+DDtCgWw3HRvUsnxy8LuMqn6QrrZOdRj4=",
+   "side_effects": [
+    "local_artifact"
+   ],
+   "signature": "jX4dS7fdZnWtphNqcm2aBqntu+eKH/5QglMwcxrG5h9rCxgE1WgcUSNxF2OwuXrT7uSLyzMSPDq6pawusdU1BA=="
+  },
+  {
+   "capabilities": [
+    "WORK"
+   ],
+   "child_id": "w-328d651118",
+   "depth": 1,
+   "expires_at": 1794608161.2904654,
+   "grant_id": "grant-1146ccd17370",
+   "issued_at": 1794604561.2904654,
+   "max_ops": 8,
+   "mission_id": "msn-77831d0d7a",
+   "ops_used": 0,
+   "parent_grant_digest": null,
+   "parent_grant_id": null,
+   "parent_id": "agent:mission",
+   "parent_pub": "6uOJBdTF7t+DDtCgWw3HRvUsnxy8LuMqn6QrrZOdRj4=",
+   "side_effects": [
+    "local_artifact"
+   ],
+   "signature": "hYBIKsso13+h+bVEwCkWV61uWZl5CCQ0hUKlu8Ok42ASC8uSHDC+3zSf6k+U5j30AN872dtVAcNiLW91kIkbCA=="
+  },
+  {
+   "capabilities": [
+    "WORK"
+   ],
+   "child_id": "w-3b76afab88",
+   "depth": 1,
+   "expires_at": 1794608161.29107,
+   "grant_id": "grant-2e2468e19f68",
+   "issued_at": 1794604561.29107,
+   "max_ops": 8,
+   "mission_id": "msn-77831d0d7a",
+   "ops_used": 0,
+   "parent_grant_digest": null,
+   "parent_grant_id": null,
+   "parent_id": "agent:mission",
+   "parent_pub": "6uOJBdTF7t+DDtCgWw3HRvUsnxy8LuMqn6QrrZOdRj4=",
+   "side_effects": [
+    "local_artifact"
+   ],
+   "signature": "9oFV0ZaR1AD85Dz8xlek+LDe2LH/SgdnnpyO7bpSei8Qxb45YVFoMT82OQBQ0ILuqHwF8P7PhcPWFFQ2q9tcBA=="
+  },
+  {
+   "capabilities": [
+    "WORK"
+   ],
+   "child_id": "w-962e83be46",
+   "depth": 1,
+   "expires_at": 1794608161.2916105,
+   "grant_id": "grant-b8a639488f80",
+   "issued_at": 1794604561.2916105,
+   "max_ops": 8,
+   "mission_id": "msn-77831d0d7a",
+   "ops_used": 0,
+   "parent_grant_digest": null,
+   "parent_grant_id": null,
+   "parent_id": "agent:mission",
+   "parent_pub": "6uOJBdTF7t+DDtCgWw3HRvUsnxy8LuMqn6QrrZOdRj4=",
+   "side_effects": [
+    "local_artifact"
+   ],
+   "signature": "sNba59+VGfrRM3NeQJfJZ3nJsQpPy3uDJrnb5T98iRfC+sz4hhxNk9dap4hzbYfYFtewuwPYEEBtI1N6NbYhDg=="
+  }
+ ]
+}

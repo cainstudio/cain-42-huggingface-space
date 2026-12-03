@@ -1,0 +1,13 @@
+{
+  "branch": "evolution-79",
+  "commit": "67a0c74fc6ecb05f45f0fdf4b28f100767822ee0",
+  "deployed": false,
+  "e76": "badc320c41a38b5c76266d044aacff4c79ad96e5",
+  "e77_final": "492daa1dceaa57cacef6bf7e5f7eb3718ca66bc3",
+  "e78_final": "e2851428d2cd7ed9ae46f165e5d9b64c72632cf4",
+  "entity": "FIRME AI CORPORATION",
+  "generated_at_utc": "2026-11-15T03:48:11.496796+00:00",
+  "parent": "e2851428d2cd7ed9ae46f165e5d9b64c72632cf4",
+  "production_ready": false,
+  "schema": "cain2027.e79.run_manifest.v1"
+}

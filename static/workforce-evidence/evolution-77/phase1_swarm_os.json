@@ -1,0 +1,127 @@
+{
+  "all_11_mandatory_attributes_present": true,
+  "all_5_topologies_exercised": true,
+  "authority_attenuation": {
+    "budget_escalation_blocked": true,
+    "capability_escalation_blocked": true,
+    "independent_verifier_distinct_from_executor": true,
+    "root_grant_id": "grant-root-acb36e772d4c",
+    "valid_child_grant_id": "grant-att-f5afb1d4cb5b",
+    "verifier_child_grant_id": "grant-att-12ddf27017c4"
+  },
+  "dead_letter_reconciliation": {
+    "dlq_id": "dlq-bb25dbb9a8",
+    "failed_agent_id": "agent-sec-spec-01",
+    "mission_id": "msn-e77-swarm-01",
+    "reconciled_by": "agent-coord-01",
+    "reconciliation_state": "RECONCILED_BY_agent-coord-01"
+  },
+  "exercised_topologies": [
+    "CHAIN",
+    "GRAPH",
+    "HYBRID",
+    "STAR",
+    "TREE"
+  ],
+  "grants_authority": false,
+  "lease_and_fencing": {
+    "initial_lease": {
+      "lease": {
+        "acquired_at_utc": 1794700075.2594423,
+        "active": false,
+        "agent_id": "agent-sec-spec-01",
+        "expires_at_utc": 1794700135.2594423,
+        "fencing_epoch": 104,
+        "lease_id": "lease-agent-sec-spec-01-104",
+        "worker_id": "worker-us-east-01"
+      },
+      "leased": true
+    },
+    "revocation_result": {
+      "agent_id": "agent-sec-spec-01",
+      "grant_revoked": true,
+      "new_fencing_epoch": 105,
+      "new_lifecycle_state": "REVOKED",
+      "ok": true
+    },
+    "stale_block_reason": "FENCING_EPOCH_MISMATCH_OR_STALE_SENDER",
+    "stale_worker_message_blocked": true,
+    "valid_message_delivered": true
+  },
+  "provisioned_agents_count": 3,
+  "schema": "cain2027.e77.swarm_os_validation.v1",
+  "supported_topologies": [
+    "STAR",
+    "CHAIN",
+    "TREE",
+    "GRAPH",
+    "HYBRID"
+  ],
+  "topology_selections": [
+    {
+      "collaboration_justified": false,
+      "coordination_overhead_estimate": 0.0396,
+      "independent_verifiers": 1,
+      "max_delegation_depth_enforced": 3,
+      "mission_id": "msn-topo-0",
+      "selected_topology": "CHAIN",
+      "single_agent_expected_utility": 0.6325,
+      "smallest_sufficient_team_size": 2,
+      "specialist_workers": 1,
+      "swarm_expected_utility": 0.6104,
+      "uncontrolled_spawning_prevented": true
+    },
+    {
+      "collaboration_justified": true,
+      "coordination_overhead_estimate": 0.1045,
+      "independent_verifiers": 1,
+      "max_delegation_depth_enforced": 3,
+      "mission_id": "msn-topo-1",
+      "selected_topology": "STAR",
+      "single_agent_expected_utility": 0.35,
+      "smallest_sufficient_team_size": 4,
+      "specialist_workers": 3,
+      "swarm_expected_utility": 0.7055,
+      "uncontrolled_spawning_prevented": true
+    },
+    {
+      "collaboration_justified": true,
+      "coordination_overhead_estimate": 0.1045,
+      "independent_verifiers": 1,
+      "max_delegation_depth_enforced": 3,
+      "mission_id": "msn-topo-2",
+      "selected_topology": "TREE",
+      "single_agent_expected_utility": 0.325,
+      "smallest_sufficient_team_size": 4,
+      "specialist_workers": 3,
+      "swarm_expected_utility": 0.7055,
+      "uncontrolled_spawning_prevented": true
+    },
+    {
+      "collaboration_justified": true,
+      "coordination_overhead_estimate": 0.1428,
+      "independent_verifiers": 1,
+      "max_delegation_depth_enforced": 3,
+      "mission_id": "msn-topo-3",
+      "selected_topology": "GRAPH",
+      "single_agent_expected_utility": 0.2,
+      "smallest_sufficient_team_size": 5,
+      "specialist_workers": 4,
+      "swarm_expected_utility": 0.7472,
+      "uncontrolled_spawning_prevented": true
+    },
+    {
+      "collaboration_justified": true,
+      "coordination_overhead_estimate": 0.2757,
+      "independent_verifiers": 2,
+      "max_delegation_depth_enforced": 3,
+      "mission_id": "msn-topo-4",
+      "selected_topology": "HYBRID",
+      "single_agent_expected_utility": 0.2,
+      "smallest_sufficient_team_size": 8,
+      "specialist_workers": 6,
+      "swarm_expected_utility": 0.6743,
+      "uncontrolled_spawning_prevented": true
+    }
+  ]
+}

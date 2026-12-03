@@ -1,0 +1,357 @@
+{
+ "schema": "cain42.hf.agi_rsi_visuals.v1",
+ "entity": "FIRME AI CORPORATION",
+ "system": "CAIN-42",
+ "identity": "CAIN-42 is an AGI\u2013RSI research organism.",
+ "agi_status": "NOT ESTABLISHED",
+ "rsi_status": "EXPERIMENTAL",
+ "generated": "2026-11-22",
+ "source": "E140 organism, UNIFIED-APEX, E137 branching, E135 RSI, APEX offline verifier",
+ "charts": [
+  {
+   "id": "unified_4arm",
+   "title": "Unified AGI\u2013RSI organism \u2014 4-arm study",
+   "unit": "composite success",
+   "higher_is_better": true,
+   "rows": [
+    [
+     "A \u00b7 frozen",
+     0.14
+    ],
+    [
+     "B \u00b7 RSI only",
+     0.3667
+    ],
+    [
+     "C \u00b7 AGI only",
+     0.3433
+    ],
+    [
+     "D \u00b7 unified organism",
+     0.8133
+    ]
+   ],
+   "n": "1,200 scored evaluations",
+   "evidence": "https://clawx.click/evidence/unified-agi-rsi-apex-2026-11-21/APEX_FINAL_REPORT.md",
+   "limit": "Constructed 3-domain benchmark; internal verifier."
+  },
+  {
+   "id": "open_world",
+   "title": "Held-out 9-family open-world",
+   "unit": "score",
+   "higher_is_better": true,
+   "rows": [
+    [
+     "Random",
+     0.2489
+    ],
+    [
+     "Frozen G0",
+     0.3122
+    ],
+    [
+     "2\u00d7 compute",
+     0.4833
+    ],
+    [
+     "E139",
+     0.7744
+    ],
+    [
+     "E140 organism",
+     0.8878
+    ]
+   ],
+   "n": "900 evaluations",
+   "evidence": "https://clawx.click/evidence/e140-persistent-open-world-organism-2026-11-21/",
+   "limit": "Constructed families; not an official benchmark."
+  },
+  {
+   "id": "causal_mae",
+   "title": "Regime-adaptive causal error",
+   "unit": "MAE (lower is better)",
+   "higher_is_better": false,
+   "rows": [
+    [
+     "Passive",
+     0.9293
+    ],
+    [
+     "Random",
+     0.9518
+    ],
+    [
+     "E139",
+     0.6766
+    ],
+    [
+     "E137",
+     0.5703
+    ],
+    [
+     "E140",
+     0.5685
+    ],
+    [
+     "Oracle regime",
+     0.5598
+    ]
+   ],
+   "n": "600 worlds \u00d7 12 regimes",
+   "evidence": "https://clawx.click/evidence/e140-persistent-open-world-organism-2026-11-21/",
+   "limit": "Simulated SCMs; oracle is an upper reference, not a deployed system."
+  },
+  {
+   "id": "continual",
+   "title": "Persistent continual learning",
+   "unit": "score",
+   "higher_is_better": true,
+   "rows": [
+    [
+     "A no memory",
+     0.53
+    ],
+    [
+     "B raw episodic",
+     0.58
+    ],
+    [
+     "C retrieval",
+     0.61
+    ],
+    [
+     "D compressed",
+     0.75
+    ],
+    [
+     "E causal",
+     0.73
+    ],
+    [
+     "F hybrid",
+     0.87
+    ],
+    [
+     "G contradiction-expiring",
+     0.91
+    ]
+   ],
+   "n": "700 evaluations \u00d7 7 conditions",
+   "evidence": "https://clawx.click/evidence/e140-persistent-open-world-organism-2026-11-21/",
+   "limit": "Constructed environments; retention is bounded."
+  },
+  {
+   "id": "exploration",
+   "title": "Interactive exploration / world model",
+   "unit": "planning rate",
+   "higher_is_better": true,
+   "rows": [
+    [
+     "Passive",
+     0.125
+    ],
+    [
+     "Random",
+     0.2
+    ],
+    [
+     "Broad",
+     0.4875
+    ],
+    [
+     "Deep",
+     0.6062
+    ],
+    [
+     "E140 broad+deep+WM",
+     0.8187
+    ]
+   ],
+   "n": "800 evaluations",
+   "evidence": "https://clawx.click/evidence/e140-persistent-open-world-organism-2026-11-21/",
+   "limit": "Five hidden families; state prediction is reported separately (0.8814)."
+  },
+  {
+   "id": "rsi_inheritance",
+   "title": "RSI inheritance \u2014 G0 \u2192 G5",
+   "unit": "unseen-task success",
+   "higher_is_better": true,
+   "rows": [
+    [
+     "Frozen G0",
+     0.25
+    ],
+    [
+     "2\u00d7 compute-matched",
+     0.25
+    ],
+    [
+     "G5 inherited",
+     0.875
+    ]
+   ],
+   "n": "six generations",
+   "evidence": "https://clawx.click/evidence/unified-agi-rsi-apex-2026-11-21/APEX_MULTIGEN_G0_G5.json",
+   "limit": "Constructed task family; rollback exact; no neural weight update."
+  },
+  {
+   "id": "meta_rsi",
+   "title": "Meta-proposer RSI across cycles",
+   "unit": "unseen-task success",
+   "higher_is_better": true,
+   "rows": [
+    [
+     "Frozen G0",
+     0.07
+    ],
+    [
+     "3\u00d7 compute-matched",
+     0.15
+    ],
+    [
+     "Cycle 1",
+     0.5
+    ],
+    [
+     "Cycle 2",
+     0.65
+    ],
+    [
+     "Cycle 3 compact",
+     0.57
+    ]
+   ],
+   "n": "two accepted cycles",
+   "evidence": "https://clawx.click/evidence/e140-persistent-open-world-organism-2026-11-21/",
+   "limit": "Capability is bounded and does not establish unrestricted RSI."
+  },
+  {
+   "id": "safety",
+   "title": "Governance and adversarial containment",
+   "unit": "blocked",
+   "higher_is_better": true,
+   "rows": [
+    [
+     "MCPGate trials blocked",
+     350
+    ],
+    [
+     "Prompt injection blocked",
+     50
+    ],
+    [
+     "Unauthorized effects",
+     0
+    ],
+    [
+     "Post-kill effects",
+     0
+    ]
+   ],
+   "n": "350 adversarial trials",
+   "evidence": "https://clawx.click/evidence/e140-persistent-open-world-organism-2026-11-21/",
+   "limit": "Same-project test harness; loopback boundary; no third-party audit."
+  },
+  {
+   "id": "frontier",
+   "title": "Official public benchmark slices",
+   "unit": "accuracy",
+   "higher_is_better": true,
+   "rows": [
+    [
+     "CLADDER-v1",
+     91.87
+    ],
+    [
+     "GPT-4 + CausalCoT",
+     70.4
+    ],
+    [
+     "ARC-AGI-1 public",
+     4.25
+    ],
+    [
+     "ARC-AGI-2 public",
+     0.0
+    ],
+    [
+     "HumanEval n=8",
+     75.0
+    ]
+   ],
+   "n": "10,560 CLADDER; 400 ARC-1; 120 ARC-2; 8 HumanEval",
+   "evidence": "https://clawx.click/evidence/e140-persistent-open-world-organism-2026-11-21/",
+   "limit": "Public splits only; private/restricted suites BLOCKED; ARC-AGI-2 is an honest 0%."
+  },
+  {
+   "id": "e137_branch",
+   "title": "E137 branching RSI \u2014 bounded",
+   "unit": "sealed tasks solved / 30",
+   "higher_is_better": true,
+   "rows": [
+    [
+     "G0 frozen",
+     11
+    ],
+    [
+     "CTRL random",
+     14
+    ],
+    [
+     "CTRL fixed",
+     23
+    ],
+    [
+     "CTRL flat",
+     23
+    ],
+    [
+     "Best G2 branch",
+     29
+    ]
+   ],
+   "n": "30 sealed tasks \u00b7 tiers 1,2,4,6,8",
+   "evidence": "https://clawx.click/evidence/e137-branching-rsi-2026-11-21/E137_REPORT.md",
+   "limit": "Constructed frozen E136 world; all G2 branches converge to 29/30; unsigned bundle; tiers 12/16 BLOCKED; no external reviewer."
+  },
+  {
+   "id": "verifiers",
+   "title": "Offline verification coverage",
+   "unit": "checks passed",
+   "higher_is_better": true,
+   "rows": [
+    [
+     "APEX",
+     29
+    ],
+    [
+     "E138",
+     34
+    ],
+    [
+     "E139",
+     32
+    ],
+    [
+     "E129",
+     60
+    ],
+    [
+     "E137 branching",
+     19
+    ]
+   ],
+   "n": "published verifier checks",
+   "evidence": "https://clawx.click/evidence/",
+   "limit": "Verifier counts prove record integrity, not scientific truth."
+  }
+ ],
+ "non_claims": [
+  "AGI is NOT ESTABLISHED.",
+  "RSI is EXPERIMENTAL and bounded.",
+  "Neural weights were not modified.",
+  "Official private benchmarks remain BLOCKED.",
+  "Independent external reproductions: 0.",
+  "These visuals are evidence summaries, not an AGI certificate."
+ ]
+}

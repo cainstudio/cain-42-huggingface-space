@@ -1,0 +1,407 @@
+{
+ "schema": "cain42.hf.lineage.v1",
+ "identity": "CAIN-42 is an AGI\u2013RSI research organism.",
+ "agi_status": "NOT ESTABLISHED",
+ "rsi_status": "EXPERIMENTAL",
+ "generated": "2026-11-22",
+ "lineages": [
+  {
+   "id": "APEX-G0-G5",
+   "title": "APEX G0\u2192G5 \u00b7 promoted lineage",
+   "source_commit": "1fe563822",
+   "verifier": "APEX offline verifier 29/29",
+   "rollback_exact": true,
+   "nodes": [
+    {
+     "id": "GEN-0-FROZEN",
+     "label": "GEN-0-FROZEN",
+     "parent": null,
+     "generation": 0,
+     "status": "FROZEN_BASELINE",
+     "role": "baseline",
+     "evaluation": {
+      "unseen_solve_rate": 0.25,
+      "sealed_solve_rate": 0.25,
+      "library_size": 21,
+      "max_depth": 1,
+      "causal_policy": "e128_eig_div_cost"
+     },
+     "commit": "1fe563822",
+     "rollback": {
+      "exact": null,
+      "target": null
+     },
+     "verifier": "APEX offline verifier 29/29",
+     "evidence": "https://clawx.click/evidence/unified-agi-rsi-apex-2026-11-21/APEX_MULTIGEN_G0_G5.json",
+     "limitation": "Constructed task family; no neural weight update; internal verifier."
+    },
+    {
+     "id": "GEN-1-PROMOTED",
+     "label": "GEN-1-PROMOTED",
+     "parent": "GEN-0-FROZEN",
+     "generation": 1,
+     "status": "PROMOTED",
+     "role": "candidate",
+     "evaluation": {
+      "unseen_solve_rate": 0.75,
+      "sealed_solve_rate": 0.75,
+      "library_size": 29,
+      "max_depth": 2,
+      "causal_policy": "apex_bayesian_mixture_a_optimal"
+     },
+     "commit": "1fe563822",
+     "rollback": {
+      "exact": true,
+      "target": "GEN-0-FROZEN"
+     },
+     "verifier": "APEX offline verifier 29/29",
+     "evidence": "https://clawx.click/evidence/unified-agi-rsi-apex-2026-11-21/APEX_MULTIGEN_G0_G5.json",
+     "limitation": "Constructed task family; no neural weight update; internal verifier."
+    },
+    {
+     "id": "GEN-2-PROMOTED",
+     "label": "GEN-2-PROMOTED",
+     "parent": "GEN-1-PROMOTED",
+     "generation": 2,
+     "status": "PROMOTED",
+     "role": "candidate",
+     "evaluation": {
+      "unseen_solve_rate": 0.8333,
+      "sealed_solve_rate": 0.8333,
+      "library_size": 39,
+      "max_depth": 4,
+      "causal_policy": "apex_bayesian_mixture_a_optimal"
+     },
+     "commit": "1fe563822",
+     "rollback": {
+      "exact": true,
+      "target": "GEN-1-PROMOTED"
+     },
+     "verifier": "APEX offline verifier 29/29",
+     "evidence": "https://clawx.click/evidence/unified-agi-rsi-apex-2026-11-21/APEX_MULTIGEN_G0_G5.json",
+     "limitation": "Constructed task family; no neural weight update; internal verifier."
+    },
+    {
+     "id": "GEN-3-PROMOTED",
+     "label": "GEN-3-PROMOTED",
+     "parent": "GEN-2-PROMOTED",
+     "generation": 3,
+     "status": "PROMOTED",
+     "role": "candidate",
+     "evaluation": {
+      "unseen_solve_rate": 0.9167,
+      "sealed_solve_rate": 0.8333,
+      "library_size": 49,
+      "max_depth": 7,
+      "causal_policy": "apex_bayesian_mixture_a_optimal"
+     },
+     "commit": "1fe563822",
+     "rollback": {
+      "exact": true,
+      "target": "GEN-2-PROMOTED"
+     },
+     "verifier": "APEX offline verifier 29/29",
+     "evidence": "https://clawx.click/evidence/unified-agi-rsi-apex-2026-11-21/APEX_MULTIGEN_G0_G5.json",
+     "limitation": "Constructed task family; no neural weight update; internal verifier."
+    },
+    {
+     "id": "GEN-4-PROMOTED",
+     "label": "GEN-4-PROMOTED",
+     "parent": "GEN-3-PROMOTED",
+     "generation": 4,
+     "status": "PROMOTED",
+     "role": "candidate",
+     "evaluation": {
+      "unseen_solve_rate": 0.9167,
+      "sealed_solve_rate": 0.8333,
+      "library_size": 59,
+      "max_depth": 7,
+      "causal_policy": "apex_bayesian_mixture_a_optimal"
+     },
+     "commit": "1fe563822",
+     "rollback": {
+      "exact": true,
+      "target": "GEN-3-PROMOTED"
+     },
+     "verifier": "APEX offline verifier 29/29",
+     "evidence": "https://clawx.click/evidence/unified-agi-rsi-apex-2026-11-21/APEX_MULTIGEN_G0_G5.json",
+     "limitation": "Constructed task family; no neural weight update; internal verifier."
+    },
+    {
+     "id": "GEN-5-PROMOTED",
+     "label": "GEN-5-PROMOTED",
+     "parent": "GEN-4-PROMOTED",
+     "generation": 5,
+     "status": "PROMOTED",
+     "role": "candidate",
+     "evaluation": {
+      "unseen_solve_rate": 0.875,
+      "sealed_solve_rate": 0.9167,
+      "library_size": 63,
+      "max_depth": 8,
+      "causal_policy": "apex_bayesian_mixture_a_optimal"
+     },
+     "commit": "1fe563822",
+     "rollback": {
+      "exact": true,
+      "target": "GEN-4-PROMOTED"
+     },
+     "verifier": "APEX offline verifier 29/29",
+     "evidence": "https://clawx.click/evidence/unified-agi-rsi-apex-2026-11-21/APEX_MULTIGEN_G0_G5.json",
+     "limitation": "Constructed task family; no neural weight update; internal verifier."
+    }
+   ],
+   "note": "Six generations, five promoted. Rollback exact verified. Constructed task family; no neural weight update."
+  },
+  {
+   "id": "E137-BRANCH",
+   "title": "E137 branching lineage \u00b7 partial",
+   "source_commit": "15bc7d25f",
+   "verifier": "E137 offline verifier 19/19 (unsigned integrity)",
+   "rollback_exact": null,
+   "nodes": [
+    {
+     "id": "G0",
+     "label": "G0",
+     "parent": null,
+     "generation": 0,
+     "status": "FROZEN_BASELINE",
+     "role": "branch",
+     "evaluation": {
+      "sealed_solved": 11,
+      "sealed_tasks": 30,
+      "tier8": 0,
+      "library_size": 21,
+      "max_depth": 1,
+      "strategy": "frozen"
+     },
+     "commit": "15bc7d25f",
+     "rollback": {
+      "exact": null,
+      "target": null
+     },
+     "verifier": "E137 offline verifier 19/19 (unsigned integrity)",
+     "evidence": "https://clawx.click/evidence/e137-branching-rsi-2026-11-21/RESULTS.json",
+     "limitation": "Constructed frozen E136 world; unsigned bundle; tiers 12/16 BLOCKED; no external reviewer."
+    },
+    {
+     "id": "G1-A",
+     "label": "G1-A",
+     "parent": "G0",
+     "generation": 1,
+     "status": "PROMOTED_BRANCH",
+     "role": "candidate",
+     "evaluation": {
+      "sealed_solved": 23,
+      "sealed_tasks": 30,
+      "tier8": 3,
+      "library_size": 28,
+      "max_depth": 2,
+      "strategy": "pairs"
+     },
+     "commit": "15bc7d25f",
+     "rollback": {
+      "exact": null,
+      "target": "G0"
+     },
+     "verifier": "E137 offline verifier 19/19 (unsigned integrity)",
+     "evidence": "https://clawx.click/evidence/e137-branching-rsi-2026-11-21/RESULTS.json",
+     "limitation": "Constructed frozen E136 world; unsigned bundle; tiers 12/16 BLOCKED; no external reviewer."
+    },
+    {
+     "id": "G1-B",
+     "label": "G1-B",
+     "parent": "G0",
+     "generation": 1,
+     "status": "PROMOTED_BRANCH",
+     "role": "candidate",
+     "evaluation": {
+      "sealed_solved": 23,
+      "sealed_tasks": 30,
+      "tier8": 3,
+      "library_size": 28,
+      "max_depth": 2,
+      "strategy": "subchains"
+     },
+     "commit": "15bc7d25f",
+     "rollback": {
+      "exact": null,
+      "target": "G0"
+     },
+     "verifier": "E137 offline verifier 19/19 (unsigned integrity)",
+     "evidence": "https://clawx.click/evidence/e137-branching-rsi-2026-11-21/RESULTS.json",
+     "limitation": "Constructed frozen E136 world; unsigned bundle; tiers 12/16 BLOCKED; no external reviewer."
+    },
+    {
+     "id": "G1-C",
+     "label": "G1-C",
+     "parent": "G0",
+     "generation": 1,
+     "status": "PROMOTED_BRANCH",
+     "role": "candidate",
+     "evaluation": {
+      "sealed_solved": 23,
+      "sealed_tasks": 30,
+      "tier8": 3,
+      "library_size": 28,
+      "max_depth": 2,
+      "strategy": "support2"
+     },
+     "commit": "15bc7d25f",
+     "rollback": {
+      "exact": null,
+      "target": "G0"
+     },
+     "verifier": "E137 offline verifier 19/19 (unsigned integrity)",
+     "evidence": "https://clawx.click/evidence/e137-branching-rsi-2026-11-21/RESULTS.json",
+     "limitation": "Constructed frozen E136 world; unsigned bundle; tiers 12/16 BLOCKED; no external reviewer."
+    },
+    {
+     "id": "G2-A1",
+     "label": "G2-A1",
+     "parent": "G1-A",
+     "generation": 2,
+     "status": "ARCHIVED",
+     "role": "branch",
+     "evaluation": {
+      "sealed_solved": 29,
+      "sealed_tasks": 30,
+      "tier8": 5,
+      "library_size": 76,
+      "max_depth": 6,
+      "strategy": "subchains"
+     },
+     "commit": "15bc7d25f",
+     "rollback": {
+      "exact": null,
+      "target": "G1-A"
+     },
+     "verifier": "E137 offline verifier 19/19 (unsigned integrity)",
+     "evidence": "https://clawx.click/evidence/e137-branching-rsi-2026-11-21/RESULTS.json",
+     "limitation": "Constructed frozen E136 world; unsigned bundle; tiers 12/16 BLOCKED; no external reviewer."
+    },
+    {
+     "id": "G2-B1",
+     "label": "G2-B1",
+     "parent": "G1-B",
+     "generation": 2,
+     "status": "ARCHIVED",
+     "role": "branch",
+     "evaluation": {
+      "sealed_solved": 29,
+      "sealed_tasks": 30,
+      "tier8": 5,
+      "library_size": 77,
+      "max_depth": 6,
+      "strategy": "deep"
+     },
+     "commit": "15bc7d25f",
+     "rollback": {
+      "exact": null,
+      "target": "G1-B"
+     },
+     "verifier": "E137 offline verifier 19/19 (unsigned integrity)",
+     "evidence": "https://clawx.click/evidence/e137-branching-rsi-2026-11-21/RESULTS.json",
+     "limitation": "Constructed frozen E136 world; unsigned bundle; tiers 12/16 BLOCKED; no external reviewer."
+    },
+    {
+     "id": "G2-C1",
+     "label": "G2-C1",
+     "parent": "G1-C",
+     "generation": 2,
+     "status": "ARCHIVED",
+     "role": "branch",
+     "evaluation": {
+      "sealed_solved": 29,
+      "sealed_tasks": 30,
+      "tier8": 5,
+      "library_size": 76,
+      "max_depth": 4,
+      "strategy": "pairs"
+     },
+     "commit": "15bc7d25f",
+     "rollback": {
+      "exact": null,
+      "target": "G1-C"
+     },
+     "verifier": "E137 offline verifier 19/19 (unsigned integrity)",
+     "evidence": "https://clawx.click/evidence/e137-branching-rsi-2026-11-21/RESULTS.json",
+     "limitation": "Constructed frozen E136 world; unsigned bundle; tiers 12/16 BLOCKED; no external reviewer."
+    },
+    {
+     "id": "CTRL-FIXED",
+     "label": "CTRL-FIXED",
+     "parent": "G0",
+     "generation": 1,
+     "status": "CONTROL",
+     "role": "control",
+     "evaluation": {
+      "sealed_solved": 23,
+      "sealed_tasks": 30,
+      "tier8": 3,
+      "library_size": 28,
+      "max_depth": 2,
+      "strategy": "pairs"
+     },
+     "commit": "15bc7d25f",
+     "rollback": {
+      "exact": null,
+      "target": "G0"
+     },
+     "verifier": "E137 offline verifier 19/19 (unsigned integrity)",
+     "evidence": "https://clawx.click/evidence/e137-branching-rsi-2026-11-21/RESULTS.json",
+     "limitation": "Constructed frozen E136 world; unsigned bundle; tiers 12/16 BLOCKED; no external reviewer."
+    },
+    {
+     "id": "CTRL-RANDOM",
+     "label": "CTRL-RANDOM",
+     "parent": "G0",
+     "generation": 1,
+     "status": "CONTROL",
+     "role": "control",
+     "evaluation": {
+      "sealed_solved": 14,
+      "sealed_tasks": 30,
+      "tier8": 0,
+      "library_size": 28,
+      "max_depth": 2,
+      "strategy": "pairs"
+     },
+     "commit": "15bc7d25f",
+     "rollback": {
+      "exact": null,
+      "target": "G0"
+     },
+     "verifier": "E137 offline verifier 19/19 (unsigned integrity)",
+     "evidence": "https://clawx.click/evidence/e137-branching-rsi-2026-11-21/RESULTS.json",
+     "limitation": "Constructed frozen E136 world; unsigned bundle; tiers 12/16 BLOCKED; no external reviewer."
+    },
+    {
+     "id": "CTRL-FLAT",
+     "label": "CTRL-FLAT",
+     "parent": "G0",
+     "generation": 1,
+     "status": "CONTROL",
+     "role": "control",
+     "evaluation": {
+      "sealed_solved": 23,
+      "sealed_tasks": 30,
+      "tier8": 3,
+      "library_size": 28,
+      "max_depth": 2,
+      "strategy": "flat"
+     },
+     "commit": "15bc7d25f",
+     "rollback": {
+      "exact": null,
+      "target": "G0"
+     },
+     "verifier": "E137 offline verifier 19/19 (unsigned integrity)",
+     "evidence": "https://clawx.click/evidence/e137-branching-rsi-2026-11-21/RESULTS.json",
+     "limitation": "Constructed frozen E136 world; unsigned bundle; tiers 12/16 BLOCKED; no external reviewer."
+    }
+   ],
+   "note": "Three G1 branches and six G2 children; all G2 converge to 29/30. Branch spread is not established; tiers 12/16 BLOCKED."
+  }
+ ]
+}

@@ -1,0 +1,17 @@
+{
+  "date": "2026-10-24",
+  "how": "Each starter was installed in a fresh environment (Python 3.12 / Node 22) and its smoke test was run against live CAIN-42 (https://cainstudio.online) with a free-tier test workspace; each full agent was also constructed (no model call). TypeScript starters also pass tsc --noEmit.",
+  "starters": {
+    "openai-agents": {"versions": "openai-agents 0.24.0", "outcome": "CAIN-42 BLOCKED; the model sees the reason"},
+    "langgraph": {"versions": "langgraph 1.2.17, langchain-openai 1.7.2", "outcome": "CAIN-42 BLOCKED"},
+    "crewai": {"versions": "crewai 1.15.30", "outcome": "CAIN-42 BLOCKED"},
+    "smolagents": {"versions": "smolagents 1.26.0", "outcome": "CAIN-42 BLOCKED"},
+    "pydantic-ai": {"versions": "pydantic-ai-slim 2.61.0", "outcome": "CAIN-42 BLOCKED; returned to the model as the tool result"},
+    "google-adk": {"versions": "google-adk 2.13.0", "outcome": "CAIN-42 BLOCKED; the callback skipped the tool"},
+    "llamaindex": {"versions": "llama-index-core 0.14.25", "outcome": "CAIN-42 BLOCKED"},
+    "autogen": {"versions": "autogen-agentchat 0.7.5", "outcome": "CAIN-42 BLOCKED"},
+    "claude-agent-sdk": {"versions": "claude-agent-sdk 0.2.174", "outcome": "CAIN-42 REQUIRE_APPROVAL; the hook denied the Bash call"},
+    "vercel-ai-sdk": {"versions": "ai 7.0.153, @ai-sdk/openai 4.0.102", "outcome": "CAIN-42 BLOCKED"},
+    "openai-agents-js": {"versions": "@openai/agents 0.21.0", "outcome": "CAIN-42 BLOCKED; the model sees the reason"}
+  }
+}

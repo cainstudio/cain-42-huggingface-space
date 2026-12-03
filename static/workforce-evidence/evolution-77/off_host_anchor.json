@@ -1,0 +1,13 @@
+{
+  "anchor_kind": "SSH_COPY_OF_DIGEST_TO_DEVELOPMENT_REPLICA",
+  "anchor_status": "PARTIAL_MUTABLE_REMOTE_FILE_SAME_ADMIN_DOMAIN",
+  "append_only_storage": false,
+  "bundle_sha256": "05e111f11ca9380238d40bcf7b01773ec446fc947898bd48233b1546b879f18d",
+  "external_timestamp": null,
+  "independent_witness_cosignatures": 0,
+  "merkle_root": "1362c345757660c8b2635ad4d31791c9f047bdcff9519cdd94c0eb4966a4be75",
+  "off_host_anchored": true,
+  "remote_file_sha256": "5372e09e1f06b93db6a6fbc6a40272e7dc95bb9a10105019c89b8b778ef5e931",
+  "remote_host": "45.76.169.191",
+  "remote_path": "/root/cain-e77-anchors/e77_anchor.json"
+}

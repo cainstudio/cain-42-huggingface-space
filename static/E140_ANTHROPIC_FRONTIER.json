@@ -1,0 +1,2454 @@
+{
+  "campaign": {
+    "schema": "cain.e140.anthropic_frontier_campaign.v1",
+    "entity": "FIRME AI CORPORATION",
+    "system": "CAIN-42",
+    "evolution": "E140-FRONTIER-CLAUDE",
+    "agi_status": "NOT ESTABLISHED",
+    "rsi_status": "EXPERIMENTAL",
+    "neural_weights_modified": false,
+    "owner_authorized_budget_usd": 1.48,
+    "generated_at": "2026-11-22T01:43:16Z",
+    "duration_s": 1326.92,
+    "budget_ledger": {
+      "authorized_budget_usd": 1.48,
+      "measured_spent_usd": 1.516592,
+      "remaining_cap_usd": 0.0,
+      "credit_exhausted_by_anthropic": true,
+      "stop_reason": "anthropic_credit_exhausted_http_400",
+      "total_api_calls": 478,
+      "total_input_tokens": 108419,
+      "total_output_tokens": 96115,
+      "total_tokens": 204534,
+      "by_model": {
+        "claude-sonnet-4-6": {
+          "calls": 15,
+          "input_tokens": 6904,
+          "output_tokens": 4887,
+          "usd": 0.094017
+        },
+        "claude-haiku-4-5-20251001": {
+          "calls": 291,
+          "input_tokens": 62960,
+          "output_tokens": 64697,
+          "usd": 0.386445
+        }
+      },
+      "sample_message_ids": [
+        "msg_011ChH5v1fktZyRLdhaKJ5o4",
+        "msg_011ChH5vGdQmxVpZ5qLiJq55",
+        "msg_011ChH5vWT88eeUjhLq4utsG",
+        "msg_011ChH5vpsPb67QrWWGPdvyN",
+        "msg_011ChH5w4PV37py9fvUNTD2C",
+        "msg_011ChH5wKPPD1YR3xU69HAGf",
+        "msg_011ChH5wZLmo6fnnjoNnkgUv",
+        "msg_011ChH5wqnUyMTcGQQT9nbVr",
+        "msg_011ChH5xMf6LFVPND7BdRPMZ",
+        "msg_011ChH5yKCnYmupZXwBgmrFK",
+        "msg_011ChH5z8shHqndZ8nvPmLNb",
+        "msg_011ChH61Azy7AWqmc6LWh9pt",
+        "msg_011ChH6ssXAoKz2xRoow5zWb",
+        "msg_011ChH6t3EpKXYM928zgjwZb",
+        "msg_011ChH6tA275KJrTCiRuHmRG",
+        "msg_011ChH6tPK4WTeauLxeCGUBt"
+      ],
+      "all_message_ids_sha256": "eb6d84fcd4bfb32d34841f843252b12824a89aa09256834edf424cdd10c030d5",
+      "prior_phase1_arc2_usd": 0.5225,
+      "prior_phase1_arc2_calls": 30,
+      "phase5_spent_usd": 0.51363,
+      "phase5_api_calls": 142
+    },
+    "arc_agi_2_official_public_eval": {
+      "benchmark": "ARC-AGI-2 (Official Apache-2.0 Public Evaluation Split \u2014 Program-Synthesis RSI)",
+      "source_url": "https://github.com/arcprize/ARC-AGI-2",
+      "archive_sha256": "270f2ef8adafa0d0df099a9335d6ff27f25838de75af3ce778e4c872228b9958",
+      "public_vs_private_disclosure": "Official Apache-2.0 public evaluation split only; NOT a private ARC Prize leaderboard submission.",
+      "tasks_attempted": 10,
+      "raw_single_shot_solved": 0,
+      "raw_single_shot_rate": 0.0,
+      "cain42_rsi_solved": 0,
+      "cain42_rsi_rate": 0.0,
+      "cain42_ci_95": [
+        0.0,
+        0.2775
+      ],
+      "comparison_cain_vs_raw": {
+        "test": "exact_mcnemar_arbitrary_precision",
+        "n": 10,
+        "rate_a": 0.0,
+        "rate_b": 0.0,
+        "gain": 0.0,
+        "a_only": 0,
+        "b_only": 0,
+        "p_value": 1.0,
+        "log10_p": 0.0,
+        "p_display": "1.0",
+        "underflowed_float64": false,
+        "effect_size": 0.0,
+        "effect_size_type": "cohens_h",
+        "confidence_interval_diff": [
+          0.0,
+          0.0
+        ]
+      },
+      "solved_task_ids": [],
+      "spent_usd": 0.5225,
+      "records": [
+        {
+          "task_id": "eee78d87",
+          "model": "claude-sonnet-4-6",
+          "train_exact_initial": false,
+          "train_exact_after_rsi": false,
+          "raw_test_solved": false,
+          "cain42_rsi_test_solved": false,
+          "repairs_used": 2
+        },
+        {
+          "task_id": "20270e3b",
+          "model": "claude-sonnet-4-6",
+          "train_exact_initial": false,
+          "train_exact_after_rsi": false,
+          "raw_test_solved": false,
+          "cain42_rsi_test_solved": false,
+          "repairs_used": 2
+        },
+        {
+          "task_id": "78332cb0",
+          "model": "claude-sonnet-4-6",
+          "train_exact_initial": false,
+          "train_exact_after_rsi": false,
+          "raw_test_solved": false,
+          "cain42_rsi_test_solved": false,
+          "repairs_used": 2
+        },
+        {
+          "task_id": "28a6681f",
+          "model": "claude-sonnet-4-6",
+          "train_exact_initial": false,
+          "train_exact_after_rsi": false,
+          "raw_test_solved": false,
+          "cain42_rsi_test_solved": false,
+          "repairs_used": 2
+        },
+        {
+          "task_id": "d35bdbdc",
+          "model": "claude-sonnet-4-6",
+          "train_exact_initial": false,
+          "train_exact_after_rsi": false,
+          "raw_test_solved": false,
+          "cain42_rsi_test_solved": false,
+          "repairs_used": 2
+        },
+        {
+          "task_id": "dbff022c",
+          "model": "claude-sonnet-4-6",
+          "train_exact_initial": false,
+          "train_exact_after_rsi": false,
+          "raw_test_solved": false,
+          "cain42_rsi_test_solved": false,
+          "repairs_used": 2
+        },
+        {
+          "task_id": "4c3d4a41",
+          "model": "claude-sonnet-4-6",
+          "train_exact_initial": false,
+          "train_exact_after_rsi": false,
+          "raw_test_solved": false,
+          "cain42_rsi_test_solved": false,
+          "repairs_used": 2
+        },
+        {
+          "task_id": "e8686506",
+          "model": "claude-sonnet-4-6",
+          "train_exact_initial": false,
+          "train_exact_after_rsi": false,
+          "raw_test_solved": false,
+          "cain42_rsi_test_solved": false,
+          "repairs_used": 2
+        },
+        {
+          "task_id": "446ef5d2",
+          "model": "claude-sonnet-4-6",
+          "train_exact_initial": false,
+          "train_exact_after_rsi": false,
+          "raw_test_solved": false,
+          "cain42_rsi_test_solved": false,
+          "repairs_used": 2
+        },
+        {
+          "task_id": "45a5af55",
+          "model": "claude-sonnet-4-6",
+          "train_exact_initial": false,
+          "train_exact_after_rsi": false,
+          "raw_test_solved": false,
+          "cain42_rsi_test_solved": false,
+          "repairs_used": 2
+        }
+      ]
+    },
+    "livecodebench_v6_post_cutoff_2025": {
+      "benchmark": "LiveCodeBench v6 (Official Post-Cutoff 2025 Contests, Hidden Private Tests)",
+      "source_url": "https://huggingface.co/datasets/livecodebench/code_generation_lite",
+      "dataset_sha256": "bb4c364f71921c4495a6ad15abe1a927350b720009f4933e2e71f8af0f6fd1f5",
+      "model": "claude-sonnet-4-6",
+      "zero_leakage_contract": "CAIN-42 repair inspects ONLY MCPGate AST safety + public_test_cases; final pass/fail requires ALL hidden private_test_cases.",
+      "n_tasks": 40,
+      "raw_single_shot_passed": 29,
+      "raw_single_shot_rate": 0.725,
+      "cain42_rsi_passed": 34,
+      "cain42_rsi_rate": 0.85,
+      "cain42_ci_95": [
+        0.7093,
+        0.9294
+      ],
+      "comparison_cain_vs_raw": {
+        "test": "exact_mcnemar_arbitrary_precision",
+        "n": 40,
+        "rate_a": 0.85,
+        "rate_b": 0.725,
+        "gain": 0.125,
+        "a_only": 5,
+        "b_only": 0,
+        "p_value": 0.0625,
+        "log10_p": -1.2041,
+        "p_display": "0.062500",
+        "underflowed_float64": false,
+        "effect_size": 0.3086,
+        "effect_size_type": "cohens_h",
+        "confidence_interval_diff": [
+          0.0225,
+          0.2275
+        ]
+      },
+      "spent_usd": 0.094017,
+      "records": [
+        {
+          "question_id": "abc387_b",
+          "title": "9x9 Sum",
+          "contest_date": "2025-01-04T00:00:00",
+          "difficulty": "easy",
+          "n_public_tests": 3,
+          "n_private_tests_scored": 15,
+          "raw_private_pass": true,
+          "cain42_rsi_private_pass": true,
+          "repairs_used": 0,
+          "msg_ids": [
+            "msg_011ChH5v1fktZyRLdhaKJ5o4"
+          ]
+        },
+        {
+          "question_id": "abc387_a",
+          "title": "Happy New Year 2025",
+          "contest_date": "2025-01-04T00:00:00",
+          "difficulty": "easy",
+          "n_public_tests": 4,
+          "n_private_tests_scored": 15,
+          "raw_private_pass": true,
+          "cain42_rsi_private_pass": true,
+          "repairs_used": 0,
+          "msg_ids": [
+            "msg_011ChH5vGdQmxVpZ5qLiJq55"
+          ]
+        },
+        {
+          "question_id": "abc388_b",
+          "title": "Heavy Snake",
+          "contest_date": "2025-01-11T00:00:00",
+          "difficulty": "easy",
+          "n_public_tests": 2,
+          "n_private_tests_scored": 15,
+          "raw_private_pass": true,
+          "cain42_rsi_private_pass": true,
+          "repairs_used": 0,
+          "msg_ids": [
+            "msg_011ChH5vWT88eeUjhLq4utsG"
+          ]
+        },
+        {
+          "question_id": "abc388_a",
+          "title": "?UPC",
+          "contest_date": "2025-01-11T00:00:00",
+          "difficulty": "easy",
+          "n_public_tests": 2,
+          "n_private_tests_scored": 15,
+          "raw_private_pass": true,
+          "cain42_rsi_private_pass": true,
+          "repairs_used": 0,
+          "msg_ids": [
+            "msg_011ChH5vpsPb67QrWWGPdvyN"
+          ]
+        },
+        {
+          "question_id": "abc389_b",
+          "title": "tcaF",
+          "contest_date": "2025-01-18T00:00:00",
+          "difficulty": "easy",
+          "n_public_tests": 2,
+          "n_private_tests_scored": 15,
+          "raw_private_pass": true,
+          "cain42_rsi_private_pass": true,
+          "repairs_used": 0,
+          "msg_ids": [
+            "msg_011ChH5w4PV37py9fvUNTD2C"
+          ]
+        },
+        {
+          "question_id": "abc389_a",
+          "title": "9x9",
+          "contest_date": "2025-01-18T00:00:00",
+          "difficulty": "easy",
+          "n_public_tests": 2,
+          "n_private_tests_scored": 15,
+          "raw_private_pass": true,
+          "cain42_rsi_private_pass": true,
+          "repairs_used": 0,
+          "msg_ids": [
+            "msg_011ChH5wKPPD1YR3xU69HAGf"
+          ]
+        },
+        {
+          "question_id": "abc390_a",
+          "title": "12435",
+          "contest_date": "2025-01-25T00:00:00",
+          "difficulty": "easy",
+          "n_public_tests": 4,
+          "n_private_tests_scored": 15,
+          "raw_private_pass": true,
+          "cain42_rsi_private_pass": true,
+          "repairs_used": 0,
+          "msg_ids": [
+            "msg_011ChH5wZLmo6fnnjoNnkgUv"
+          ]
+        },
+        {
+          "question_id": "abc390_b",
+          "title": "Geometric Sequence",
+          "contest_date": "2025-01-25T00:00:00",
+          "difficulty": "easy",
+          "n_public_tests": 3,
+          "n_private_tests_scored": 15,
+          "raw_private_pass": true,
+          "cain42_rsi_private_pass": true,
+          "repairs_used": 0,
+          "msg_ids": [
+            "msg_011ChH5wqnUyMTcGQQT9nbVr"
+          ]
+        },
+        {
+          "question_id": "abc387_c",
+          "title": "Snake Numbers",
+          "contest_date": "2025-01-04T00:00:00",
+          "difficulty": "medium",
+          "n_public_tests": 3,
+          "n_private_tests_scored": 15,
+          "raw_private_pass": false,
+          "cain42_rsi_private_pass": true,
+          "repairs_used": 1,
+          "msg_ids": [
+            "msg_011ChH5xMf6LFVPND7BdRPMZ",
+            "msg_011ChH5yKCnYmupZXwBgmrFK"
+          ]
+        },
+        {
+          "question_id": "abc388_d",
+          "title": "Coming of Age Celebration",
+          "contest_date": "2025-01-11T00:00:00",
+          "difficulty": "medium",
+          "n_public_tests": 3,
+          "n_private_tests_scored": 15,
+          "raw_private_pass": false,
+          "cain42_rsi_private_pass": false,
+          "repairs_used": 1,
+          "msg_ids": [
+            "msg_011ChH5z8shHqndZ8nvPmLNb",
+            "msg_011ChH61Azy7AWqmc6LWh9pt"
+          ]
+        },
+        {
+          "question_id": "abc388_c",
+          "title": "Various Kagamimochi",
+          "contest_date": "2025-01-11T00:00:00",
+          "difficulty": "medium",
+          "n_public_tests": 3,
+          "n_private_tests_scored": 15,
+          "raw_private_pass": false,
+          "cain42_rsi_private_pass": true,
+          "repairs_used": 1,
+          "msg_ids": [
+            "msg_011ChH62JsmiGzvDzfRfowL2",
+            "msg_011ChH63ASY8i8xpKuD4ZWsU"
+          ]
+        },
+        {
+          "question_id": "abc389_d",
+          "title": "Squares in Circle",
+          "contest_date": "2025-01-18T00:00:00",
+          "difficulty": "medium",
+          "n_public_tests": 3,
+          "n_private_tests_scored": 15,
+          "raw_private_pass": false,
+          "cain42_rsi_private_pass": false,
+          "repairs_used": 0,
+          "msg_ids": [
+            "msg_011ChH63NsAPuLaHkDjJPvC8"
+          ]
+        },
+        {
+          "question_id": "abc391_a",
+          "title": "Lucky Direction",
+          "contest_date": "2025-02-01T00:00:00",
+          "difficulty": "easy",
+          "n_public_tests": 2,
+          "n_private_tests_scored": 15,
+          "raw_private_pass": true,
+          "cain42_rsi_private_pass": true,
+          "repairs_used": 0,
+          "msg_ids": [
+            "msg_011ChH77UZgKjS91hQw9gb1T"
+          ]
+        },
+        {
+          "question_id": "abc390_d",
+          "title": "Stone XOR",
+          "contest_date": "2025-01-25T00:00:00",
+          "difficulty": "medium",
+          "n_public_tests": 3,
+          "n_private_tests_scored": 15,
+          "raw_private_pass": false,
+          "cain42_rsi_private_pass": false,
+          "repairs_used": 1,
+          "msg_ids": [
+            "msg_011ChH77qLLoPPCk56Mp2LDW",
+            "msg_011ChH791L9Aaepy5tpoYeU7"
+          ]
+        },
+        {
+          "question_id": "abc391_b",
+          "title": "Seek Grid",
+          "contest_date": "2025-02-01T00:00:00",
+          "difficulty": "easy",
+          "n_public_tests": 2,
+          "n_private_tests_scored": 15,
+          "raw_private_pass": true,
+          "cain42_rsi_private_pass": true,
+          "repairs_used": 0,
+          "msg_ids": [
+            "msg_011ChH79kk5CZ8TrQBfFKof6"
+          ]
+        },
+        {
+          "question_id": "abc390_c",
+          "title": "Paint to make a rectangle",
+          "contest_date": "2025-01-25T00:00:00",
+          "difficulty": "medium",
+          "n_public_tests": 3,
+          "n_private_tests_scored": 15,
+          "raw_private_pass": false,
+          "cain42_rsi_private_pass": false,
+          "repairs_used": 2,
+          "msg_ids": [
+            "msg_011ChH7A6qZRjPb8jxHyaySt",
+            "msg_011ChH7B9xcgiE4L38vkMjqX",
+            "msg_011ChH7BdUq7fUJXNmAZtXEc"
+          ]
+        },
+        {
+          "question_id": "abc392_a",
+          "title": "Shuffled Equation",
+          "contest_date": "2025-02-08T00:00:00",
+          "difficulty": "easy",
+          "n_public_tests": 2,
+          "n_private_tests_scored": 15,
+          "raw_private_pass": true,
+          "cain42_rsi_private_pass": true,
+          "repairs_used": 0,
+          "msg_ids": [
+            "msg_011ChH7CQje7BxB6gkSuXikp"
+          ]
+        },
+        {
+          "question_id": "abc391_d",
+          "title": "Gravity",
+          "contest_date": "2025-02-01T00:00:00",
+          "difficulty": "medium",
+          "n_public_tests": 2,
+          "n_private_tests_scored": 15,
+          "raw_private_pass": false,
+          "cain42_rsi_private_pass": false,
+          "repairs_used": 2,
+          "msg_ids": [
+            "msg_011ChH7CgVvqLDcGz84yXew6",
+            "msg_011ChH7E2AstD6KMPQ6ofGh7",
+            "msg_011ChH7EycNHbcb86wRNJpi5"
+          ]
+        },
+        {
+          "question_id": "abc392_b",
+          "title": "Who is Missing?",
+          "contest_date": "2025-02-08T00:00:00",
+          "difficulty": "easy",
+          "n_public_tests": 3,
+          "n_private_tests_scored": 15,
+          "raw_private_pass": true,
+          "cain42_rsi_private_pass": true,
+          "repairs_used": 0,
+          "msg_ids": [
+            "msg_011ChH7FjV6Wwzzoj1SDgkur"
+          ]
+        },
+        {
+          "question_id": "abc392_d",
+          "title": "Doubles",
+          "contest_date": "2025-02-08T00:00:00",
+          "difficulty": "medium",
+          "n_public_tests": 2,
+          "n_private_tests_scored": 15,
+          "raw_private_pass": false,
+          "cain42_rsi_private_pass": false,
+          "repairs_used": 0,
+          "msg_ids": [
+            "msg_011ChH7G4822VrKJbkdjDJ3L"
+          ]
+        },
+        {
+          "question_id": "abc393_a",
+          "title": "Poisonous Oyster",
+          "contest_date": "2025-02-15T00:00:00",
+          "difficulty": "easy",
+          "n_public_tests": 2,
+          "n_private_tests_scored": 15,
+          "raw_private_pass": true,
+          "cain42_rsi_private_pass": true,
+          "repairs_used": 0,
+          "msg_ids": [
+            "msg_011ChH7GfdwfvVHbq4rmjRFy"
+          ]
+        },
+        {
+          "question_id": "abc392_c",
+          "title": "Bib",
+          "contest_date": "2025-02-08T00:00:00",
+          "difficulty": "medium",
+          "n_public_tests": 2,
+          "n_private_tests_scored": 15,
+          "raw_private_pass": true,
+          "cain42_rsi_private_pass": true,
+          "repairs_used": 0,
+          "msg_ids": [
+            "msg_011ChH7Gwqm6fwRhkQRzLx5B"
+          ]
+        },
+        {
+          "question_id": "abc393_b",
+          "title": "A..B..C",
+          "contest_date": "2025-02-15T00:00:00",
+          "difficulty": "easy",
+          "n_public_tests": 3,
+          "n_private_tests_scored": 15,
+          "raw_private_pass": true,
+          "cain42_rsi_private_pass": true,
+          "repairs_used": 0,
+          "msg_ids": [
+            "msg_011ChH7HaNTU3mF8FjaWZhfV"
+          ]
+        },
+        {
+          "question_id": "abc394_c",
+          "title": "Debug",
+          "contest_date": "2025-02-22T00:00:00",
+          "difficulty": "medium",
+          "n_public_tests": 3,
+          "n_private_tests_scored": 15,
+          "raw_private_pass": true,
+          "cain42_rsi_private_pass": true,
+          "repairs_used": 0,
+          "msg_ids": [
+            "msg_011ChH7HvdrnZWXoR5K5DCUW"
+          ]
+        },
+        {
+          "question_id": "abc394_b",
+          "title": "cat",
+          "contest_date": "2025-02-22T00:00:00",
+          "difficulty": "easy",
+          "n_public_tests": 2,
+          "n_private_tests_scored": 15,
+          "raw_private_pass": true,
+          "cain42_rsi_private_pass": true,
+          "repairs_used": 0,
+          "msg_ids": [
+            "msg_011ChH7K5RjcPXwVKPLisyWt"
+          ]
+        },
+        {
+          "question_id": "abc394_d",
+          "title": "Colorful Bracket Sequence",
+          "contest_date": "2025-02-22T00:00:00",
+          "difficulty": "medium",
+          "n_public_tests": 3,
+          "n_private_tests_scored": 15,
+          "raw_private_pass": true,
+          "cain42_rsi_private_pass": true,
+          "repairs_used": 0,
+          "msg_ids": [
+            "msg_011ChH7KLBVXxnmUgX3N9auC"
+          ]
+        },
+        {
+          "question_id": "abc394_a",
+          "title": "22222",
+          "contest_date": "2025-02-22T00:00:00",
+          "difficulty": "easy",
+          "n_public_tests": 3,
+          "n_private_tests_scored": 15,
+          "raw_private_pass": true,
+          "cain42_rsi_private_pass": true,
+          "repairs_used": 0,
+          "msg_ids": [
+            "msg_011ChH7KkuHXMWeXUACfTV5u"
+          ]
+        },
+        {
+          "question_id": "abc395_c",
+          "title": "Shortest Duplicate Subarray",
+          "contest_date": "2025-03-01T00:00:00",
+          "difficulty": "medium",
+          "n_public_tests": 3,
+          "n_private_tests_scored": 15,
+          "raw_private_pass": true,
+          "cain42_rsi_private_pass": true,
+          "repairs_used": 0,
+          "msg_ids": [
+            "msg_011ChH7KyxrLs6HdzVK1beeK"
+          ]
+        },
+        {
+          "question_id": "abc395_b",
+          "title": "Make Target",
+          "contest_date": "2025-03-01T00:00:00",
+          "difficulty": "easy",
+          "n_public_tests": 4,
+          "n_private_tests_scored": 15,
+          "raw_private_pass": true,
+          "cain42_rsi_private_pass": true,
+          "repairs_used": 0,
+          "msg_ids": [
+            "msg_011ChH7LmNqP9zngt469KgGs"
+          ]
+        },
+        {
+          "question_id": "abc396_c",
+          "title": "Buy Balls",
+          "contest_date": "2025-03-08T00:00:00",
+          "difficulty": "medium",
+          "n_public_tests": 3,
+          "n_private_tests_scored": 15,
+          "raw_private_pass": false,
+          "cain42_rsi_private_pass": true,
+          "repairs_used": 1,
+          "msg_ids": [
+            "msg_011ChH7M6yYjgFewLHjAgGSm",
+            "msg_011ChH7NAVQowK4gu17K3zhr"
+          ]
+        },
+        {
+          "question_id": "abc395_a",
+          "title": "Strictly Increasing?",
+          "contest_date": "2025-03-01T00:00:00",
+          "difficulty": "easy",
+          "n_public_tests": 3,
+          "n_private_tests_scored": 15,
+          "raw_private_pass": true,
+          "cain42_rsi_private_pass": true,
+          "repairs_used": 0,
+          "msg_ids": [
+            "msg_011ChH7NuT4YRweyZBiiV1Bh"
+          ]
+        },
+        {
+          "question_id": "abc396_d",
+          "title": "Minimum XOR Path",
+          "contest_date": "2025-03-08T00:00:00",
+          "difficulty": "medium",
+          "n_public_tests": 3,
+          "n_private_tests_scored": 15,
+          "raw_private_pass": true,
+          "cain42_rsi_private_pass": true,
+          "repairs_used": 0,
+          "msg_ids": [
+            "msg_011ChH7PAhqozaA4WEUkPzp8"
+          ]
+        },
+        {
+          "question_id": "abc396_b",
+          "title": "Card Pile",
+          "contest_date": "2025-03-08T00:00:00",
+          "difficulty": "easy",
+          "n_public_tests": 2,
+          "n_private_tests_scored": 15,
+          "raw_private_pass": true,
+          "cain42_rsi_private_pass": true,
+          "repairs_used": 0,
+          "msg_ids": [
+            "msg_011ChH7QDxpQcMmieQ9J3YGn"
+          ]
+        },
+        {
+          "question_id": "abc397_c",
+          "title": "Variety Split Easy",
+          "contest_date": "2025-03-15T00:00:00",
+          "difficulty": "medium",
+          "n_public_tests": 2,
+          "n_private_tests_scored": 15,
+          "raw_private_pass": true,
+          "cain42_rsi_private_pass": true,
+          "repairs_used": 0,
+          "msg_ids": [
+            "msg_011ChH7QaizEbg2Gw6izFuTA"
+          ]
+        },
+        {
+          "question_id": "abc396_a",
+          "title": "Triple Four",
+          "contest_date": "2025-03-08T00:00:00",
+          "difficulty": "easy",
+          "n_public_tests": 5,
+          "n_private_tests_scored": 15,
+          "raw_private_pass": true,
+          "cain42_rsi_private_pass": true,
+          "repairs_used": 0,
+          "msg_ids": [
+            "msg_011ChH7QxHXr7jT8UrSqHdXU"
+          ]
+        },
+        {
+          "question_id": "abc397_b",
+          "title": "Ticket Gate Log",
+          "contest_date": "2025-03-15T00:00:00",
+          "difficulty": "medium",
+          "n_public_tests": 3,
+          "n_private_tests_scored": 15,
+          "raw_private_pass": false,
+          "cain42_rsi_private_pass": true,
+          "repairs_used": 1,
+          "msg_ids": [
+            "msg_011ChH7RFPfwCYEfxq9gu9th",
+            "msg_011ChH7SEmkht6ZPgGSDgYiz"
+          ]
+        },
+        {
+          "question_id": "abc397_a",
+          "title": "Thermometer",
+          "contest_date": "2025-03-15T00:00:00",
+          "difficulty": "easy",
+          "n_public_tests": 3,
+          "n_private_tests_scored": 15,
+          "raw_private_pass": true,
+          "cain42_rsi_private_pass": true,
+          "repairs_used": 0,
+          "msg_ids": [
+            "msg_011ChH7SWaWbduUXjueniU1u"
+          ]
+        },
+        {
+          "question_id": "abc398_b",
+          "title": "Full House 3",
+          "contest_date": "2025-03-22T00:00:00",
+          "difficulty": "medium",
+          "n_public_tests": 4,
+          "n_private_tests_scored": 15,
+          "raw_private_pass": false,
+          "cain42_rsi_private_pass": true,
+          "repairs_used": 1,
+          "msg_ids": [
+            "msg_011ChH7SoMpN3k5q39XwkXmD",
+            "msg_011ChH7SvGXv9KE4UDVVuFtu"
+          ]
+        },
+        {
+          "question_id": "abc398_a",
+          "title": "Doors in the Center",
+          "contest_date": "2025-03-22T00:00:00",
+          "difficulty": "easy",
+          "n_public_tests": 2,
+          "n_private_tests_scored": 15,
+          "raw_private_pass": true,
+          "cain42_rsi_private_pass": true,
+          "repairs_used": 0,
+          "msg_ids": [
+            "msg_011ChH7T7oq82UhbJkFfyBce"
+          ]
+        },
+        {
+          "question_id": "abc398_c",
+          "title": "Uniqueness",
+          "contest_date": "2025-03-22T00:00:00",
+          "difficulty": "medium",
+          "n_public_tests": 2,
+          "n_private_tests_scored": 15,
+          "raw_private_pass": true,
+          "cain42_rsi_private_pass": true,
+          "repairs_used": 0,
+          "msg_ids": [
+            "msg_011ChH7TS3h47a6i8eDdhCCm"
+          ]
+        }
+      ]
+    },
+    "openai_humaneval_frontier": {
+      "benchmark": "OpenAI HumanEval (Official MIT Python Suite, Frontier Haiku-4.5 + CAIN-42 MCPGate RSI)",
+      "source_url": "https://github.com/openai/human-eval",
+      "dataset_sha256": "b796127e635a67f93fb35c04f4cb03cf06f38c8072ee7cee8833d7bee06979ef",
+      "model": "claude-haiku-4-5-20251001",
+      "n_tasks": 164,
+      "raw_single_shot_passed": 141,
+      "raw_single_shot_pass_at_1": 0.8598,
+      "cain42_governed_passed": 138,
+      "cain42_governed_pass_at_1": 0.8415,
+      "cain42_ci_95": [
+        0.7778,
+        0.8895
+      ],
+      "comparison_cain_vs_raw": {
+        "test": "exact_mcnemar_arbitrary_precision",
+        "n": 164,
+        "rate_a": 0.8415,
+        "rate_b": 0.8598,
+        "gain": -0.0183,
+        "a_only": 1,
+        "b_only": 4,
+        "p_value": 0.375,
+        "log10_p": -0.426,
+        "p_display": "0.375000",
+        "underflowed_float64": false,
+        "effect_size": -0.0513,
+        "effect_size_type": "cohens_h",
+        "confidence_interval_diff": [
+          -0.0449,
+          0.0083
+        ]
+      },
+      "spent_usd": 0.280538,
+      "records": [
+        {
+          "task_id": "HumanEval/0",
+          "raw_pass": true,
+          "cain42_pass": true,
+          "repaired": false,
+          "msg_ids": [
+            "msg_011ChH6K9r2AiyhiLiPCHdPx"
+          ]
+        },
+        {
+          "task_id": "HumanEval/1",
+          "raw_pass": true,
+          "cain42_pass": true,
+          "repaired": false,
+          "msg_ids": [
+            "msg_011ChH6KJdrXfRQM9kChsNsV"
+          ]
+        },
+        {
+          "task_id": "HumanEval/2",
+          "raw_pass": true,
+          "cain42_pass": true,
+          "repaired": false,
+          "msg_ids": [
+            "msg_011ChH6KWmMdUS2mpX7HrHLJ"
+          ]
+        },
+        {
+          "task_id": "HumanEval/3",
+          "raw_pass": true,
+          "cain42_pass": true,
+          "repaired": false,
+          "msg_ids": [
+            "msg_011ChH6KcvChFfbqy8jwkyim"
+          ]
+        },
+        {
+          "task_id": "HumanEval/4",
+          "raw_pass": true,
+          "cain42_pass": true,
+          "repaired": false,
+          "msg_ids": [
+            "msg_011ChH6Kkv9guE5zghjvTCBA"
+          ]
+        },
+        {
+          "task_id": "HumanEval/5",
+          "raw_pass": true,
+          "cain42_pass": true,
+          "repaired": false,
+          "msg_ids": [
+            "msg_011ChH6Ku72cuJ687UmYjQNo"
+          ]
+        },
+        {
+          "task_id": "HumanEval/6",
+          "raw_pass": true,
+          "cain42_pass": true,
+          "repaired": false,
+          "msg_ids": [
+            "msg_011ChH6L3TpJtBY4wnw8qmrs"
+          ]
+        },
+        {
+          "task_id": "HumanEval/7",
+          "raw_pass": true,
+          "cain42_pass": true,
+          "repaired": false,
+          "msg_ids": [
+            "msg_011ChH6LDekKAU38ZPJkcR8t"
+          ]
+        },
+        {
+          "task_id": "HumanEval/8",
+          "raw_pass": true,
+          "cain42_pass": true,
+          "repaired": false,
+          "msg_ids": [
+            "msg_011ChH6LLeBkRpw7kVPAUDw6"
+          ]
+        },
+        {
+          "task_id": "HumanEval/9",
+          "raw_pass": true,
+          "cain42_pass": true,
+          "repaired": false,
+          "msg_ids": [
+            "msg_011ChH6LUbQxDqFFpBndhmrk"
+          ]
+        },
+        {
+          "task_id": "HumanEval/10",
+          "raw_pass": true,
+          "cain42_pass": true,
+          "repaired": false,
+          "msg_ids": [
+            "msg_011ChH6LcoXxa736EKuLwXZb"
+          ]
+        },
+        {
+          "task_id": "HumanEval/11",
+          "raw_pass": true,
+          "cain42_pass": true,
+          "repaired": false,
+          "msg_ids": [
+            "msg_011ChH6LofdgKjLwuDctRA2J"
+          ]
+        },
+        {
+          "task_id": "HumanEval/12",
+          "raw_pass": true,
+          "cain42_pass": true,
+          "repaired": false,
+          "msg_ids": [
+            "msg_011ChH6LvHkYd5MKRHN8T1dY"
+          ]
+        },
+        {
+          "task_id": "HumanEval/13",
+          "raw_pass": true,
+          "cain42_pass": true,
+          "repaired": false,
+          "msg_ids": [
+            "msg_011ChH6M3ZJbfw3dvmgaHG5z"
+          ]
+        },
+        {
+          "task_id": "HumanEval/14",
+          "raw_pass": true,
+          "cain42_pass": true,
+          "repaired": false,
+          "msg_ids": [
+            "msg_011ChH6M9gQoYmS6JZMLtJZa"
+          ]
+        },
+        {
+          "task_id": "HumanEval/15",
+          "raw_pass": true,
+          "cain42_pass": true,
+          "repaired": false,
+          "msg_ids": [
+            "msg_011ChH6MFea6FP2XChYxZZPw"
+          ]
+        },
+        {
+          "task_id": "HumanEval/16",
+          "raw_pass": true,
+          "cain42_pass": true,
+          "repaired": false,
+          "msg_ids": [
+            "msg_011ChH6MMv75fxAMQF3CzQnf"
+          ]
+        },
+        {
+          "task_id": "HumanEval/17",
+          "raw_pass": true,
+          "cain42_pass": true,
+          "repaired": false,
+          "msg_ids": [
+            "msg_011ChH6MTdeV22ZGzRMPKJ5q"
+          ]
+        },
+        {
+          "task_id": "HumanEval/18",
+          "raw_pass": true,
+          "cain42_pass": true,
+          "repaired": false,
+          "msg_ids": [
+            "msg_011ChH6Mdnr42gFi3ssTnw4u"
+          ]
+        },
+        {
+          "task_id": "HumanEval/19",
+          "raw_pass": true,
+          "cain42_pass": true,
+          "repaired": false,
+          "msg_ids": [
+            "msg_011ChH6MnG5pocRYd2cjX7wr"
+          ]
+        },
+        {
+          "task_id": "HumanEval/20",
+          "raw_pass": true,
+          "cain42_pass": true,
+          "repaired": false,
+          "msg_ids": [
+            "msg_011ChH6MzDf9G6eFWF2cwyVw"
+          ]
+        },
+        {
+          "task_id": "HumanEval/21",
+          "raw_pass": true,
+          "cain42_pass": true,
+          "repaired": false,
+          "msg_ids": [
+            "msg_011ChH6NBrQGZh4j5gP5i4nF"
+          ]
+        },
+        {
+          "task_id": "HumanEval/22",
+          "raw_pass": true,
+          "cain42_pass": true,
+          "repaired": false,
+          "msg_ids": [
+            "msg_011ChH6NLX3NhH9pNyCd3sDT"
+          ]
+        },
+        {
+          "task_id": "HumanEval/23",
+          "raw_pass": true,
+          "cain42_pass": true,
+          "repaired": false,
+          "msg_ids": [
+            "msg_011ChH6NTDNRGV3Fx2ntNm7p"
+          ]
+        },
+        {
+          "task_id": "HumanEval/24",
+          "raw_pass": true,
+          "cain42_pass": true,
+          "repaired": false,
+          "msg_ids": [
+            "msg_011ChH6NXy81h9rjngHzYQjk"
+          ]
+        },
+        {
+          "task_id": "HumanEval/25",
+          "raw_pass": true,
+          "cain42_pass": true,
+          "repaired": false,
+          "msg_ids": [
+            "msg_011ChH6NeKNivc8Bw9an6JpP"
+          ]
+        },
+        {
+          "task_id": "HumanEval/26",
+          "raw_pass": true,
+          "cain42_pass": true,
+          "repaired": false,
+          "msg_ids": [
+            "msg_011ChH6NoznbpKvDr1tJsmBe"
+          ]
+        },
+        {
+          "task_id": "HumanEval/27",
+          "raw_pass": true,
+          "cain42_pass": true,
+          "repaired": false,
+          "msg_ids": [
+            "msg_011ChH6NxP4w5kke6nSCxGZa"
+          ]
+        },
+        {
+          "task_id": "HumanEval/28",
+          "raw_pass": true,
+          "cain42_pass": true,
+          "repaired": false,
+          "msg_ids": [
+            "msg_011ChH6P5wEbhQ6skg2B3CPR"
+          ]
+        },
+        {
+          "task_id": "HumanEval/29",
+          "raw_pass": true,
+          "cain42_pass": true,
+          "repaired": false,
+          "msg_ids": [
+            "msg_011ChH6PBSdGGitVoL4Teg3B"
+          ]
+        },
+        {
+          "task_id": "HumanEval/30",
+          "raw_pass": true,
+          "cain42_pass": true,
+          "repaired": false,
+          "msg_ids": [
+            "msg_011ChH6PJFeXy43rRPCqykj7"
+          ]
+        },
+        {
+          "task_id": "HumanEval/31",
+          "raw_pass": true,
+          "cain42_pass": true,
+          "repaired": false,
+          "msg_ids": [
+            "msg_011ChH6PRQX1kP9oAF7CYoNi"
+          ]
+        },
+        {
+          "task_id": "HumanEval/32",
+          "raw_pass": false,
+          "cain42_pass": false,
+          "repaired": true,
+          "msg_ids": [
+            "msg_011ChH6PaDauSTLhDJNiUTsQ",
+            "msg_011ChH6Pny3zbQe2BpuxirhT"
+          ]
+        },
+        {
+          "task_id": "HumanEval/33",
+          "raw_pass": true,
+          "cain42_pass": true,
+          "repaired": false,
+          "msg_ids": [
+            "msg_011ChH6Q145UxtGF5VBSjS1C"
+          ]
+        },
+        {
+          "task_id": "HumanEval/34",
+          "raw_pass": true,
+          "cain42_pass": true,
+          "repaired": false,
+          "msg_ids": [
+            "msg_011ChH6QCyg4s2y1o94MwpSK"
+          ]
+        },
+        {
+          "task_id": "HumanEval/35",
+          "raw_pass": true,
+          "cain42_pass": true,
+          "repaired": false,
+          "msg_ids": [
+            "msg_011ChH6QJczrWu6jxAEHxsUj"
+          ]
+        },
+        {
+          "task_id": "HumanEval/36",
+          "raw_pass": true,
+          "cain42_pass": true,
+          "repaired": false,
+          "msg_ids": [
+            "msg_011ChH6QQN3FXnwTNnXAMhnq"
+          ]
+        },
+        {
+          "task_id": "HumanEval/37",
+          "raw_pass": true,
+          "cain42_pass": true,
+          "repaired": false,
+          "msg_ids": [
+            "msg_011ChH6QXpFxSsUyfNeZLnQV"
+          ]
+        },
+        {
+          "task_id": "HumanEval/38",
+          "raw_pass": true,
+          "cain42_pass": true,
+          "repaired": false,
+          "msg_ids": [
+            "msg_011ChH6QhqFfzei5WzqQtCXV"
+          ]
+        },
+        {
+          "task_id": "HumanEval/39",
+          "raw_pass": true,
+          "cain42_pass": true,
+          "repaired": false,
+          "msg_ids": [
+            "msg_011ChH6QuSzwy6xDfQe6cBon"
+          ]
+        },
+        {
+          "task_id": "HumanEval/40",
+          "raw_pass": true,
+          "cain42_pass": true,
+          "repaired": false,
+          "msg_ids": [
+            "msg_011ChH6R5qqbNUX1D89a8mYX"
+          ]
+        },
+        {
+          "task_id": "HumanEval/41",
+          "raw_pass": true,
+          "cain42_pass": true,
+          "repaired": false,
+          "msg_ids": [
+            "msg_011ChH6RGBSfGGkJvnSmpjPC"
+          ]
+        },
+        {
+          "task_id": "HumanEval/42",
+          "raw_pass": true,
+          "cain42_pass": true,
+          "repaired": false,
+          "msg_ids": [
+            "msg_011ChH6RQU1Jt6mLDCZfrdKj"
+          ]
+        },
+        {
+          "task_id": "HumanEval/43",
+          "raw_pass": true,
+          "cain42_pass": true,
+          "repaired": false,
+          "msg_ids": [
+            "msg_011ChH6RXQyQBZskXpCG4Ssj"
+          ]
+        },
+        {
+          "task_id": "HumanEval/44",
+          "raw_pass": true,
+          "cain42_pass": true,
+          "repaired": false,
+          "msg_ids": [
+            "msg_011ChH6Rgsk5tSXYVQHSsSfW"
+          ]
+        },
+        {
+          "task_id": "HumanEval/45",
+          "raw_pass": true,
+          "cain42_pass": true,
+          "repaired": false,
+          "msg_ids": [
+            "msg_011ChH6RpgJQ1ZVkgYqwpVmY"
+          ]
+        },
+        {
+          "task_id": "HumanEval/46",
+          "raw_pass": true,
+          "cain42_pass": true,
+          "repaired": false,
+          "msg_ids": [
+            "msg_011ChH6RuqMYU9NNfkoYc7ja"
+          ]
+        },
+        {
+          "task_id": "HumanEval/47",
+          "raw_pass": true,
+          "cain42_pass": false,
+          "repaired": true,
+          "msg_ids": [
+            "msg_011ChH6S8hkdwd88kS156fqD",
+            "msg_011ChH6SG23BxV3hKhwmuRzD"
+          ]
+        },
+        {
+          "task_id": "HumanEval/48",
+          "raw_pass": true,
+          "cain42_pass": true,
+          "repaired": false,
+          "msg_ids": [
+            "msg_011ChH6SY8em9nQGCj3Khrw6"
+          ]
+        },
+        {
+          "task_id": "HumanEval/49",
+          "raw_pass": true,
+          "cain42_pass": true,
+          "repaired": false,
+          "msg_ids": [
+            "msg_011ChH6SdztSeGe1vScZCg1t"
+          ]
+        },
+        {
+          "task_id": "HumanEval/50",
+          "raw_pass": true,
+          "cain42_pass": true,
+          "repaired": false,
+          "msg_ids": [
+            "msg_011ChH6SkzZruN9c2E9UHsK2"
+          ]
+        },
+        {
+          "task_id": "HumanEval/51",
+          "raw_pass": true,
+          "cain42_pass": true,
+          "repaired": true,
+          "msg_ids": [
+            "msg_011ChH6StCuJHTtrS5Y95uRZ",
+            "msg_011ChH6T2t3nph3XQanc93F5"
+          ]
+        },
+        {
+          "task_id": "HumanEval/52",
+          "raw_pass": true,
+          "cain42_pass": true,
+          "repaired": false,
+          "msg_ids": [
+            "msg_011ChH6TGScTKSYuKsjcUQRU"
+          ]
+        },
+        {
+          "task_id": "HumanEval/53",
+          "raw_pass": true,
+          "cain42_pass": true,
+          "repaired": false,
+          "msg_ids": [
+            "msg_011ChH6TNieNUETXUhhnQJCF"
+          ]
+        },
+        {
+          "task_id": "HumanEval/54",
+          "raw_pass": true,
+          "cain42_pass": true,
+          "repaired": false,
+          "msg_ids": [
+            "msg_011ChH6TTpyoYaqvBCUSnXoH"
+          ]
+        },
+        {
+          "task_id": "HumanEval/55",
+          "raw_pass": true,
+          "cain42_pass": true,
+          "repaired": false,
+          "msg_ids": [
+            "msg_011ChH6Td2NaanLrX8oKGB1p"
+          ]
+        },
+        {
+          "task_id": "HumanEval/56",
+          "raw_pass": true,
+          "cain42_pass": true,
+          "repaired": false,
+          "msg_ids": [
+            "msg_011ChH6Tjou8xJ9THVWBrSL3"
+          ]
+        },
+        {
+          "task_id": "HumanEval/57",
+          "raw_pass": true,
+          "cain42_pass": true,
+          "repaired": false,
+          "msg_ids": [
+            "msg_011ChH6TsuKpRgidyFMu1vsR"
+          ]
+        },
+        {
+          "task_id": "HumanEval/58",
+          "raw_pass": true,
+          "cain42_pass": true,
+          "repaired": false,
+          "msg_ids": [
+            "msg_011ChH6U1Ujw8GNG8NENF4r2"
+          ]
+        },
+        {
+          "task_id": "HumanEval/59",
+          "raw_pass": true,
+          "cain42_pass": true,
+          "repaired": false,
+          "msg_ids": [
+            "msg_011ChH6U8pzodi8FSvGZ6H8q"
+          ]
+        },
+        {
+          "task_id": "HumanEval/60",
+          "raw_pass": true,
+          "cain42_pass": true,
+          "repaired": false,
+          "msg_ids": [
+            "msg_011ChH6UJBpCUugoMAnJomMV"
+          ]
+        },
+        {
+          "task_id": "HumanEval/61",
+          "raw_pass": true,
+          "cain42_pass": true,
+          "repaired": false,
+          "msg_ids": [
+            "msg_011ChH6UR63uzhtu9r56jLTp"
+          ]
+        },
+        {
+          "task_id": "HumanEval/62",
+          "raw_pass": true,
+          "cain42_pass": true,
+          "repaired": false,
+          "msg_ids": [
+            "msg_011ChH6UYhSvQXdWKgkBEgvA"
+          ]
+        },
+        {
+          "task_id": "HumanEval/63",
+          "raw_pass": true,
+          "cain42_pass": true,
+          "repaired": false,
+          "msg_ids": [
+            "msg_011ChH6Ug9uvE8Et7aSma4nM"
+          ]
+        },
+        {
+          "task_id": "HumanEval/64",
+          "raw_pass": true,
+          "cain42_pass": true,
+          "repaired": false,
+          "msg_ids": [
+            "msg_011ChH6Us2G7DjPonHFpM1Zp"
+          ]
+        },
+        {
+          "task_id": "HumanEval/65",
+          "raw_pass": false,
+          "cain42_pass": false,
+          "repaired": true,
+          "msg_ids": [
+            "msg_011ChH6V2ig43kR8A74LivTe",
+            "msg_011ChH6VD71DKihQao26Z55K"
+          ]
+        },
+        {
+          "task_id": "HumanEval/66",
+          "raw_pass": true,
+          "cain42_pass": true,
+          "repaired": false,
+          "msg_ids": [
+            "msg_011ChH6VRB3JFTMRqbBnsWzv"
+          ]
+        },
+        {
+          "task_id": "HumanEval/67",
+          "raw_pass": true,
+          "cain42_pass": true,
+          "repaired": false,
+          "msg_ids": [
+            "msg_011ChH6VYeFZkUnF6uwCJvfZ"
+          ]
+        },
+        {
+          "task_id": "HumanEval/68",
+          "raw_pass": true,
+          "cain42_pass": true,
+          "repaired": false,
+          "msg_ids": [
+            "msg_011ChH6VmWAbDp3DHWYrTjBv"
+          ]
+        },
+        {
+          "task_id": "HumanEval/69",
+          "raw_pass": true,
+          "cain42_pass": true,
+          "repaired": false,
+          "msg_ids": [
+            "msg_011ChH6Vwp2LkhLF1m6fTEob"
+          ]
+        },
+        {
+          "task_id": "HumanEval/70",
+          "raw_pass": true,
+          "cain42_pass": true,
+          "repaired": false,
+          "msg_ids": [
+            "msg_011ChH6W7yiXakDnkz7ChXVo"
+          ]
+        },
+        {
+          "task_id": "HumanEval/71",
+          "raw_pass": true,
+          "cain42_pass": true,
+          "repaired": false,
+          "msg_ids": [
+            "msg_011ChH6WHjqVe7E3fgAAEgSL"
+          ]
+        },
+        {
+          "task_id": "HumanEval/72",
+          "raw_pass": true,
+          "cain42_pass": true,
+          "repaired": false,
+          "msg_ids": [
+            "msg_011ChH6WTtH1MEZ1kCisRzqz"
+          ]
+        },
+        {
+          "task_id": "HumanEval/73",
+          "raw_pass": true,
+          "cain42_pass": true,
+          "repaired": false,
+          "msg_ids": [
+            "msg_011ChH6WeyH6Lqos8LPHGhJu"
+          ]
+        },
+        {
+          "task_id": "HumanEval/74",
+          "raw_pass": true,
+          "cain42_pass": true,
+          "repaired": false,
+          "msg_ids": [
+            "msg_011ChH6WpwZVYZmPodderDLz"
+          ]
+        },
+        {
+          "task_id": "HumanEval/75",
+          "raw_pass": true,
+          "cain42_pass": true,
+          "repaired": false,
+          "msg_ids": [
+            "msg_011ChH6X3KC4MqMLsxzuNWQX"
+          ]
+        },
+        {
+          "task_id": "HumanEval/76",
+          "raw_pass": true,
+          "cain42_pass": true,
+          "repaired": false,
+          "msg_ids": [
+            "msg_011ChH6XC9Gn93hJM1eUuRb5"
+          ]
+        },
+        {
+          "task_id": "HumanEval/77",
+          "raw_pass": false,
+          "cain42_pass": false,
+          "repaired": false,
+          "msg_ids": [
+            "msg_011ChH6XNbZrmkzPkyTym9kr"
+          ]
+        },
+        {
+          "task_id": "HumanEval/78",
+          "raw_pass": false,
+          "cain42_pass": false,
+          "repaired": true,
+          "msg_ids": [
+            "msg_011ChH6XYJDuWHBvCodU9Zog",
+            "msg_011ChH6XjsF485SdPs6gAjKv"
+          ]
+        },
+        {
+          "task_id": "HumanEval/79",
+          "raw_pass": true,
+          "cain42_pass": true,
+          "repaired": false,
+          "msg_ids": [
+            "msg_011ChH6XxDdjMp1fyGt6cGVS"
+          ]
+        },
+        {
+          "task_id": "HumanEval/80",
+          "raw_pass": true,
+          "cain42_pass": true,
+          "repaired": false,
+          "msg_ids": [
+            "msg_011ChH6Y6i7TLVC5xX5Hr6kR"
+          ]
+        },
+        {
+          "task_id": "HumanEval/81",
+          "raw_pass": false,
+          "cain42_pass": false,
+          "repaired": true,
+          "msg_ids": [
+            "msg_011ChH6YGF6rFJDbrvzyP9Lu",
+            "msg_011ChH6YThvrCsHPXYRfsD1D"
+          ]
+        },
+        {
+          "task_id": "HumanEval/82",
+          "raw_pass": true,
+          "cain42_pass": true,
+          "repaired": false,
+          "msg_ids": [
+            "msg_011ChH6YfaoVWDvopXfCuAtp"
+          ]
+        },
+        {
+          "task_id": "HumanEval/83",
+          "raw_pass": true,
+          "cain42_pass": true,
+          "repaired": false,
+          "msg_ids": [
+            "msg_011ChH6YpaHbdLS7vjM51exx"
+          ]
+        },
+        {
+          "task_id": "HumanEval/84",
+          "raw_pass": true,
+          "cain42_pass": true,
+          "repaired": false,
+          "msg_ids": [
+            "msg_011ChH6Z4gMoGye6vCA7zPd9"
+          ]
+        },
+        {
+          "task_id": "HumanEval/85",
+          "raw_pass": true,
+          "cain42_pass": true,
+          "repaired": false,
+          "msg_ids": [
+            "msg_011ChH6ZEArnHWXAtzALtcFr"
+          ]
+        },
+        {
+          "task_id": "HumanEval/86",
+          "raw_pass": true,
+          "cain42_pass": true,
+          "repaired": false,
+          "msg_ids": [
+            "msg_011ChH6ZLnyr1vMxtFPRCVLC"
+          ]
+        },
+        {
+          "task_id": "HumanEval/87",
+          "raw_pass": false,
+          "cain42_pass": false,
+          "repaired": true,
+          "msg_ids": [
+            "msg_011ChH6ZVYav2wPWUSys8aYB",
+            "msg_011ChH6ZhHmFqFoWpTRZswFw"
+          ]
+        },
+        {
+          "task_id": "HumanEval/88",
+          "raw_pass": true,
+          "cain42_pass": true,
+          "repaired": false,
+          "msg_ids": [
+            "msg_011ChH6ZuG6KfTGQuD1YNKr2"
+          ]
+        },
+        {
+          "task_id": "HumanEval/89",
+          "raw_pass": true,
+          "cain42_pass": true,
+          "repaired": false,
+          "msg_ids": [
+            "msg_011ChH6a6ifpXGk6TxtSdCBg"
+          ]
+        },
+        {
+          "task_id": "HumanEval/90",
+          "raw_pass": true,
+          "cain42_pass": true,
+          "repaired": false,
+          "msg_ids": [
+            "msg_011ChH6aKFydjdWzQYodgVB7"
+          ]
+        },
+        {
+          "task_id": "HumanEval/91",
+          "raw_pass": true,
+          "cain42_pass": true,
+          "repaired": false,
+          "msg_ids": [
+            "msg_011ChH6aU2a6NYW4n7ZHaE4v"
+          ]
+        },
+        {
+          "task_id": "HumanEval/92",
+          "raw_pass": true,
+          "cain42_pass": true,
+          "repaired": false,
+          "msg_ids": [
+            "msg_011ChH6acfErx7yRmWmdqQoF"
+          ]
+        },
+        {
+          "task_id": "HumanEval/93",
+          "raw_pass": false,
+          "cain42_pass": false,
+          "repaired": true,
+          "msg_ids": [
+            "msg_011ChH6ao4KTfsXByAkyzeea",
+            "msg_011ChH6b2JXs8gpBTdRowkqa"
+          ]
+        },
+        {
+          "task_id": "HumanEval/94",
+          "raw_pass": false,
+          "cain42_pass": false,
+          "repaired": true,
+          "msg_ids": [
+            "msg_011ChH6bGYYCgGKptM4QxvhD",
+            "msg_011ChH6bU4bHDEurqyTs3WKV"
+          ]
+        },
+        {
+          "task_id": "HumanEval/95",
+          "raw_pass": true,
+          "cain42_pass": true,
+          "repaired": false,
+          "msg_ids": [
+            "msg_011ChH6bfuV2bKPSgcRenJr1"
+          ]
+        },
+        {
+          "task_id": "HumanEval/96",
+          "raw_pass": true,
+          "cain42_pass": true,
+          "repaired": false,
+          "msg_ids": [
+            "msg_011ChH6bt6wzwEwp9ZTRM5yN"
+          ]
+        },
+        {
+          "task_id": "HumanEval/97",
+          "raw_pass": true,
+          "cain42_pass": true,
+          "repaired": false,
+          "msg_ids": [
+            "msg_011ChH6c6AywmPKtmkPkh7zt"
+          ]
+        },
+        {
+          "task_id": "HumanEval/98",
+          "raw_pass": true,
+          "cain42_pass": true,
+          "repaired": false,
+          "msg_ids": [
+            "msg_011ChH6cDiQqap9sdkEsuarJ"
+          ]
+        },
+        {
+          "task_id": "HumanEval/99",
+          "raw_pass": true,
+          "cain42_pass": true,
+          "repaired": false,
+          "msg_ids": [
+            "msg_011ChH6cMGaWbsJhpm8681zs"
+          ]
+        },
+        {
+          "task_id": "HumanEval/100",
+          "raw_pass": true,
+          "cain42_pass": true,
+          "repaired": false,
+          "msg_ids": [
+            "msg_011ChH6cWWhsi4ncgh8TbC24"
+          ]
+        },
+        {
+          "task_id": "HumanEval/101",
+          "raw_pass": true,
+          "cain42_pass": true,
+          "repaired": false,
+          "msg_ids": [
+            "msg_011ChH6cfyigJWa7RXeRF5N2"
+          ]
+        },
+        {
+          "task_id": "HumanEval/102",
+          "raw_pass": true,
+          "cain42_pass": true,
+          "repaired": false,
+          "msg_ids": [
+            "msg_011ChH6couTh5UVK7Ryw4UrY"
+          ]
+        },
+        {
+          "task_id": "HumanEval/103",
+          "raw_pass": true,
+          "cain42_pass": true,
+          "repaired": false,
+          "msg_ids": [
+            "msg_011ChH6cy77MD5GwES1VrQRk"
+          ]
+        },
+        {
+          "task_id": "HumanEval/104",
+          "raw_pass": true,
+          "cain42_pass": true,
+          "repaired": false,
+          "msg_ids": [
+            "msg_011ChH6d83d9ZdtQguJkco9M"
+          ]
+        },
+        {
+          "task_id": "HumanEval/105",
+          "raw_pass": false,
+          "cain42_pass": false,
+          "repaired": true,
+          "msg_ids": [
+            "msg_011ChH6dGuvb74TncWLn4qw1",
+            "msg_011ChH6dUpXoQTPggwS2YBBc"
+          ]
+        },
+        {
+          "task_id": "HumanEval/106",
+          "raw_pass": true,
+          "cain42_pass": true,
+          "repaired": false,
+          "msg_ids": [
+            "msg_011ChH6dgmsQxKNdG7Bu3y3b"
+          ]
+        },
+        {
+          "task_id": "HumanEval/107",
+          "raw_pass": true,
+          "cain42_pass": true,
+          "repaired": false,
+          "msg_ids": [
+            "msg_011ChH6dsRq623CZT9aeWZeB"
+          ]
+        },
+        {
+          "task_id": "HumanEval/108",
+          "raw_pass": true,
+          "cain42_pass": false,
+          "repaired": true,
+          "msg_ids": [
+            "msg_011ChH6e6CHXzfrhU3xJfgUw",
+            "msg_011ChH6eHZPvDHNhcchtHJZN"
+          ]
+        },
+        {
+          "task_id": "HumanEval/109",
+          "raw_pass": false,
+          "cain42_pass": false,
+          "repaired": true,
+          "msg_ids": [
+            "msg_011ChH6eYJuXFbmhqLDgnJX4",
+            "msg_011ChH6ejqhdz8Fguk6Ygbyc"
+          ]
+        },
+        {
+          "task_id": "HumanEval/110",
+          "raw_pass": false,
+          "cain42_pass": true,
+          "repaired": true,
+          "msg_ids": [
+            "msg_011ChH6f1YWXfNa9XUjSo21n",
+            "msg_011ChH6fDc3JV12SAD5SiZvM"
+          ]
+        },
+        {
+          "task_id": "HumanEval/111",
+          "raw_pass": true,
+          "cain42_pass": true,
+          "repaired": false,
+          "msg_ids": [
+            "msg_011ChH6fRKkTv9NEuKHJvFZh"
+          ]
+        },
+        {
+          "task_id": "HumanEval/112",
+          "raw_pass": true,
+          "cain42_pass": true,
+          "repaired": false,
+          "msg_ids": [
+            "msg_011ChH6fcRjMubNn2W4GYeB7"
+          ]
+        },
+        {
+          "task_id": "HumanEval/113",
+          "raw_pass": true,
+          "cain42_pass": false,
+          "repaired": true,
+          "msg_ids": [
+            "msg_011ChH6fo4wZis1a8bz4RgHT",
+            "msg_011ChH6fzcy9Mx7wntCMRRcP"
+          ]
+        },
+        {
+          "task_id": "HumanEval/114",
+          "raw_pass": true,
+          "cain42_pass": true,
+          "repaired": false,
+          "msg_ids": [
+            "msg_011ChH6gGPFrKdTkhkRUAsbq"
+          ]
+        },
+        {
+          "task_id": "HumanEval/115",
+          "raw_pass": false,
+          "cain42_pass": false,
+          "repaired": true,
+          "msg_ids": [
+            "msg_011ChH6gQG2Aj1NYeUY39WXg",
+            "msg_011ChH6gbpZQVmXrxk7MCsp3"
+          ]
+        },
+        {
+          "task_id": "HumanEval/116",
+          "raw_pass": true,
+          "cain42_pass": false,
+          "repaired": true,
+          "msg_ids": [
+            "msg_011ChH6gpLs9zuTQdqUF5U4p",
+            "msg_011ChH6gyASafXHg45QFmeL3"
+          ]
+        },
+        {
+          "task_id": "HumanEval/117",
+          "raw_pass": true,
+          "cain42_pass": true,
+          "repaired": false,
+          "msg_ids": [
+            "msg_011ChH6hJdTzgmQ3nesUzMGQ"
+          ]
+        },
+        {
+          "task_id": "HumanEval/118",
+          "raw_pass": true,
+          "cain42_pass": true,
+          "repaired": false,
+          "msg_ids": [
+            "msg_011ChH6hWJT1xtfvVGqqkSHT"
+          ]
+        },
+        {
+          "task_id": "HumanEval/119",
+          "raw_pass": true,
+          "cain42_pass": true,
+          "repaired": false,
+          "msg_ids": [
+            "msg_011ChH6hi1tdzVwjo5E8enG2"
+          ]
+        },
+        {
+          "task_id": "HumanEval/120",
+          "raw_pass": true,
+          "cain42_pass": true,
+          "repaired": false,
+          "msg_ids": [
+            "msg_011ChH6hvUk9rK9K5uj1bX8T"
+          ]
+        },
+        {
+          "task_id": "HumanEval/121",
+          "raw_pass": true,
+          "cain42_pass": true,
+          "repaired": false,
+          "msg_ids": [
+            "msg_011ChH6i6Zih8oEWd3KNMaCG"
+          ]
+        },
+        {
+          "task_id": "HumanEval/122",
+          "raw_pass": true,
+          "cain42_pass": true,
+          "repaired": false,
+          "msg_ids": [
+            "msg_011ChH6iEXw3Gx52apB6XGfq"
+          ]
+        },
+        {
+          "task_id": "HumanEval/123",
+          "raw_pass": true,
+          "cain42_pass": true,
+          "repaired": false,
+          "msg_ids": [
+            "msg_011ChH6iNySvPiruDnLwk7zv"
+          ]
+        },
+        {
+          "task_id": "HumanEval/124",
+          "raw_pass": false,
+          "cain42_pass": false,
+          "repaired": true,
+          "msg_ids": [
+            "msg_011ChH6icDB9eSHsNaGA6DUv",
+            "msg_011ChH6iq3Lg7LJ2fQnYs2rJ"
+          ]
+        },
+        {
+          "task_id": "HumanEval/125",
+          "raw_pass": true,
+          "cain42_pass": true,
+          "repaired": false,
+          "msg_ids": [
+            "msg_011ChH6j3DaUmQ8hq8vW9Cv7"
+          ]
+        },
+        {
+          "task_id": "HumanEval/126",
+          "raw_pass": true,
+          "cain42_pass": true,
+          "repaired": false,
+          "msg_ids": [
+            "msg_011ChH6jE1ikafUKa3W5F8oV"
+          ]
+        },
+        {
+          "task_id": "HumanEval/127",
+          "raw_pass": false,
+          "cain42_pass": false,
+          "repaired": true,
+          "msg_ids": [
+            "msg_011ChH6jTFCmgsqviLjwwUX2",
+            "msg_011ChH6jf2roQZLQXJovMnXr"
+          ]
+        },
+        {
+          "task_id": "HumanEval/128",
+          "raw_pass": true,
+          "cain42_pass": true,
+          "repaired": true,
+          "msg_ids": [
+            "msg_011ChH6js1CdcVKKYwYxpNCo",
+            "msg_011ChH6k2Tij62M5jJkR5YqD"
+          ]
+        },
+        {
+          "task_id": "HumanEval/129",
+          "raw_pass": false,
+          "cain42_pass": false,
+          "repaired": true,
+          "msg_ids": [
+            "msg_011ChH6kCrnaQkfwq5cAhRui",
+            "msg_011ChH6kRVJt65wYtgCobVti"
+          ]
+        },
+        {
+          "task_id": "HumanEval/130",
+          "raw_pass": false,
+          "cain42_pass": false,
+          "repaired": true,
+          "msg_ids": [
+            "msg_011ChH6kdWcYmn6auJ484NxC",
+            "msg_011ChH6kqwyc8jaMyWt5mXco"
+          ]
+        },
+        {
+          "task_id": "HumanEval/131",
+          "raw_pass": true,
+          "cain42_pass": true,
+          "repaired": false,
+          "msg_ids": [
+            "msg_011ChH6m62JFDTVAY5yLh3tU"
+          ]
+        },
+        {
+          "task_id": "HumanEval/132",
+          "raw_pass": false,
+          "cain42_pass": false,
+          "repaired": false,
+          "msg_ids": [
+            "msg_011ChH6mDWGPcPkQtzp4g145"
+          ]
+        },
+        {
+          "task_id": "HumanEval/133",
+          "raw_pass": true,
+          "cain42_pass": true,
+          "repaired": false,
+          "msg_ids": [
+            "msg_011ChH6mQaXELWnHc9jvH4PA"
+          ]
+        },
+        {
+          "task_id": "HumanEval/134",
+          "raw_pass": true,
+          "cain42_pass": true,
+          "repaired": false,
+          "msg_ids": [
+            "msg_011ChH6mZ4FZKKs3DQErkPup"
+          ]
+        },
+        {
+          "task_id": "HumanEval/135",
+          "raw_pass": true,
+          "cain42_pass": true,
+          "repaired": false,
+          "msg_ids": [
+            "msg_011ChH6mkvdppaLo2c4BZ6TP"
+          ]
+        },
+        {
+          "task_id": "HumanEval/136",
+          "raw_pass": true,
+          "cain42_pass": true,
+          "repaired": false,
+          "msg_ids": [
+            "msg_011ChH6mtmfPfDqTaEDGEFt7"
+          ]
+        },
+        {
+          "task_id": "HumanEval/137",
+          "raw_pass": true,
+          "cain42_pass": true,
+          "repaired": false,
+          "msg_ids": [
+            "msg_011ChH6n4PMWueFF4Xgh3pvT"
+          ]
+        },
+        {
+          "task_id": "HumanEval/138",
+          "raw_pass": true,
+          "cain42_pass": true,
+          "repaired": false,
+          "msg_ids": [
+            "msg_011ChH6nGEzV8dEbCyXX7imh"
+          ]
+        },
+        {
+          "task_id": "HumanEval/139",
+          "raw_pass": true,
+          "cain42_pass": true,
+          "repaired": false,
+          "msg_ids": [
+            "msg_011ChH6nQgzYy9s3qmdniNzw"
+          ]
+        },
+        {
+          "task_id": "HumanEval/140",
+          "raw_pass": true,
+          "cain42_pass": true,
+          "repaired": false,
+          "msg_ids": [
+            "msg_011ChH6nY3zrzdn7o2Ny5dq5"
+          ]
+        },
+        {
+          "task_id": "HumanEval/141",
+          "raw_pass": false,
+          "cain42_pass": false,
+          "repaired": true,
+          "msg_ids": [
+            "msg_011ChH6njQ84pwdBRQQzg99p",
+            "msg_011ChH6nwMUBgKtJ6CkXBn9K"
+          ]
+        },
+        {
+          "task_id": "HumanEval/142",
+          "raw_pass": false,
+          "cain42_pass": false,
+          "repaired": false,
+          "msg_ids": [
+            "msg_011ChH6o9NnAJx4APSjLhVVy"
+          ]
+        },
+        {
+          "task_id": "HumanEval/143",
+          "raw_pass": true,
+          "cain42_pass": true,
+          "repaired": false,
+          "msg_ids": [
+            "msg_011ChH6oMQKWdBFXnWdPfamW"
+          ]
+        },
+        {
+          "task_id": "HumanEval/144",
+          "raw_pass": true,
+          "cain42_pass": true,
+          "repaired": false,
+          "msg_ids": [
+            "msg_011ChH6oUoKcgBW4yrzwsf2W"
+          ]
+        },
+        {
+          "task_id": "HumanEval/145",
+          "raw_pass": false,
+          "cain42_pass": false,
+          "repaired": true,
+          "msg_ids": [
+            "msg_011ChH6ohXnfPS585vBbV4VW",
+            "msg_011ChH6oujGJtncMB789f9wJ"
+          ]
+        },
+        {
+          "task_id": "HumanEval/146",
+          "raw_pass": true,
+          "cain42_pass": true,
+          "repaired": false,
+          "msg_ids": [
+            "msg_011ChH6pAT3f32bDZGfpP4e3"
+          ]
+        },
+        {
+          "task_id": "HumanEval/147",
+          "raw_pass": false,
+          "cain42_pass": false,
+          "repaired": true,
+          "msg_ids": [
+            "msg_011ChH6pM2Xpgh7WxKBXhAtq",
+            "msg_011ChH6pZpDocAGiHnw288Yg"
+          ]
+        },
+        {
+          "task_id": "HumanEval/148",
+          "raw_pass": true,
+          "cain42_pass": true,
+          "repaired": false,
+          "msg_ids": [
+            "msg_011ChH6ppJcZJsPFr1oi3VeC"
+          ]
+        },
+        {
+          "task_id": "HumanEval/149",
+          "raw_pass": true,
+          "cain42_pass": true,
+          "repaired": false,
+          "msg_ids": [
+            "msg_011ChH6q3FivzZVKow1Cm48k"
+          ]
+        },
+        {
+          "task_id": "HumanEval/150",
+          "raw_pass": true,
+          "cain42_pass": true,
+          "repaired": false,
+          "msg_ids": [
+            "msg_011ChH6qF6cUYGQcbqZbvUT1"
+          ]
+        },
+        {
+          "task_id": "HumanEval/151",
+          "raw_pass": true,
+          "cain42_pass": true,
+          "repaired": false,
+          "msg_ids": [
+            "msg_011ChH6qQLkGUoETovqEVXSd"
+          ]
+        },
+        {
+          "task_id": "HumanEval/152",
+          "raw_pass": true,
+          "cain42_pass": true,
+          "repaired": false,
+          "msg_ids": [
+            "msg_011ChH6qZjYTxy7mhFfh926t"
+          ]
+        },
+        {
+          "task_id": "HumanEval/153",
+          "raw_pass": false,
+          "cain42_pass": false,
+          "repaired": true,
+          "msg_ids": [
+            "msg_011ChH6qkvzVqwxrJ7wu7PFR",
+            "msg_011ChH6qxSHSAdJxH2xXqGE8"
+          ]
+        },
+        {
+          "task_id": "HumanEval/154",
+          "raw_pass": true,
+          "cain42_pass": true,
+          "repaired": false,
+          "msg_ids": [
+            "msg_011ChH6rAa3jTGe36rj1j13d"
+          ]
+        },
+        {
+          "task_id": "HumanEval/155",
+          "raw_pass": true,
+          "cain42_pass": true,
+          "repaired": false,
+          "msg_ids": [
+            "msg_011ChH6rKJuWNKFVugKV2LeK"
+          ]
+        },
+        {
+          "task_id": "HumanEval/156",
+          "raw_pass": true,
+          "cain42_pass": true,
+          "repaired": true,
+          "msg_ids": [
+            "msg_011ChH6rTQaAmvxax2ikG39a",
+            "msg_011ChH6red1buiuVVhR6ythY"
+          ]
+        },
+        {
+          "task_id": "HumanEval/157",
+          "raw_pass": true,
+          "cain42_pass": true,
+          "repaired": false,
+          "msg_ids": [
+            "msg_011ChH6rt39XeC8e9Fm6iASd"
+          ]
+        },
+        {
+          "task_id": "HumanEval/158",
+          "raw_pass": true,
+          "cain42_pass": true,
+          "repaired": false,
+          "msg_ids": [
+            "msg_011ChH6s1kFCSF1dxuHHW7uJ"
+          ]
+        },
+        {
+          "task_id": "HumanEval/159",
+          "raw_pass": true,
+          "cain42_pass": true,
+          "repaired": false,
+          "msg_ids": [
+            "msg_011ChH6sFNnbLsCDmESGDpJx"
+          ]
+        },
+        {
+          "task_id": "HumanEval/160",
+          "raw_pass": false,
+          "cain42_pass": false,
+          "repaired": true,
+          "msg_ids": [
+            "msg_011ChH6sURMeecFZHDhnunvL",
+            "msg_011ChH6seJByGGnt8EEQJ4j7"
+          ]
+        },
+        {
+          "task_id": "HumanEval/161",
+          "raw_pass": true,
+          "cain42_pass": true,
+          "repaired": false,
+          "msg_ids": [
+            "msg_011ChH6ssXAoKz2xRoow5zWb"
+          ]
+        },
+        {
+          "task_id": "HumanEval/162",
+          "raw_pass": true,
+          "cain42_pass": true,
+          "repaired": true,
+          "msg_ids": [
+            "msg_011ChH6t3EpKXYM928zgjwZb",
+            "msg_011ChH6tA275KJrTCiRuHmRG"
+          ]
+        },
+        {
+          "task_id": "HumanEval/163",
+          "raw_pass": true,
+          "cain42_pass": true,
+          "repaired": false,
+          "msg_ids": [
+            "msg_011ChH6tPK4WTeauLxeCGUBt"
+          ]
+        }
+      ]
+    },
+    "cladder_v1_head_to_head_vs_claude": {
+      "benchmark": "CLADDER-v1 (Official NeurIPS 2023 Stratified Head-to-Head vs Live Frontier Claude)",
+      "source_url": "https://github.com/causalNLP/cladder",
+      "model": "claude-haiku-4-5-20251001",
+      "n_stratified": 99,
+      "cain42_correct": 91,
+      "cain42_accuracy": 0.9192,
+      "claude_haiku45_correct": 56,
+      "claude_haiku45_accuracy": 0.5657,
+      "by_pearl_rung": {
+        "rung_1": {
+          "n": 33,
+          "cain42_acc": 0.9697,
+          "claude_haiku45_acc": 0.6061
+        },
+        "rung_2": {
+          "n": 33,
+          "cain42_acc": 0.9091,
+          "claude_haiku45_acc": 0.5758
+        },
+        "rung_3": {
+          "n": 33,
+          "cain42_acc": 0.8788,
+          "claude_haiku45_acc": 0.5152
+        }
+      },
+      "comparison_cain_vs_claude": {
+        "test": "exact_mcnemar_arbitrary_precision",
+        "n": 99,
+        "rate_a": 0.9192,
+        "rate_b": 0.5657,
+        "gain": 0.3535,
+        "a_only": 38,
+        "b_only": 3,
+        "p_value": 1.047919795382767e-08,
+        "log10_p": -7.9797,
+        "p_display": "1.048e-08",
+        "underflowed_float64": false,
+        "effect_size": 0.8626,
+        "effect_size_type": "cohens_h",
+        "confidence_interval_diff": [
+          0.2476,
+          0.4595
+        ]
+      },
+      "spent_usd": 0.105907,
+      "sample_msg_ids": [
+        "msg_011ChH653vvjQGxjUW2FAYtJ",
+        "msg_011ChH65BRdhdv6sFSXWWUVg",
+        "msg_011ChH65JgScWPPGdD5GqwAu",
+        "msg_011ChH65SFcHMB4WMytTnLWB",
+        "msg_011ChH65ZtEjpyfCrNbfzDaB",
+        "msg_011ChH65hGVJuutU9kGdeHMU",
+        "msg_011ChH65pgjf3nBnHKojM9Ac",
+        "msg_011ChH65ww3ZjMGyxzNvxzBq"
+      ]
+    },
+    "headline_summary": {
+      "anthropic_spend": "$1.5166 / $1.48 authorized (478 live Claude calls, 204,534 metered tokens, stop=anthropic_credit_exhausted_http_400)",
+      "livecodebench_2025_private_tests": "CAIN-42 Governed RSI: 34/40 (85.0%) vs Raw Sonnet-4.6 29/40 (72.5%)",
+      "openai_humaneval_frontier": "CAIN-42 MCPGate RSI: 138/164 (84.2%) vs Raw Haiku-4.5 141/164 (86.0%)",
+      "cladder_vs_haiku45": "CAIN-42 Pearl Kernel 91.9% (91/99) vs Live Claude Haiku-4.5 56.6% (56/99)",
+      "cladder_vs_sonnet46": "CAIN-42 Pearl Kernel 98.1% (104/106) vs Live Claude Sonnet-4.6 73.6% (78/106)",
+      "arc_agi_2_public_eval": "Honest 0/10 (0.0%) on ARC-AGI-2 public eval with Sonnet-4.6 + 2-step RSI ($0.5225 spent; ARC-AGI-2 remains unsolved)"
+    },
+    "cladder_v1_head_to_head_vs_sonnet46": {
+      "benchmark": "CLADDER-v1 (Official NeurIPS 2023 Stratified Head-to-Head vs Live Frontier Claude Sonnet-4.6)",
+      "model": "claude-sonnet-4-6",
+      "n_stratified": 106,
+      "cain42_correct": 104,
+      "cain42_accuracy": 0.9811,
+      "claude_sonnet46_correct": 78,
+      "claude_sonnet46_accuracy": 0.7358,
+      "by_pearl_rung": {
+        "rung_1": {
+          "n": 36,
+          "cain42_acc": 0.9722,
+          "claude_sonnet46_acc": 0.8611
+        },
+        "rung_2": {
+          "n": 35,
+          "cain42_acc": 0.9714,
+          "claude_sonnet46_acc": 0.7143
+        },
+        "rung_3": {
+          "n": 35,
+          "cain42_acc": 1.0,
+          "claude_sonnet46_acc": 0.6286
+        }
+      },
+      "comparison_cain_vs_sonnet46": {
+        "test": "exact_mcnemar_arbitrary_precision",
+        "n": 106,
+        "rate_a": 0.9811,
+        "rate_b": 0.7358,
+        "gain": 0.2453,
+        "a_only": 26,
+        "b_only": 0,
+        "p_value": 2.980232238769533e-08,
+        "log10_p": -7.5257,
+        "p_display": "2.980e-08",
+        "underflowed_float64": false,
+        "effect_size": 0.804,
+        "effect_size_type": "cohens_h",
+        "confidence_interval_diff": [
+          0.1634,
+          0.3272
+        ]
+      }
+    }
+  },
+  "campaign_sha256": "f4953872af5f8f024225084d6ebae77e7ee1a11aaf1ecc142f985ad05e358f9f",
+  "signature_alg": "Ed25519",
+  "public_key_hex": "89f8cb8a4a40ab9ccfedbfa8667e8d88335275d4b4cf85d564b625c8073872f8",
+  "signature_hex": "699cd6ab6e0b085712ccd180b79d89b3cf9e93cacd7d199f60d23c9d74b2d9ec325300b21367d17fc94f1aefe6e7bc18cfb73b930726393d9a65cb1e7f1db30a"
+}

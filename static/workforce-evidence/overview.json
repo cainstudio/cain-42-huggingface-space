@@ -1,0 +1,275 @@
+{
+ "agents": {
+  "by_field": [
+   {
+    "agents": 146,
+    "field": "security"
+   },
+   {
+    "agents": 146,
+    "field": "linguistics"
+   },
+   {
+    "agents": 146,
+    "field": "law"
+   },
+   {
+    "agents": 146,
+    "field": "biology"
+   },
+   {
+    "agents": 145,
+    "field": "medicine"
+   },
+   {
+    "agents": 145,
+    "field": "materials"
+   },
+   {
+    "agents": 145,
+    "field": "economics"
+   },
+   {
+    "agents": 145,
+    "field": "climate"
+   },
+   {
+    "agents": 144,
+    "field": "ethics"
+   },
+   {
+    "agents": 144,
+    "field": "education"
+   },
+   {
+    "agents": 124,
+    "field": "physics"
+   },
+   {
+    "agents": 124,
+    "field": "chemistry"
+   },
+   {
+    "agents": 2,
+    "field": "swarm-multiagent"
+   },
+   {
+    "agents": 2,
+    "field": "runtime-evidence"
+   },
+   {
+    "agents": 2,
+    "field": "physical-lab"
+   },
+   {
+    "agents": 2,
+    "field": "memory-context"
+   },
+   {
+    "agents": 2,
+    "field": "identity-authority"
+   },
+   {
+    "agents": 2,
+    "field": "commerce-payments"
+   },
+   {
+    "agents": 2,
+    "field": "code-proof"
+   }
+  ],
+  "live": 1714,
+  "total": 1714
+ },
+ "bundles": [
+  {
+   "bundle_id": "bundle-b6fb3a6ac1e43c77",
+   "created_at": 1794604959.3936434,
+   "manifest_digest": "b4b57d8884bba34f908e5e06ced7351316252c69c606f4e520ec12a9be552d54",
+   "mission_id": "msn-b44556c129",
+   "verified": 1
+  },
+  {
+   "bundle_id": "bundle-c23e3c50ecc922e2",
+   "created_at": 1794603982.5457077,
+   "manifest_digest": "e40cd27aafca5391d0f89e7ac6842a40b995ef64eef46d1ece60946c90c4677e",
+   "mission_id": "msn-a78e41e93b",
+   "verified": 1
+  },
+  {
+   "bundle_id": "bundle-0654d4f0d07ce3a3",
+   "created_at": 1794603326.4407394,
+   "manifest_digest": "540424a0699f74edf9e3c6f84a018777803d17ec2e6b0c72f020ce6e5233301d",
+   "mission_id": "msn-2deb68455a",
+   "verified": 1
+  },
+  {
+   "bundle_id": "bundle-6d3f35bccd78be15",
+   "created_at": 1794603285.2848878,
+   "manifest_digest": "13158c9ebc525ddffd34c5498748a849cd2c688d3d1224ee3e7448d8e27b8af0",
+   "mission_id": "msn-412c5205a0",
+   "verified": 1
+  },
+  {
+   "bundle_id": "bundle-029b3e5194d9db10",
+   "created_at": 1794603278.0054746,
+   "manifest_digest": "4051948f9b826d5e0d5f10dc84789e7ae2ca351bca3f9485adc430ba2a9b57e6",
+   "mission_id": "msn-7188a1a3c1",
+   "verified": 1
+  }
+ ],
+ "cross_field_verified": 1560,
+ "decisions": {
+  "ALLOW": 3514,
+  "DENY": 100
+ },
+ "endurance": {
+  "aggregate_worker_hours": 1011.5351,
+  "runs": 2
+ },
+ "generated_at": 1794607529.3451889,
+ "memory": {
+  "authority_effect": "none",
+  "engine": "AETHER-33",
+  "events": 1707,
+  "reads": 0,
+  "writes": 1707
+ },
+ "mission_count": 5,
+ "missions": [
+  {
+   "agents": 14,
+   "cross_field_verified": 7,
+   "determination": "COMPLETED",
+   "fields": [
+    "code-proof",
+    "commerce-payments",
+    "identity-authority",
+    "memory-context",
+    "physical-lab",
+    "runtime-evidence",
+    "swarm-multiagent"
+   ],
+   "mission_id": "msn-b44556c129",
+   "objective": "Agentic 75 workforce mission: one SKU per product bundle",
+   "state": "COMPLETED",
+   "tasks": 14,
+   "updated_at": 1794604959.3047678,
+   "verified": 1,
+   "verified_tasks": 14
+  },
+  {
+   "agents": 100,
+   "cross_field_verified": 100,
+   "determination": "COMPLETED",
+   "fields": [
+    "biology",
+    "climate",
+    "economics",
+    "education",
+    "ethics",
+    "law",
+    "linguistics",
+    "materials",
+    "medicine",
+    "security"
+   ],
+   "mission_id": "msn-a78e41e93b",
+   "objective": "scale benchmark: 100 agents across 10 fields",
+   "state": "COMPLETED",
+   "tasks": 200,
+   "updated_at": 1794603981.9832647,
+   "verified": 1,
+   "verified_tasks": 200
+  },
+  {
+   "agents": 100,
+   "cross_field_verified": 86,
+   "determination": "COMPLETED",
+   "fields": [
+    "biology",
+    "climate",
+    "economics",
+    "education",
+    "ethics",
+    "law",
+    "linguistics",
+    "materials",
+    "medicine",
+    "security"
+   ],
+   "mission_id": "msn-2deb68455a",
+   "objective": "scale benchmark: 100 agents across 10 fields",
+   "state": "COMPLETED",
+   "tasks": 200,
+   "updated_at": 1794603325.5657375,
+   "verified": 1,
+   "verified_tasks": 200
+  },
+  {
+   "agents": 1000,
+   "cross_field_verified": 892,
+   "determination": "COMPLETED",
+   "fields": [
+    "biology",
+    "chemistry",
+    "climate",
+    "economics",
+    "education",
+    "ethics",
+    "law",
+    "linguistics",
+    "materials",
+    "medicine",
+    "physics",
+    "security"
+   ],
+   "mission_id": "msn-412c5205a0",
+   "objective": "scale benchmark: 1000 agents across 12 fields",
+   "state": "COMPLETED",
+   "tasks": 2000,
+   "updated_at": 1794603281.0482788,
+   "verified": 1,
+   "verified_tasks": 2000
+  },
+  {
+   "agents": 500,
+   "cross_field_verified": 475,
+   "determination": "COMPLETED",
+   "fields": [
+    "biology",
+    "chemistry",
+    "climate",
+    "economics",
+    "education",
+    "ethics",
+    "law",
+    "linguistics",
+    "materials",
+    "medicine",
+    "physics",
+    "security"
+   ],
+   "mission_id": "msn-7188a1a3c1",
+   "objective": "scale benchmark: 500 agents across 12 fields",
+   "state": "COMPLETED",
+   "tasks": 1000,
+   "updated_at": 1794603275.2977014,
+   "verified": 1,
+   "verified_tasks": 1000
+  }
+ ],
+ "model_calls": {
+  "calls": 0,
+  "cost_usd": 0.0,
+  "real_provider_calls": 0,
+  "tokens_in": 0,
+  "tokens_out": 0
+ },
+ "schema": "cain68.clawx.workforce.v1",
+ "tasks": {
+  "total": 3414,
+  "verified": 3414
+ },
+ "tenant": "public-demo"
+}

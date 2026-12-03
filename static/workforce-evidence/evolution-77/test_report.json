@@ -1,0 +1,111 @@
+{
+  "cases": [
+    {
+      "classname": "tests.test_cain2027_e77",
+      "message": "",
+      "name": "test_e76_baseline_and_verifier_are_reproduced",
+      "status": "PASS",
+      "time_sec": 0.227
+    },
+    {
+      "classname": "tests.test_cain2027_e77",
+      "message": "",
+      "name": "test_swarm_attenuation_revocation_and_topologies",
+      "status": "PASS",
+      "time_sec": 0.012
+    },
+    {
+      "classname": "tests.test_cain2027_e77",
+      "message": "",
+      "name": "test_durable_task_requires_real_executor_and_independent_verifier",
+      "status": "PASS",
+      "time_sec": 0.013
+    },
+    {
+      "classname": "tests.test_cain2027_e77",
+      "message": "",
+      "name": "test_fencing_counter_survives_engine_restart_and_sigkill_drill",
+      "status": "PASS",
+      "time_sec": 0.141
+    },
+    {
+      "classname": "tests.test_cain2027_e77",
+      "message": "",
+      "name": "test_kill_switch_blocks_a_real_queued_task",
+      "status": "PASS",
+      "time_sec": 0.006
+    },
+    {
+      "classname": "tests.test_cain2027_e77",
+      "message": "",
+      "name": "test_memory_aes_gcm_tamper_and_isolation",
+      "status": "PASS",
+      "time_sec": 0.067
+    },
+    {
+      "classname": "tests.test_cain2027_e77",
+      "message": "",
+      "name": "test_all_75_agentic75_capabilities_execute_in_governed_mission_tasks",
+      "status": "PASS",
+      "time_sec": 2.297
+    },
+    {
+      "classname": "tests.test_cain2027_e77",
+      "message": "",
+      "name": "test_local_model_executes_real_inference_without_cloud_fallback",
+      "status": "PASS",
+      "time_sec": 27.345
+    },
+    {
+      "classname": "tests.test_cain2027_e77",
+      "message": "",
+      "name": "test_sandbox_blocks_escape_secret_and_network",
+      "status": "PASS",
+      "time_sec": 0.131
+    },
+    {
+      "classname": "tests.test_cain2027_e77",
+      "message": "",
+      "name": "test_signed_identity_tokens_tamper_expiry_and_kill_switch_suite",
+      "status": "PASS",
+      "time_sec": 0.02
+    },
+    {
+      "classname": "tests.test_cain2027_e77",
+      "message": "",
+      "name": "test_signed_evidence_verifies_and_rejects_tamper",
+      "status": "PASS",
+      "time_sec": 0.005
+    },
+    {
+      "classname": "tests.test_cain2027_e77",
+      "message": "",
+      "name": "test_clawx_local_backend_authentication_and_tamper_rejection",
+      "status": "PASS",
+      "time_sec": 0.025
+    },
+    {
+      "classname": "tests.test_cain2027_e77",
+      "message": "",
+      "name": "test_offline_verifier_is_zero_cain_import_and_passes",
+      "status": "PASS",
+      "time_sec": 0.146
+    }
+  ],
+  "exit_ok": true,
+  "returncode": 0,
+  "schema": "cain2027.e77.test_report.v1",
+  "scope_note": "Same-project tests only; not a third-party audit or production proof.",
+  "stderr_tail": "",
+  "stdout_tail": "============================= test session starts ==============================\nplatform linux -- Python 3.14.4, pytest-9.0.2, pluggy-1.6.0\nrootdir: /root/cain-studio-platform\nconfigfile: pytest.ini\nplugins: anyio-4.15.1, hypothesis-6.169.0, timeout-2.4.0, xdist-3.8.0, typeguard-4.4.4, asyncio-1.3.0\nasyncio: mode=Mode.STRICT, debug=False, asyncio_default_fixture_loop_scope=None, asyncio_default_test_loop_scope=function\ncollected 13 items\n\ntests/test_cain2027_e77.py .............                                 [100%]\n\n=============================== warnings summary ===============================\ntests/test_cain2027_e77.py::test_local_model_executes_real_inference_without_cloud_fallback\ntests/test_cain2027_e77.py::test_local_model_executes_real_inference_without_cloud_fallback\ntests/test_cain2027_e77.py::test_local_model_executes_real_inference_without_cloud_fallback\n  /usr/lib/python3.14/importlib/metadata/__init__.py:1046: DeprecationWarning: Implicit None on return values is deprecated and will raise KeyErrors.\n    pkg_to_dist[pkg].append(dist.metadata['Name'])\n\n-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html\n- generated xml file: /root/cain-studio-platform/artifacts/e77/pytest-e77.xml --\n======================= 13 passed, 3 warnings in 34.21s ========================\n",
+  "summary": {
+    "errors": 0,
+    "failures": 0,
+    "skipped": 0,
+    "tests": 13,
+    "time": 32.995
+  },
+  "target": "tests/test_cain2027_e77.py",
+  "utc_end": "2026-11-14T23:50:41.835497+00:00",
+  "utc_start": "2026-11-14T23:49:59.833432+00:00"
+}

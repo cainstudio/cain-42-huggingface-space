@@ -1,0 +1,3 @@
+root_verifier: passed=True | E123 OPEN-WORLD OFFLINE VERIFICATION: 30/30 checks passed
+nobody_verifier: passed=True | E123 OPEN-WORLD OFFLINE VERIFICATION: 30/30 checks passed
+command: python3 -I verify_e123_open_world_offline.py .
