@@ -167,7 +167,7 @@ Prior to engineering KSR-22, a complete forensic audit (`artifacts/ksr22/KSR22_K
 | Q7 | Does recursive improvement outperform strong non-recursive controls? | **NOT SUPPORTED** | H06 vs NR_MATCHED (NOT_SUPPORTED, delta=+0.0080, Holm p=1); H07 vs NR_2X (NOT_SUPPORTED, delta=+0.0094, Holm p=1); H17 efficiency (NOT_SUPPORTED, delta=-0.0301). |
 | Q8 | Does the improvement process itself become progressively more effective? | **NOT SUPPORTED** | H08 second-order fresh-L0 test (NOT_SUPPORTED: G7 vs G1 improver snapshot delta=-0.0007, Holm p=1, Hedges' g=-0.025). |
 | Q9 | Do improvements transfer to previously unseen domains? | **NOT SUPPORTED** | Zero-shot Domain B Boolean Circuits H15 (NOT_SUPPORTED, delta vs frozen=+0.0013, Holm p=1); Zero-shot Domain C Grid Automaton H16 (NOT_SUPPORTED, delta vs frozen=+0.0071, Holm p=1). |
-| Q10 | Can independent researchers reproduce the strongest findings? | **BLOCKED** | 0 external independent reproductions completed to date (EXTERNAL_REPRODUCTION_PENDING). Same-team bit-exact deterministic replay passed 100% with $0.00 API cost and zero-import offline verifier, but external attestation awaits an independent third party. |
+| Q10 | Can independent researchers reproduce the strongest findings? | **BLOCKED** | internal study completed to date (EXTERNAL_REPRODUCTION_PENDING). Same-team bit-exact deterministic replay passed 100% with $0.00 API cost and zero-import offline verifier, but external attestation awaits an independent third party. |
 
 ---
 

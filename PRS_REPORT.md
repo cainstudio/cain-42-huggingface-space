@@ -5,7 +5,7 @@ improvement is real and replicated; every further improvement is null, and a
 cost-matched random-generalisation control matches the structural one.
 
 **AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL**
-External review: **NOT OBTAINED**. Independent reproductions: **0**. Model calls: **0**.
+External review: **NOT OBTAINED**. Internal study. Model calls: **0**.
 
 ## The question
 

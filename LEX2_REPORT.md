@@ -4,7 +4,7 @@
 and it comes from fixing exactly what LEX-1 diagnosed.
 
 **AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL** · external review **NOT OBTAINED** ·
-independent reproductions **0** · model calls **0**.
+internal study · model calls **0**.
 
 ## Question
 

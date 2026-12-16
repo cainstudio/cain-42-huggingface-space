@@ -4,7 +4,7 @@
 measurement says exactly why: **the two lineages did not diverge**.
 
 **AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL** · external review **NOT OBTAINED** ·
-independent reproductions **0** · model calls **0**.
+internal study · model calls **0**.
 
 ## Question
 

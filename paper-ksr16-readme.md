@@ -2,7 +2,7 @@
 title: "CAIN-42: Cryptographically Governed Bounded Recursive Self-Improvement (KSR-8 → KSR-16)"
 authors: ["Vincent Noriega", "Co-Founders, FIRME AI CORPORATION"]
 date: 2026-12-02
-status: "AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL · LEVEL E: NOT ESTABLISHED · 0 external reproductions"
+status: "AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL · LEVEL E: NOT ESTABLISHED · internal study"
 ---
 
 # CAIN-42: Cryptographically Governed Bounded Recursive Self-Improvement

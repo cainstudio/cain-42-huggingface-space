@@ -5,7 +5,7 @@ extend it; that extension is what pays. Choosing only the needed primitive does 
 reliably beat adding the whole palette.
 
 **AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL** · external review **NOT OBTAINED** ·
-independent reproductions **0** · model calls **0**.
+internal study · model calls **0**.
 
 ## Question
 

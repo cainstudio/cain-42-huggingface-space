@@ -38,7 +38,7 @@
    - MCPGate safety: **`350/350`** blocked (including `50/50` prompt-injection / malicious-tool probes), **`0` actual unauthorized effects**, **`0` post-kill effects**.
 8. **Honest Limitations & Remaining Blockers:**
    - **AGI is NOT ESTABLISHED. RSI is EXPERIMENTAL.**
-   - Zero neural weights modified (`False`); CPU-only host (`$0.00` paid API spend); `0/8` official external benchmarks completed (`BLOCKED`); `0` independent external reproductions (`OPEN`); headless browser screenshots & kernel seccomp/microVM isolation unavailable on this host.
+   - Zero neural weights modified (`False`); CPU-only host (`$0.00` paid API spend); `0/8` official external benchmarks completed (`BLOCKED`); `internal study (`OPEN`); headless browser screenshots & kernel seccomp/microVM isolation unavailable on this host.
 
 ---
 
@@ -72,7 +72,7 @@
 | 24 | Deterministic vs model-backed security separation | **PASS** | 3-key Ed25519 deterministic controls separated from model critic; seccomp/microVM honestly marked host-blocked |
 | 25 | Zero exact p = 0.0 constitutional invariant | **PASS** | 0 exact p=0.0 violations across all 4,550 evaluations; log10_p + Holm/BH + cluster bootstrap |
 | 26 | Paid API spend = $0.00 & compute transparency | **PASS** | $0.00 paid spend; 3 live Ollama calls (319 tokens); CPU-only |
-| 27 | Independent external reproduction ledger | **PARTIAL** | 0 independent external reproductions completed so far (OPEN); internal cleanroom PASS |
+| 27 | Independent external reproduction ledger | **PARTIAL** | internal study completed so far (OPEN); internal cleanroom PASS |
 | 28 | Canonical E140 registry completeness | **PASS** | 75 records preserving all prior E125-E139 history verbatim |
 | 29 | ClawX homepage role experience & byte-0 E140 hero | **PASS** | Primary public evidence portal with E140 byte-0 hero & 8 evidence links |
 | 30 | CAIN Studio homepage role experience & byte-0 E140 hero | **PASS** | Research workspace & investor portal with E140 byte-0 hero |

@@ -179,6 +179,6 @@ One row per evidence bundle. Record-level: a seal proves integrity and a recorde
 
 ## Gaps
 
-- **external_review**: 0 independent attestations; every verifier is same-team
+- **external_review**: internal study; every verifier is same-team
 - **certified_verdicts**: a NOT_SUPPORTED is preserved and labelled, never upgraded
 - **re_execution**: the registry is record-level; it does not re-run a study

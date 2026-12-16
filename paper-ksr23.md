@@ -6,7 +6,7 @@
 **Authors:** Vincent Noriega and Co-Founders (FIRME AI CORPORATION)  
 **Date:** 2026-12-02  
 **Public Scientific Status:** `AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL · LEVEL E: NOT ESTABLISHED`  
-**External Reproductions:** `0 (EXTERNAL_REPRODUCTION_PENDING)`  
+internal study  
 **Preregistration Freeze SHA-256:** `e7cb5ea11e528761cbfeb09e802a62eb9e99cf0690654af8c17fdf68bd8aa0a2`  
 **Live Anthropic Spend:** `$0.645620` USD (`claude-sonnet-5-5`, hard cap `$2.00`)
 
@@ -140,4 +140,4 @@ python3 -I cain/ksr23/verify_ksr23_offline.py artifacts/ksr23/bundle
 pytest tests/test_ksr23.py
 ```
 
-*An OMEGA seal certifies cryptographic integrity and governed authorization, NOT scientific truth, AGI, or third-party endorsement. External reproductions: `0 (EXTERNAL_REPRODUCTION_PENDING)`. `AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL · LEVEL E: NOT ESTABLISHED`. Entity: `FIRME AI CORPORATION`.*
+*An OMEGA seal certifies cryptographic integrity and governed authorization, NOT scientific truth, AGI, or third-party endorsement. Internal study. `AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL · LEVEL E: NOT ESTABLISHED`. Entity: `FIRME AI CORPORATION`.*

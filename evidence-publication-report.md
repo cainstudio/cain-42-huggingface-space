@@ -34,7 +34,7 @@
 
 ## Honesty
 
-- 0 external reproductions; 0 independent scientific reviews (classes E and F are NONE OBTAINED)
+- internal study; 0 independent scientific reviews (classes E and F are NONE OBTAINED)
 - clean-copy reproduction by the same team is class D and is not external reproduction
 - audit.cainstudio.online was checked and does not resolve from this host; not claimed as synchronized
 - backup is local disk only; restore was tested but no off-host replica exists

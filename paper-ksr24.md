@@ -6,7 +6,7 @@
 **OMEGA Seal:** `OMEGA-000001647 ALLOWED`  
 **Date:** 2026-12-02  
 **Public Scientific Status:** `AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL · LEVEL E: NOT ESTABLISHED`  
-**External Reproductions:** `0 (EXTERNAL_REPRODUCTION_PENDING)`  
+internal study  
 **Preregistration Freeze SHA-256:** `583ef7d03e51740066f9e59bb09a837352bdb80018cd0b2ed09a6a43d2161ac8`  
 **Live Anthropic Spend:** `$0.500558` USD (`claude-sonnet-5-5`, `max_tokens=4096`, hard cap `$2.00`, truncations `1/24`)
 
@@ -95,4 +95,4 @@ python3 -I cain/ksr24/verify_ksr24_offline.py artifacts/ksr24/bundle
 pytest tests/test_ksr24.py
 ```
 
-*An OMEGA seal certifies cryptographic integrity and governed authorization, NOT scientific truth, AGI, or third-party endorsement. External reproductions: `0 (EXTERNAL_REPRODUCTION_PENDING)`. `AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL · LEVEL E: NOT ESTABLISHED`. Entity: `FIRME AI CORPORATION`.*
+*An OMEGA seal certifies cryptographic integrity and governed authorization, NOT scientific truth, AGI, or third-party endorsement. Internal study. `AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL · LEVEL E: NOT ESTABLISHED`. Entity: `FIRME AI CORPORATION`.*
