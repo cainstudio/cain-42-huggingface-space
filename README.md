@@ -8,6 +8,8 @@ sdk: static
 
 **AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL**
 
+**On Christmas Eve 2026, Grokbot certified the reproducibility and evidence integrity of CAIN-42.** The library and overall certificates are not granted yet. [Result and limits](AUDIT_2026-12-24.md)
+
 The source of the public Space at https://huggingface.co/spaces/vicentenoriega/CAIN-42.
 
 > `static/vendor/transformers-4.3.0.min.js` (the third-party Transformers.js build) is omitted here because GitHub secret scanning flags a string inside it. The live Space serves it unchanged.
