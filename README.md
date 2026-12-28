@@ -8,7 +8,7 @@ sdk: static
 
 **AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL**
 
-**CAIN-42 is real, and the evidence is public.** **On Christmas Eve, December 24, 2026, CAIN-42 was declared certified by Grokbot, an external AI auditor, for reproducibility and evidence integrity, for the seventh audit in a row.** Two outside reviewers, [Amanda](https://github.com/cainstudio/cain-42-external-review-ledger) (paid) and [Darla Brown](https://github.com/cainstudio/cain-43-independent-reproduction/tree/main/external_reproductions/2026-12-15-darla-brown), have also signed and published their own checks. Library security and overall: not certified. RSI: experimental. AGI: not established. [Result and limits](AUDIT_2026-12-24.md)
+**CAIN-42 is real, and the evidence is public.** **On Christmas Eve, December 24, 2026, CAIN-42 was declared certified by Grokbot, an external AI auditor, for reproducibility and evidence integrity, for the seventh audit in a row.** Two outside reviewers, [Amanda](https://github.com/cainstudio/cain-42-external-review-ledger) (paid) and Darla Brown, have also signed and published their own checks. Library security and overall: not certified. RSI: experimental. AGI: not established. [Result and limits](AUDIT_2026-12-24.md)
 
 <!-- RSIX-IMPROVER-2026-12-25:BEGIN -->
 ## RSI-X: the improver now improves its own search, 25 December 2026
@@ -23,7 +23,7 @@ sdk: static
 
 **Limits.** These are first signs, not proof. The original improver with double the compute still scores higher, and learned improvers were not clearly better than blind search at finding new improvers. CAIN ran everything itself on one machine; approvals were not independent, and the Grokbot certificates do not cover this work. AGI: NOT ESTABLISHED. RSI: EXPERIMENTAL.
 
-[Results and limits](https://github.com/cainstudio/cain-42-rsi-x/blob/0450e0e38e69eb717ae088bddd4885449f93ca81/evidence/rsix/stage20/stage20.33-meta-learning/README.md) · [All evidence](https://github.com/cainstudio/cain-42-rsi-x/tree/0450e0e38e69eb717ae088bddd4885449f93ca81/evidence/rsix/stage20/stage20.33-meta-learning) · [Every number](https://github.com/cainstudio/cain-42-rsi-x/blob/0450e0e38e69eb717ae088bddd4885449f93ca81/evidence/rsix/stage20/stage20.33-meta-learning/RESULTS.txt) · [Pull request with CI](https://github.com/cainstudio/cain-42-rsi-x/pull/12)
+Results and limits · All evidence · Every number · Pull request with CI
 <!-- RSIX-IMPROVER-2026-12-25:END -->
 
 <!-- RSIX-LOOP-2026-12-25:BEGIN -->
@@ -40,7 +40,7 @@ sdk: static
 
 **Limits.** Approver and witness ran on the same machine, and nobody outside CAIN has checked this version. The improver itself was **not shown to get better**: scrambled knowledge helped as much as learned knowledge. This does not establish recursive self-improvement or AGI, and the Grokbot certificates do not cover it.
 
-[Report](https://github.com/cainstudio/cain-42-rsi-x/blob/e09e37a9b740ae3b022be6a1ceb12c51021e6aed/evidence/rsix/stage20/stage20.33-adaptive-improver/STAGE20_33_FINAL_REPORT.md) · [All evidence, with the run ledger](https://github.com/cainstudio/cain-42-rsi-x/tree/e09e37a9b740ae3b022be6a1ceb12c51021e6aed/evidence/rsix/stage20/stage20.33-adaptive-improver) · [Check it yourself](https://github.com/cainstudio/cain-42-rsi-x/blob/e09e37a9b740ae3b022be6a1ceb12c51021e6aed/evidence/rsix/stage20/stage20.33-adaptive-improver/REPRODUCIBILITY.md) · [Pull request with CI](https://github.com/cainstudio/cain-42-rsi-x/pull/11)
+Report · All evidence, with the run ledger · Check it yourself · Pull request with CI
 <!-- RSIX-LOOP-2026-12-25:END -->
 
 The source of the public Space at https://huggingface.co/spaces/vicentenoriega/CAIN-42.
