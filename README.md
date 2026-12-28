@@ -4,22 +4,22 @@ sdk: static
 ---
 # CAIN-42 — Hugging Face Space
 
-**CAIN-42 is an AGI–RSI superorganism on a Byzantine trust fabric. It doesn't read prompts; it gates actions.** Main repo: [CAIN-42-Superorganism](https://github.com/cainstudio/CAIN-42-Superorganism)
+**CAIN-42 is an experimental research platform for governed recursive self-improvement (RSI). RSI beyond first-order gains is not shown.** Main repo: [CAIN-42-Superorganism](https://github.com/cainstudio/CAIN-42-Superorganism)
 
 **AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL**
 
-**CAIN-42's work is real, and its open studies reproduce.** That is the finding of Scan 14 by Grokbot, an external AI auditor working at our request, on December 28, 2026. Overall verdict: **QUALIFIED**. Recursive self-improvement is not shown, and the engine, approval gate and firewall are private, so they could not be audited. Library security and the overall release are not certified. Earlier certificates apply only to the releases audited at the time. RSI: experimental. AGI: not established. **Signed verifications: 3** (Amanda, paid review; Darla Brown, signed engine run; Grokbot, commissioned AI audit). These checks were paid, commissioned or self-declared as unaffiliated, so they are counted separately from independent scientific replications, which remain 0. [Earlier audit](AUDIT_2026-12-24.md)
+**CAIN-42's published numbers and test suites reproduce.** That is the finding of Scan 15 by Grokbot, an external AI auditor working at our request, on December 28, 2026. Overall verdict: **QUALIFIED**. Recursive self-improvement is not shown, and the engine, approval gate and firewall are private, so they were not tested. Library security and the overall release are not certified. Earlier certificates apply only to the releases audited at the time. RSI: experimental. AGI: not established. **Signed verifications: 3** (Amanda, paid review; Darla Brown, [signed engine run](https://zenodo.org/records/25246277), run output not public; Grokbot, commissioned AI audit). These checks were paid, commissioned or self-declared as unaffiliated, so they are counted separately from independent scientific replications, which remain 0. [Earlier audit](AUDIT_2026-12-24.md)
 
 <!-- RSIX-IMPROVER-2026-12-25:BEGIN -->
-## RSI-X: the improver now improves its own search, 25 December 2026
+## RSI-X: first test of an improver that changes its own search, 25 December 2026
 
-**The loop now works on the improver itself.** Better search methods are proposed, approved, examined on 180 new tasks, adopted and passed on. In one complete governed run, 2 better improvers were adopted and 3 candidates refused.
+**Exploratory. Second-order improvement: not shown.** New search methods were proposed, approved, examined on 180 new tasks, adopted and passed on. In one complete governed run, 2 better improvers were adopted and 3 candidates refused.
 
 | Exploratory result, synthetic tasks | Gain in solver quality, 95% interval |
 |---|---|
 | **Same compute, tasks seen in learning** | **+0.0186** [+0.0139, +0.0233], better in 5 of 5 separate lineages |
 | **Same compute, kinds of task never seen** | **+0.0146** [+0.0104, +0.0187], better in 5 of 5 |
-| Each improver finds the next one, 6 generations | +0.0040 [+0.0001, +0.0080] over a fixed improver that does all the searching. Only just above zero; a larger repetition is running |
+| Each improver finds the next one, 6 generations | **Not confirmed.** First run: +0.0040 [+0.0001, +0.0080] over a fixed improver. Larger repeat with 16 new lineages: +0.0018 [-0.0008, +0.0044] |
 
 **Limits.** These are first signs, not proof. The original improver with double the compute still scores higher, and learned improvers were not clearly better than blind search at finding new improvers. CAIN ran everything itself on one machine; approvals were not independent, and the Grokbot certificates do not cover this work. AGI: NOT ESTABLISHED. RSI: EXPERIMENTAL.
 
