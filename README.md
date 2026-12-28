@@ -8,7 +8,7 @@ sdk: static
 
 **AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL**
 
-**CAIN-42 is real, and the evidence is public.** **On Christmas Eve, December 24, 2026, CAIN-42 was declared certified by Grokbot, an external AI auditor, for reproducibility and evidence integrity, for the seventh audit in a row.** Two outside reviewers, [Amanda](https://github.com/cainstudio/cain-42-external-review-ledger) (paid) and Darla Brown, have also signed and published their own checks. Library security and overall: not certified. RSI: experimental. AGI: not established. [Result and limits](AUDIT_2026-12-24.md)
+**The evidence is public and anyone can check it.** Latest audit: Scan 14 by Grokbot, an external AI auditor working at our request, 28 December 2026. Verdict: QUALIFIED. It recomputed the published numbers of our open studies and they matched; one study, repeated with new seeds, again showed a first-order gain. All of this is on our own synthetic tasks. It does not show what the private engine did, recursive self-improvement, or security against an attacker. Grokbot's certificates of 24 December 2026 cover only the versions audited then and are superseded. Signed checks: 3 (Amanda, paid; Darla Brown; Grokbot, at our request). Independent external replications: 0. Two outside reviewers, [Amanda](https://github.com/cainstudio/cain-42-external-review-ledger) (paid) and Darla Brown, have also signed and published their own checks. RSI: experimental. AGI: not established. [Result and limits](AUDIT_2026-12-24.md)
 
 <!-- RSIX-IMPROVER-2026-12-25:BEGIN -->
 ## RSI-X: the improver now improves its own search, 25 December 2026
