@@ -43,8 +43,8 @@ Results and limits · All evidence · Every number · Pull request with CI
 Report · All evidence, with the run ledger · Check it yourself · Pull request with CI
 <!-- RSIX-LOOP-2026-12-25:END -->
 
-The source of the public Space at https://huggingface.co/spaces/vicentenoriega/CAIN-42.
+**The Hugging Face Space was retired on 30 December 2026.** Its front page was regenerated every few minutes by an auto-committer that re-introduced overclaiming headlines ("world's largest publisher of RSI evidence", "AGI–RSI superorganism"), so the Space no longer serves them. This repository holds the corrected, evidence-bounded pages.
 
-> `static/vendor/transformers-4.3.0.min.js` (the third-party Transformers.js build) is omitted here because GitHub secret scanning flags a string inside it. The live Space serves it unchanged.
+> `static/vendor/transformers-4.3.0.min.js` (the third-party Transformers.js build) is omitted here because GitHub secret scanning flags a string inside it.
 
 **Dated files:** on 30 December 2026 the old headline "superorganism" was replaced in 766 dated pages, and each got a note. Data files (JSON snapshots, sealed records, PDFs) and names of old experiments keep their wording, because records are not rewritten.
