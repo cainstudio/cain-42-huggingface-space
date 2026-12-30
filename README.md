@@ -46,3 +46,5 @@ Report · All evidence, with the run ledger · Check it yourself · Pull request
 The source of the public Space at https://huggingface.co/spaces/vicentenoriega/CAIN-42.
 
 > `static/vendor/transformers-4.3.0.min.js` (the third-party Transformers.js build) is omitted here because GitHub secret scanning flags a string inside it. The live Space serves it unchanged.
+
+**Dated files:** on 30 December 2026 the old headline "superorganism" was replaced in 766 dated pages, and each got a note. Data files (JSON snapshots, sealed records, PDFs) and names of old experiments keep their wording, because records are not rewritten.
